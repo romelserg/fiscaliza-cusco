@@ -2661,25 +2661,6 @@
   "pagina": 5
  },
  {
-  "tipo": "VOTACIÓN",
-  "fecha": "2026-11-10",
-  "hora": "07:00 PM",
-  "asunto": "SEGUNDA CONCLUSIÓN DEL INFORME FINAL DE LA DENUNCIA CONSTITUCIONAL 12 (ANTES 403), ACUSACIÓN CONTRA WALTER EDISON AYALA GONZALES, POR LA PRESUNTA COMISIÓN DE LOS DELITOS DE ABUSO DE AUTORIDAD (ARTÍCULO 376 DEL CÓDIGO PENAL),",
-  "votos": {
-   "226": "NO",
-   "192": "ABST",
-   "201": "NO",
-   "205": "NO",
-   "175": "SI"
-  },
-  "constancias": {},
-  "registro_sistema": {},
-  "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261020-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261020-provisional.pdf",
-  "pagina": 5
- },
- {
   "tipo": "ASISTENCIA",
   "fecha": "2026-11-10",
   "hora": "07:03 PM",
@@ -2715,25 +2696,6 @@
   "camara": "D",
   "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261110-vbR.pdf",
   "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261110-vbR.pdf",
-  "pagina": 7
- },
- {
-  "tipo": "VOTACIÓN",
-  "fecha": "2026-11-10",
-  "hora": "07:06 PM",
-  "asunto": "SE RECOMIENDA ARCHIVAR EL EXTREMO REFERIDO AL DELITO DE ORGANIZACIÓN CRIMINAL (ARTÍCULO 317 DEL CÓDIGO PENAL), DADO QUE NO SE HA ACREDITADO LA EXISTENCIA DE UNA ESTRUCTURA CRIMINAL PARALELA DISTINTA A LA ESTATAL DE LA DENUNCIA",
-  "votos": {
-   "226": "SI",
-   "192": "SI",
-   "201": "SI",
-   "205": "SI",
-   "175": "SI"
-  },
-  "constancias": {},
-  "registro_sistema": {},
-  "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261020-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261020-provisional.pdf",
   "pagina": 7
  },
  {
@@ -2927,25 +2889,6 @@
   "pagina": 17
  },
  {
-  "tipo": "VOTACIÓN",
-  "fecha": "2026-11-10",
-  "hora": "09:43 PM",
-  "asunto": "INFORME DE CALIFICACIÓN Y EL PLAZO PARA QUE LA COMISIÓN DE ACUSACIONES CONSTITUCIONALES REALICE LA INVESTIGACIÓN Y PRESENTE SU INFORME FINAL. EN ESE SENTIDO, LA PRESIDENCIA PROPONE OTORGAR UN PLAZO DE HASTA 15 DÍAS HÁBILES A LA",
-  "votos": {
-   "226": "SI",
-   "192": "SI",
-   "201": "ABST",
-   "205": "SI",
-   "175": "SI"
-  },
-  "constancias": {},
-  "registro_sistema": {},
-  "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261020-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261020-provisional.pdf",
-  "pagina": 17
- },
- {
   "tipo": "ASISTENCIA",
   "fecha": "2026-11-10",
   "hora": "10:43 PM",
@@ -2994,23 +2937,23 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 10
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-11-11",
   "hora": "01:04 PM",
-  "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 12, MEDIANTE LA CUAL PROPONE QUE EL SENADO DE LA REPÚBLICA CONSTITUYA UNA COMISIÓN ESPECIAL DE PUEBLOS INDÍGENAS U ORIGINARIOS, COMUNIDADES CAMPESINAS Y NATIVAS, PUEBLO",
+  "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 12, MEDIANTE LA CUAL PROPONE QUE EL SENADO DE LA REPÚBLICA CONSTITUYA UNA COMISIÓN PUEBLOS INDÍGENAS U ORIGINARIOS, COMUNIDADES CAMPESINAS Y NATIVAS, PUEBLO AFROPERUANO Y POBLACIONES EN SITUACIÓN DE VULNCKADILIUAU",
   "votos": {
    "305": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 11
  },
  {
@@ -3024,23 +2967,23 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 12
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-11-11",
   "hora": "01:48 PM",
-  "asunto": "NÓMINA DE LA COMISIÓN ESPECIAL DE SEGUIMIENTO, PREVENCIÓN Y RESPUESTA ANTE EL FENÓMENO EL NIÑO Y A LA GESTIÓN DEL RIESGO DE DESASTRES, COMO ÓRGANO PARLAMENTARIO ENCARGADO DE REALIZAR EL ESTUDIO, EVALUACIÓN Y SEGUIMIENTO",
+  "asunto": "NOMINA DE AHOMISION ESPEHADFSEGUIMIENIO PREVENCION Y RESPUESIA ANIF E FENOMENO EI NINO YA LA GESI IION DEL RIESGO DE DESASIIRES COMO ÓRGANO PARLAMENTARIO ENCARGADO DE REALIZAR EL ESTUDIO, EVALUACIÓN Y SEGUIMIENTO ESPECIAL DE LAS POLÍTICAS, PLANES, PROGRAMAS, INTERVENCIONES Y MEDIDAS ADOPTADAS POR LAS ENTIDADES PÚBLICAS COMPETENTES",
   "votos": {
    "305": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 13
  },
  {
@@ -3062,15 +3005,15 @@
   "tipo": "VOTACIÓN",
   "fecha": "2026-11-11",
   "hora": "02:06 PM",
-  "asunto": "TEXTO SUSTITUTORIO DE LA MOCIÓN DE ORDEN DEL DÍA 12, MEDIANTE LA CUAL PROPONE QUE EL SENADO DE LA REPÚBLICA CONSTITUYA UNA COMISIÓN ESPECIAL DE PUEBLOS INDÍGENAS U ORIGINARIOS, COMUNIDADES CAMPESINAS Y NATIVAS Y PUEBLO",
+  "asunto": "TEXTO SUSTITUTORIO DE LA MOCIÓN DE ORDEN DEL DÍA 12, MEDIANTE LA CUAL PROPONE QUE EL SENADO DE LA REPÚBLICA CONSTITUYA UNA COMISIÓN ESPECIAL DE PUEBLOS INDIGENAS U ORIGINARIOS, COMUNIDADES CAMPESINAS Y NATIVAS Y PUEBLO AFROPERUANO",
   "votos": {
    "305": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 15
  },
  {
@@ -3084,8 +3027,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 1
  },
  {
@@ -3099,8 +3042,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 2
  },
  {
@@ -3114,8 +3057,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 3
  },
  {
@@ -3129,8 +3072,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 4
  },
  {
@@ -3144,8 +3087,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 5
  },
  {
@@ -3159,8 +3102,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 6
  },
  {
@@ -3174,8 +3117,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 7
  },
  {
@@ -3204,8 +3147,170 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_11_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_11_11_2026_vb.pdf",
   "pagina": 9
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-17",
+  "hora": "11:16 AM",
+  "asunto": "",
+  "votos": {
+   "226": "PRE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261117-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261117-vbR.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-17",
+  "hora": "11:32 AM",
+  "asunto": "",
+  "votos": {
+   "226": "PRE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261117-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261117-vbR.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-17",
+  "hora": "11:34 AM",
+  "asunto": "PROYECTO DE PRESUPUESTO INSTITUCIONAL PARA EL AÑO FISCAL 2027",
+  "votos": {
+   "226": "SI",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261117-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261117-vbR.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-17",
+  "hora": "11:08 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-17",
+  "hora": "11:16 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-17",
+  "hora": "11:17 AM",
+  "asunto": "PRESUPUESTO DEL CONGRESO DE LA REPÚBLICA PARA EL AÑO FISCAL 2027, PROPUESTO POR LA COMISIÓN DIRECTIVA DEL CONGRESO DE LA REPÚBLICA",
+  "votos": {
+   "305": "REVISAR"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-17",
+  "hora": "11:28 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 4
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-17",
+  "hora": "11:29 AM",
+  "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 133-2026-PCM, SOLICITADO POR LA PRESIDENCIA DE LA REPÚBLICA",
+  "votos": {
+   "305": "REVISAR"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-17",
+  "hora": "11:32 AM",
+  "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 134-2026-PCM, SOLICITADO POR LA PRESIDENCIA DE LA REPÚBLICA",
+  "votos": {
+   "305": "REVISAR"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 6
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-17",
+  "hora": "11:35 AM",
+  "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 135-2026-PCM, SOLICITADO POR LA PRESIDENCIA DE LA REPÚBLICA",
+  "votos": {
+   "305": "ABST"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "pagina": 7
  }
 ]
