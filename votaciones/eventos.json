@@ -3219,8 +3219,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 1
  },
  {
@@ -3234,23 +3234,23 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 2
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-11-17",
   "hora": "11:17 AM",
-  "asunto": "PRESUPUESTO DEL CONGRESO DE LA REPÚBLICA PARA EL AÑO FISCAL 2027, PROPUESTO POR LA COMISIÓN DIRECTIVA DEL CONGRESO DE LA REPÚBLICA",
+  "asunto": "PRESUPUESTO DEL CONGRESO DE LA REPÚBLICA PARA EL AÑO FISCAL 2027, PROPUESTO POR LA COMISIÓN DIRECTIVA DEL CONGRESO DE LA KCPUBLICA",
   "votos": {
-   "305": "REVISAR"
+   "305": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 3
  },
  {
@@ -3264,8 +3264,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 4
  },
  {
@@ -3274,13 +3274,13 @@
   "hora": "11:29 AM",
   "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 133-2026-PCM, SOLICITADO POR LA PRESIDENCIA DE LA REPÚBLICA",
   "votos": {
-   "305": "REVISAR"
+   "305": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 5
  },
  {
@@ -3289,13 +3289,13 @@
   "hora": "11:32 AM",
   "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 134-2026-PCM, SOLICITADO POR LA PRESIDENCIA DE LA REPÚBLICA",
   "votos": {
-   "305": "REVISAR"
+   "305": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 6
  },
  {
@@ -3309,8 +3309,188 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_17_11_2026-1.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
   "pagina": 7
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-27",
+  "hora": "10:07 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-27",
+  "hora": "10:37 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "10:39 AM",
+  "asunto": "PROYECTO DE LEY 25-2026-2031-S, QUE PROPONE MODIFICAR LA LEY 30498, LEY QUE PROMUEVE LA DONACIÓN DE ALIMENTOS Y FACILITA EL TRANSPORTE DE DONACIONES EN SITUACIONES DE DESASTRES NATURALES, PARA AMPLIAR SU ALCANCE",
+  "votos": {
+   "305": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-27",
+  "hora": "10:58 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 4
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "11:00 AM",
+  "asunto": "PROYECTO DE LEY 28-2026-2031-S, QUE PROPONE MODIFICAR LA LEY DEL IMPUESTO A LA RENTA, A FIN DE PRORROGAR LA VIGENCIA DE LAS EXONERACIONES PREVISTAS EN EL ARTÍCULO 19 Y ESTABLECER REQUISITOS PARA EL GOCE DE LA EXONERACIÓN CONTENIDA EN",
+  "votos": {
+   "305": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-27",
+  "hora": "11:48 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 6
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "11:50 AM",
+  "asunto": "PROYECTO DE LEY 18-2026-2031-S, QUE PROPONE DEROGAR LA LEY 32645, LEY QUE CREA EL COLEGIO PROFESIONAL DE ARTISTAS DEL PERÚ (CPAP)",
+  "votos": {
+   "305": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 7
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-27",
+  "hora": "12:08 PM",
+  "asunto": "",
+  "votos": {
+   "305": "AUS"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 8
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "12:09 PM",
+  "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA SOLICITUD DE PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 137-2026-PCM",
+  "votos": {
+   "305": "AUS"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 9
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "12:12 PM",
+  "asunto": "ACUERDO DEL SENADO DE LA REPÚBLICA QUE APRUEBA LA SOLICITUD DE PRÓRROGA DEL PLAZO DEL ESTADO DE EMERGENCIA ESTABLECIDO MEDIANTE EL DECRETO SUPREMO 138-2026-PCM",
+  "votos": {
+   "305": "AUS"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 10
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-27",
+  "hora": "12:54 PM",
+  "asunto": "",
+  "votos": {
+   "305": "AUS"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 11
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "12:56 PM",
+  "asunto": "RATIFICACIÓN DEL ACUERDO DE LA JUNTA DE PORTAVOCES REFERIDO A SOLICITAR UN INFORME A LA COMISIÓN DE CONSTITUCIÓN, REGLAMENTO Y RELACIONES EXTERIORES, RESPECTO DE LOS ALCANCES DEL PROCEDIMIENTO DE URGENCIA ESTABLECIDOS EN LOS ARTÍCULOS 116 DE LOS REGLAMENTOS DEL SENADO Y DE LA CÁMARA DE DIPUTADOS",
+  "votos": {
+   "305": "AUS"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "pagina": 12
  }
 ]

@@ -8,11 +8,11 @@
    "con_su_bancada": 98.1
   },
   "S": {
-   "pases": 34,
-   "votaciones": 41,
-   "asistencia": 83.3,
-   "participacion": 86.8,
-   "con_su_bancada": 97.0
+   "pases": 37,
+   "votaciones": 44,
+   "asistencia": 82.2,
+   "participacion": 85.9,
+   "con_su_bancada": 96.9
   }
  },
  "bancadas": {
@@ -41,28 +41,28 @@
    "con_su_bancada": 92.1
   },
   "S-FP": {
-   "asistencia": 84.0,
-   "con_su_bancada": 99.7
+   "asistencia": 83.2,
+   "con_su_bancada": 99.8
   },
   "S-JP": {
-   "asistencia": 84.0,
-   "con_su_bancada": 95.5
+   "asistencia": 82.8,
+   "con_su_bancada": 94.4
   },
   "S-RP": {
    "asistencia": 82.4,
-   "con_su_bancada": 99.6
+   "con_su_bancada": 99.7
   },
   "S-PBG": {
-   "asistencia": 80.7,
-   "con_su_bancada": 95.5
+   "asistencia": 77.6,
+   "con_su_bancada": 95.7
   },
   "S-PCO": {
-   "asistencia": 90.0,
-   "con_su_bancada": 93.6
+   "asistencia": 89.2,
+   "con_su_bancada": 94.0
   },
   "S-AN": {
-   "asistencia": 75.0,
-   "con_su_bancada": 89.9
+   "asistencia": 73.0,
+   "con_su_bancada": 90.4
   }
  },
  "congresistas": {
@@ -192,14 +192,14 @@
   },
   "305": {
    "bancada": "JP",
-   "pases": 34,
-   "presente": 31,
-   "asistencia": 91.2,
-   "votaciones": 41,
-   "participo": 39,
-   "participacion": 95.1,
-   "comparables": 39,
-   "con_su_bancada": 94.9,
+   "pases": 37,
+   "presente": 34,
+   "asistencia": 91.9,
+   "votaciones": 44,
+   "participo": 42,
+   "participacion": 95.5,
+   "comparables": 42,
+   "con_su_bancada": 90.5,
    "distinto": [
     {
      "fecha": "2026-10-28",
@@ -212,17 +212,29 @@
      "hora": "12:46 PM",
      "voto": "ABST",
      "bancada": "SI"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "11:17 AM",
+     "voto": "SI",
+     "bancada": "ABST"
+    },
+    {
+     "fecha": "2026-11-17",
+     "hora": "11:35 AM",
+     "voto": "ABST",
+     "bancada": "SI"
     }
    ],
    "palabras": 1950,
-   "puesto_palabras": 15,
-   "promedio_palabras": 1548,
+   "puesto_palabras": 21,
+   "promedio_palabras": 1747,
    "oradores": 56,
    "miembros": 60
   }
  },
  "cobertura": {
-  "validas": 146,
-  "total": 198
+  "validas": 152,
+  "total": 210
  }
 }

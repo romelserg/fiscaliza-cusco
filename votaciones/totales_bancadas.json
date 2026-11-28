@@ -7196,6 +7196,318 @@
   }
  },
  {
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pagina": 1,
+  "camara": "S",
+  "fecha": "2026-11-17",
+  "hora": "11:08 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 14,
+    "aus": 6,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 9,
+    "aus": 5,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 6,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 2,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 4,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 1,
+    "aus": 3,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "305": "PRE"
+  }
+ },
+ {
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pagina": 2,
+  "camara": "S",
+  "fecha": "2026-11-17",
+  "hora": "11:16 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 18,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 9,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 6,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 2,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 4,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 2,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "305": "PRE"
+  }
+ },
+ {
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pagina": 3,
+  "camara": "S",
+  "fecha": "2026-11-17",
+  "hora": "11:17 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 0,
+    "no": 0,
+    "abst": 2,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 17,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 3,
+    "no": 0,
+    "abst": 4,
+    "sinres": 2
+   },
+   "PBG": {
+    "si": 2,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 4,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 6,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "305": "SI"
+  }
+ },
+ {
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pagina": 4,
+  "camara": "S",
+  "fecha": "2026-11-17",
+  "hora": "11:28 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 17,
+    "aus": 3,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 8,
+    "aus": 0,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 5,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 4,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 3,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "305": "PRE"
+  }
+ },
+ {
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pagina": 6,
+  "camara": "S",
+  "fecha": "2026-11-17",
+  "hora": "11:32 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 3,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 15,
+    "no": 0,
+    "abst": 0,
+    "sinres": 2
+   },
+   "JP": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 5,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 4,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "305": "SI"
+  }
+ },
+ {
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_17_11_2026_vb.pdf",
+  "pagina": 7,
+  "camara": "S",
+  "fecha": "2026-11-17",
+  "hora": "11:35 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 3,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 16,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 7,
+    "no": 2,
+    "abst": 2,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 5,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 4,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "305": "ABST"
+  }
+ },
+ {
   "pdf": "S_Asistencias_y_votaciones_sesion_del_21_10_2026_vb.pdf",
   "pagina": 1,
   "camara": "S",

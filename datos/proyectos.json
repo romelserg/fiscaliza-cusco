@@ -6,9 +6,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON LA FINALIDAD DE INCORPORAR LA INSTRUMENTALIZACIÓN CRIMINAL COMO CAUSAL DE DECLARACIÓN JUDICIAL DE ILEGALIDAD DE LAS ORGANIZACIONES POLÍTICAS",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 14 DE LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON LA FINALIDAD DE INCORPORAR LA INSTRUMENTALIZACIÓN CRIMINAL COMO CAUSAL DE DECLARACIÓN JUDICIAL DE ILEGALIDAD DE LAS ORGANIZACIONES POLÍTICAS",
   "bancada_autor": "Ahora Nación",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -1123,6 +1129,752 @@
    "192": "Autor principal"
   }
  },
+ "D-970": {
+  "numero": "00970-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-27",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL PARA AMPLIAR LOS DELITOS EN LOS QUE PROCEDE LA REVISIÓN DE EQUIPOS INFORMÁTICOS EN FLAGRANCIA Y REGULAR LA EXTRACCIÓN FORENSE DE SU INFORMACIÓN.",
+  "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 230-A DEL CÓDIGO PROCESAL PENAL E INCORPORAR EL CÓDIGO 230-B EN EL CÓDIGO PROCESAL PENAL.",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-27",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL PARA AMPLIAR LOS DELITOS EN LOS QUE PROCEDE LA REVISIÓN DE EQUIPOS INFORMÁTICOS EN FLAGRANCIA Y REGULAR LA EXTRACCIÓN FORENSE DE SU INFORMACIÓN."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 204,
+    "nombre": "Marcelo Salazar, José Miguel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   },
+   {
+    "id": 203,
+    "nombre": "Manrique Olivera, Bernardino Jair",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416855,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODU1/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-969": {
+  "numero": "00969-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-27",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL PARA FORTALECER EL IMPEDIMENTO DE SALIDA DEL PAÍS ANTE EL PELIGRO DE FUGA Y REGULAR SU APLICACIÓN FRENTE AL VENCIMIENTO DE LA PRISIÓN PREVENTIVA ",
+  "sumilla": "PROPONE MODIFICAR EL NUMERAL 1 DEL ARTÍCULO 269 DEL CÓDIGO PROCESAL PENAL, APROBADO POR DECRETO LEGISLATIVO 957, PELIGRO DE FUGA",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-27",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL PARA FORTALECER EL IMPEDIMENTO DE SALIDA DEL PAÍS ANTE EL PELIGRO DE FUGA Y REGULAR SU APLICACIÓN FRENTE AL VENCIMIENTO DE LA PRISIÓN PREVENTIVA"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 204,
+    "nombre": "Marcelo Salazar, José Miguel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 203,
+    "nombre": "Manrique Olivera, Bernardino Jair",
+    "rol": "Coautor"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416854,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODU0/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-968": {
+  "numero": "00968-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-27",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 266 DEL CÓDIGO PROCESAL PENAL PARA FORTALECER LA DETENCIÓN JUDICIAL EN CASO DE FLAGRANCIA, LA PROTECCIÓN DE LAS VÍCTIMAS Y LA EFICACIA DE LA INVESTIGACIÓN PRELIMINAR ",
+  "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 266 DEL CÓDIGO PROCESAL PENAL, DETENCIÓN JUDICIAL EN CASO DE FLAGRANCIA",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-27",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 266 DEL CÓDIGO PROCESAL PENAL PARA FORTALECER LA DETENCIÓN JUDICIAL EN CASO DE FLAGRANCIA, LA PROTECCIÓN DE LAS VÍCTIMAS Y LA EFICACIA DE LA INVESTIGACIÓN PRELIMINAR"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 204,
+    "nombre": "Marcelo Salazar, José Miguel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 203,
+    "nombre": "Manrique Olivera, Bernardino Jair",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416853,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODUz/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-967": {
+  "numero": "00967-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-27",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA SUPRIMIR LA CADUCIDAD DE LAS REQUISITORIAS Y ESTABLECER SU CONTROL JUDICIAL PERIÓDICO.",
+  "sumilla": "PROPONE MODIFICAR EL NUMERAL 4 DEL ARTÍCULO 261 CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957.",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-27",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA SUPRIMIR LA CADUCIDAD DE LAS REQUISITORIAS Y ESTABLECER SU CONTROL JUDICIAL PERIÓDICO."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 204,
+    "nombre": "Marcelo Salazar, José Miguel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 203,
+    "nombre": "Manrique Olivera, Bernardino Jair",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416852,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODUy/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-939": {
+  "numero": "00939-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-25",
+  "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE RESGUARDA LA SOBERANÍA DIGITAL NACIONAL.",
+  "sumilla": "PROPONE RESGUARDAR LA SOBERANÍA DIGITAL NACIONAL A TRAVÉS DE LA INCORPORACIÓN DEL ARTÍCULO 54-A A LA CONSTITUCIÓN POLÍTICA DEL PERÚ.",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-26",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-25",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE RESGUARDA LA SOBERANÍA DIGITAL NACIONAL."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 203,
+    "nombre": "Manrique Olivera, Bernardino Jair",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416770,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2Nzcw/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-929": {
+  "numero": "00929-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA, MINERÍA ARTESANAL Y MINERÍA ANCESTRAL CON RESPETO A LOS DERECHOS HUMANOS Y RESPONSABILIDAD AMBIENTAL.",
+  "sumilla": "PROPONE ESTABLECER EL MARCO JURÍDICO INTEGRAL DE LA PEQUEÑA MINERÍA, LA MINERÍA ARTESANAL Y LA MINERÍA ANCESTRAL.",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Energía y Minas",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA, MINERÍA ARTESANAL Y MINERÍA ANCESTRAL CON RESPETO A LOS DERECHOS HUMANOS Y RESPONSABILIDAD AMBIENTAL."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 242,
+    "nombre": "Sonco Villanueva, Helard Bladimir",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 149,
+    "nombre": "Arminta Valencia, Marleny Bibiana",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 204,
+    "nombre": "Marcelo Salazar, José Miguel",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416723,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzIz/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-921": {
+  "numero": "00921-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEFINE, DESARROLLA Y REGULA EL MONITOREO DE COMUNICACIONES Y LOS DATOS DERIVADOS DE ESTAS, PREVISTO EN EL NUMERAL 1 DEL ARTÍCULO 230 DEL CÓDIGO PROCESAL PENAL.",
+  "sumilla": "PROPONE DEFINIR Y DESARROLLAR EL TÉRMINO MONITOREO PREVISTO EN EL NUMERAL 1 DEL ARTÍCULO 230 CÓDIGO PROCESAL PENAL.",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE DEFINE, DESARROLLA Y REGULA EL MONITOREO DE COMUNICACIONES Y LOS DATOS DERIVADOS DE ESTAS, PREVISTO EN EL NUMERAL 1 DEL ARTÍCULO 230 DEL CÓDIGO PROCESAL PENAL."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416645,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjQ1/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-920": {
+  "numero": "00920-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL COMBATE CONTRA EL COMERCIO ILÍCITO DE EQUIPOS TERMINALES MÓVILES Y LA SEGURIDAD CIUDADANA MEDIANTE LA VERIFICACIÓN Y EL CONTROL POLICIAL PREVENTIVO DEL IMEI",
+  "sumilla": "PROPONE FORTALECER LA LUCHA CONTRA EL COMERCIO ILÍCITO DE EQUIPOS TERMINALES MÓVILES MEDIANTE LA VERIFICACIÓN DEL IMEI Y EL CONTROL POLICIAL PREVENTIVO",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Defensa Nacional y Orden Interno; Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE EL COMBATE CONTRA EL COMERCIO ILÍCITO DE EQUIPOS TERMINALES MÓVILES Y LA SEGURIDAD CIUDADANA MEDIANTE LA VERIFICACIÓN Y EL CONTROL POLICIAL PREVENTIVO DEL IMEI"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416643,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjQz/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-918": {
+  "numero": "00918-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PUNTO ÚNICO DE DENUNCIA POR ROBO, HURTO O PÉRDIDA DE EQUIPOS TERMINALES MÓVILES",
+  "sumilla": "PROPONE ESTABLECER UN PUNTO ÚNICO DE DENUNCIA POR ROBO, HURTO O PÉRDIDA DE EQUIPOS TERMINALES MÓVILES, A CARGO DE LA POLICÍA NACIONAL DEL PERÚ, DEL CUAL SE DERIVAN DE MANERA SIMULTÁNEA EL BLOQUEO DEL EQUIPO TERMINAL MÓVIL Y DE LA TARJETA SIM, Y LA SUSPENSIÓN DEL SERVICIO PÚBLICO MÓVIL A CARGO DE LAS EMPRESAS OPERADORAS, ADEMÁS DEL REGISTRO DE LA DENUNCIA O REPORTE DEL HECHO",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Defensa Nacional y Orden Interno; Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PUNTO ÚNICO DE DENUNCIA POR ROBO, HURTO O PÉRDIDA DE EQUIPOS TERMINALES MÓVILES"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   },
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 204,
+    "nombre": "Marcelo Salazar, José Miguel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416641,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjQx/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-914": {
+  "numero": "00914-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PREVENCIÓN Y SANCIÓN DEL ACOSO POLÍTICO CONTRA LAS MUJERES EN LA VIDA POLÍTICA.",
+  "sumilla": "PROPONE MODIFICAR LOS ARTÍCULOS 2, 4 Y 5 EN LA LEY 31155, LEY QUE PREVIENE Y SANCIONA EL ACOSO CONTRA LAS MUJERES EN LA VIDA POLÍTICA.",
+  "bancada_autor": "Multipartidario",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PREVENCIÓN Y SANCIÓN DEL ACOSO POLÍTICO CONTRA LAS MUJERES EN LA VIDA POLÍTICA."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 179,
+    "nombre": "Fernandez Nina, Nery Rodolfo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 183,
+    "nombre": "García Huby, Fernando Alberto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 152,
+    "nombre": "Benítez Barrionuevo, Jessica",
+    "rol": "Coautor"
+   },
+   {
+    "id": 250,
+    "nombre": "Uribe Sáenz, Romina Alejandra",
+    "rol": "Coautor"
+   },
+   {
+    "id": 174,
+    "nombre": "Duarte Patiño de Pezet, Carmen Georgina",
+    "rol": "Coautor"
+   },
+   {
+    "id": 143,
+    "nombre": "Alayza Maccera, Rossana Herminia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 150,
+    "nombre": "Avendaño Vilca, Giannina Iris",
+    "rol": "Coautor"
+   },
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 178,
+    "nombre": "Fernández González, Svieta Valia",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416637,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjM3/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
+ "D-912": {
+  "numero": "00912-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN PARA VÍCTIMAS DIRECTAS E INDIRECTAS DEL FEMINICIDIO ",
+  "sumilla": "PROPONE MODIFICAR LOS ARTÍCULOS 1, 2, 3, 4, 5, 6 Y TERCERA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO DE URGENCIA 005-2020 QUE ESTABLECE UNA ASISTENCIA ECONÓMICA PARA CONTRIBUIR A LA PROTECCIÓN SOCIAL Y EL DESARROLLO INTEGRAL DE LAS VÍCTIMAS INDIRECTAS DE FEMINICIDIO",
+  "bancada_autor": "Ahora Nación",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos; Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN PARA VÍCTIMAS DIRECTAS E INDIRECTAS DEL FEMINICIDIO"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 194,
+    "nombre": "Huilca Flores, Indira Isabel",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 168,
+    "nombre": "Colchado Huamani, Harvey Julio",
+    "rol": "Coautor"
+   },
+   {
+    "id": 192,
+    "nombre": "Holguín Loaiza, César Augusto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 156,
+    "nombre": "Buitrón Martínez, Freshman",
+    "rol": "Coautor"
+   },
+   {
+    "id": 213,
+    "nombre": "Muedas Balbiese, César Augusto",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416635,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjM1/pdf",
+  "cusco": {
+   "192": "Coautor"
+  }
+ },
  "D-878": {
   "numero": "00878-2026-2031-CD",
   "camara": "D",
@@ -1130,9 +1882,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA DE MODIFICACIÓN DE LA LEY 27692 DE CREACIÓN DE LA AGENCIA PERUANA DE COOPERACIÓN INTERNACIONAL (APCI) ",
   "sumilla": "PROPONE MODIFICAR Y DEROGAR PARCIALMENTE DIVERSOS ARTÍCULOS DE LA LEY 27692, LEY DE CREACIÓN DE LA AGENCIA PERUANA DE COOPERACIÓN INTERNACIONAL (APCI), CON LA FINALIDAD DE MEJORAR LOS PROCEDIMIENTOS DE SUPERVISIÓN Y FISCALIZACIÓN DE LA COOPERACIÓN TÉCNICA INTERNACIONAL",
   "bancada_autor": "Ahora Nación",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores; Modernización de la Gestión del Estado y Contraloría",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -1195,9 +1953,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27336 PARA AMPLIAR LAS COMPETENCIAS DEL OSIPTEL EN MATERIA DE SUPERVISIÓN DE PLATAFORMAS DIGITALES DE INTERACCIÓN SOCIAL.",
   "sumilla": "PROPONE AMPLIAR LAS COMPETENCIAS DEL ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES (OSIPTEL).",
   "bancada_autor": "Ahora Nación",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Infraestructura, Vivienda y Transportes",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -4002,14 +4766,20 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 2 Y 3 DE LA LEY N.° 32712 PARA AMPLIAR EL ÁMBITO DE COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES EN FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL; Y GARANTIZAR LA CONTINUIDAD DE LAS INVERSIONES, CONVENIOS Y PROCEDIMIENTOS ADMINISTRATIVOS EN TRÁMITE",
   "sumilla": "PROPONE MODIFICAR LOS ARTÍCULOS 2 Y 3 DE LA LEY N.° 32712, LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL, CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA, PRECISANDO Y AMPLIANDO LAS UNIDADES Y ESPECIALIDADES POLICIALES EN ORDEN Y SEGURIDAD, INVESTIGACIÓN CRIMINAL, CRIMINALÍSTICA, SALUD Y EDUCACIÓN POLICIAL",
   "bancada_autor": "Ahora Nación",
-  "estado": "EN COMISIÓN",
+  "estado": "CON DICTAMEN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "CON DICTAMEN",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría",
+    "detalle": "POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 32712 —LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA— Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE. (DERIVADO A RELATORIA CON FECHA 27 DE NOVIEMBRE DE 2026 CON RU 77699-CD)."
+   },
    {
     "fecha": "2026-10-09",
     "estado": "EN COMISIÓN",
     "comisiones": "Modernización de la Gestión del Estado y Contraloría",
-    "detalle": ""
+    "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 27 DE OCTUBRE DE 2026, ACORDÓ DAR CARÁCTER DE URGENTE"
    },
    {
     "fecha": "2026-10-06",
@@ -5638,9 +6408,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE CREA EL SISTEMA NACIONAL DE BECAS (SNAB).",
   "sumilla": "PROPONE CREAR EL SISTEMA NACIONAL DE BECAS (SNAB) COMO SISTEMA FUNCIONAL DEL ESTADO PERUANO.",
   "bancada_autor": "Ahora Nación",
-  "estado": "EN COMISIÓN",
+  "estado": "Archivado de Plano",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "Archivado de Plano",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría",
+    "detalle": ""
+   },
    {
     "fecha": "2026-08-25",
     "estado": "EN COMISIÓN",
@@ -6208,9 +6984,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 63 DE LA LEY N.º 27972, LEY ORGÁNICA DE MUNICIPALIDADES",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 63 DE LA LEY N.º 27972, LEY ORGÁNICA DE MUNICIPALIDADES, RESTRICCIONES DE CONTRATACIÓN",
   "bancada_autor": "Ahora Nación",
-  "estado": "EN COMISIÓN",
+  "estado": "CON DICTAMEN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "CON DICTAMEN",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría",
+    "detalle": "EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, A FIN DE AUTORIZAR EXCEPCIONALMENTE LA POSTULACIÓN DE LOS SERVIDORES, EMPLEADOS Y OBREROS MUNICIPALES A LOS PROGRAMAS MUNICIPALES DE VIVIENDA – PROMUVI (DERIVADO A RELATORÍA 27/11/2026 CON RU 78267-CD)"
+   },
    {
     "fecha": "2026-08-25",
     "estado": "EN COMISIÓN",
@@ -6946,6 +7728,67 @@
   "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDExNjIy/pdf",
   "cusco": {
    "192": "Coautor"
+  }
+ },
+ "D-971": {
+  "numero": "00971-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-27",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA INSTITUCIONALIZACIÓN DE LA ACADEMIA MAYOR DE LA LENGUA QUECHUA.",
+  "sumilla": "PROPONE MODIFICAR LOS ARTÍCULOS 1 Y 7 DE LA LEY 25260, QUE CREA LA ACADEMIA MAYOR DE LA LENGUA QUECHUA. A FIN DE LOGRAR SU INSTITUCIONALIZACIÓN Y PUEDA CONTINUAR CON SUS FINES DE VELAR POR LA PUREZA DE LA LENGUA QUECHUA Y SU EXPANSIÓN IDIOMÁTICA.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "PRESENTADO",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE DISPONE LA INSTITUCIONALIZACIÓN DE LA ACADEMIA MAYOR DE LA LENGUA QUECHUA."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 205,
+    "nombre": "Márquez Huanca, Analí",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 187,
+    "nombre": "Guevara Ramírez, Jessica Roxana",
+    "rol": "Coautor"
+   },
+   {
+    "id": 198,
+    "nombre": "Lavado Valdivia, Marino Teófilo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   },
+   {
+    "id": 261,
+    "nombre": "Zunini Yerren, Ernesto Alonzo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416862,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODYy/pdf",
+  "cusco": {
+   "205": "Autor principal",
+   "226": "Coautor"
   }
  },
  "D-855": {
@@ -8679,6 +9522,310 @@
    "205": "Coautor"
   }
  },
+ "D-952": {
+  "numero": "00952-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE EL DESARROLLO SOSTENIBLE DEL CULTIVO, PRODUCCIÓN Y APROVECHAMIENTO INDUSTRIAL DEL YUTE EN LA AMAZONÍA PERUANA.",
+  "sumilla": "PROPONE CONTRIBUIR A LA DIVERSIFICACIÓN PRODUCTIVA DE LA AMAZONÍA, AL DESARROLLO ECONÓMICO DE LOS PRODUCTORES AGRARIOS Y AL FORTALECIMIENTO DE LAS ASOCIACIONES, COOPERATIVAS Y EMPRENDIMIENTOS VINCULADOS AL YUTE, DEFINIDO POR LA LEY  27037.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Desarrollo Agrario",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-26",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE EL DESARROLLO SOSTENIBLE DEL CULTIVO, PRODUCCIÓN Y APROVECHAMIENTO INDUSTRIAL DEL YUTE EN LA AMAZONÍA PERUANA."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 195,
+    "nombre": "Isla Rojas, Azucena",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 243,
+    "nombre": "Soto Ferrari, Luz Mérida",
+    "rol": "Coautor"
+   },
+   {
+    "id": 253,
+    "nombre": "Varas Seguin, Daniel Jefferson",
+    "rol": "Coautor"
+   },
+   {
+    "id": 261,
+    "nombre": "Zunini Yerren, Ernesto Alonzo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 178,
+    "nombre": "Fernández González, Svieta Valia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 205,
+    "nombre": "Márquez Huanca, Analí",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416792,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2Nzky/pdf",
+  "cusco": {
+   "205": "Coautor"
+  }
+ },
+ "D-919": {
+  "numero": "00919-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE INCORPORA EL DERECHO A LA CONSULTA PREVIA DE LOS PUEBLOS INDÍGENAS U ORIGINARIOS EN LA CONSTITUCIÓN.",
+  "sumilla": "PROPONE INCORPORAR EL NUMERAL 25 AL ARTÍCULO 2 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE INCORPORA EL DERECHO A LA CONSULTA PREVIA DE LOS PUEBLOS INDÍGENAS U ORIGINARIOS EN LA CONSTITUCIÓN."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 261,
+    "nombre": "Zunini Yerren, Ernesto Alonzo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 202,
+    "nombre": "Manay Pillaca, Alejandro José",
+    "rol": "Coautor"
+   },
+   {
+    "id": 185,
+    "nombre": "Gonzales Delgado, Gabriel Robertino",
+    "rol": "Coautor"
+   },
+   {
+    "id": 248,
+    "nombre": "Tito Rojas, César Hugo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 205,
+    "nombre": "Márquez Huanca, Analí",
+    "rol": "Coautor"
+   },
+   {
+    "id": 255,
+    "nombre": "Villanueva Calderón, Juan Amílcar",
+    "rol": "Coautor"
+   },
+   {
+    "id": 218,
+    "nombre": "Palomino Casavilca, Catherin Norma",
+    "rol": "Coautor"
+   },
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 196,
+    "nombre": "Jibaja Ramos, Luis Ángel",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416642,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjQy/pdf",
+  "cusco": {
+   "205": "Coautor"
+  }
+ },
+ "D-917": {
+  "numero": "00917-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 117 DE LA LEY 30220, LEY UNIVERSITARIA, PARA PREVENIR LA ELUSIÓN FISCAL EN ACTIVIDADES COMERCIALES DE LAS UNIVERSIDADES PRIVADAS.",
+  "sumilla": "PROPONE MODIFICAR EL SEGUNDO PÁRRAFO DEL ARTÍCULO 117 DE LA LEY 30220, LEY UNIVERSITARIA.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte; Economía, Banca, Finanzas e Inteligencia Financiera",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 117 DE LA LEY 30220, LEY UNIVERSITARIA, PARA PREVENIR LA ELUSIÓN FISCAL EN ACTIVIDADES COMERCIALES DE LAS UNIVERSIDADES PRIVADAS."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 261,
+    "nombre": "Zunini Yerren, Ernesto Alonzo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 255,
+    "nombre": "Villanueva Calderón, Juan Amílcar",
+    "rol": "Coautor"
+   },
+   {
+    "id": 218,
+    "nombre": "Palomino Casavilca, Catherin Norma",
+    "rol": "Coautor"
+   },
+   {
+    "id": 196,
+    "nombre": "Jibaja Ramos, Luis Ángel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 202,
+    "nombre": "Manay Pillaca, Alejandro José",
+    "rol": "Coautor"
+   },
+   {
+    "id": 185,
+    "nombre": "Gonzales Delgado, Gabriel Robertino",
+    "rol": "Coautor"
+   },
+   {
+    "id": 248,
+    "nombre": "Tito Rojas, César Hugo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 205,
+    "nombre": "Márquez Huanca, Analí",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416640,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjQw/pdf",
+  "cusco": {
+   "205": "Coautor"
+  }
+ },
+ "D-916": {
+  "numero": "00916-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 31498, LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ, Y RESTITUYE EL TEXTO ORIGINAL DE LAS LEYES 28044, 28628 Y 31224",
+  "sumilla": "PROPONE DEROGAR EN SU INTEGRIDAD LA LEY 31498, LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ, ASÍ COMO RESTITUIR EL TEXTO ORIGINAL DE LAS DISPOSICIONES MODIFICADAS POR DICHA NORMA EN LA LEY 28044, LEY GENERAL DE EDUCACIÓN; EN LA LEY 28628, LEY QUE REGULA LA PARTICIPACIÓN DE LAS ASOCIACIONES DE PADRES DE FAMILIA EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS; Y EN LA LEY 31224, LEY DE ORGANIZACIÓN Y FUNCIONES DEL MINISTERIO DE EDUCACIÓN\n",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 31498, LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ, Y RESTITUYE EL TEXTO ORIGINAL DE LAS LEYES 28044, 28628 Y 31224"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 261,
+    "nombre": "Zunini Yerren, Ernesto Alonzo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 202,
+    "nombre": "Manay Pillaca, Alejandro José",
+    "rol": "Coautor"
+   },
+   {
+    "id": 255,
+    "nombre": "Villanueva Calderón, Juan Amílcar",
+    "rol": "Coautor"
+   },
+   {
+    "id": 185,
+    "nombre": "Gonzales Delgado, Gabriel Robertino",
+    "rol": "Coautor"
+   },
+   {
+    "id": 218,
+    "nombre": "Palomino Casavilca, Catherin Norma",
+    "rol": "Coautor"
+   },
+   {
+    "id": 248,
+    "nombre": "Tito Rojas, César Hugo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 196,
+    "nombre": "Jibaja Ramos, Luis Ángel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 205,
+    "nombre": "Márquez Huanca, Analí",
+    "rol": "Coautor"
+   },
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416639,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjM5/pdf",
+  "cusco": {
+   "205": "Coautor"
+  }
+ },
  "D-903": {
   "numero": "00903-2026-2031-CD",
   "camara": "D",
@@ -8686,9 +9833,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA SEGUNDA VUELTA PARA LA ELECCIÓN DE LA ALCALDÍA METROPOLITANA DE LIMA Y FORTALECE LA REPRESENTACIÓN DEL CONCEJO METROPOLITANO.",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 23 DE LA LEY 26864, LEY DE ELECCIONES MUNICIPALES Y ESTABLECER UN RÉGIMEN ESPECIAL DE SEGUNDA ELECCIÓN PARA LA ALCALDÍA METROPOLITANA DE LIMA CUANDO NINGUNA LISTA ALCANZA, EN LA PRIMERA ELECCIÓN, EL TREINTA POR CIENTO DE LOS VOTOS VÁLIDOS, Y REGULA LA ELECCIÓN PROPORCIONAL DE LOS REGIDORES METROPOLITANOS.",
   "bancada_autor": "Juntos por el Perú",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -8756,9 +9909,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA SOBRE EL EJERCICIO Y REEMPLAZO DEL CARGO DE ALCALDE Y PRECISA LA APLICACIÓN DE LA PROHIBICIÓN DE REELECCIÓN INMEDIATA.",
   "sumilla": "PROPONE FORTALECER LA TRANSPARENCIA Y LA TRAZABILIDAD DEL EJERCICIO DEL CARGO DE ALCALDE, POR ELECCIÓN O POR REEMPLAZO, MEDIANTE LA INCORPORACIÓN DE DISPOSICIONES EN LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y EN LA LEY  26864, LEY DE ELECCIONES MUNICIPALES.",
   "bancada_autor": "Juntos por el Perú",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -8816,9 +9975,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS PARA FORTALECER LA PREVENCIÓN, ATENCIÓN, SEGUIMIENTO Y CONTRARRESTAR LA VIOLENCIA COMO EL ACOSO ESCOLAR.",
   "sumilla": "PROPONE MODIFICAR LA LEY 29719, LEY QUE PROMUEVE LA CONVIVENCIA SIN VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS.",
   "bancada_autor": "Juntos por el Perú",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -10343,6 +11508,687 @@
    "226": "Coautor"
   }
  },
+ "D-960": {
+  "numero": "00960-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE EL DESARROLLO Y LA COMERCIALIZACIÓN DE LA ARTESANÍA TRADICIONAL DEL DEPARTAMENTO DE JUNÍN",
+  "sumilla": "PROPONE PROMOVER EL DESARROLLO, LA PRODUCCIÓN Y LA COMERCIALIZACIÓN DE LA ARTESANÍA TRADICIONAL DEL DEPARTAMENTO DE JUNÍN, FORTALECIENDO LAS CAPACIDADES DE LOS ARTESANOS Y CONTRIBUYENDO A LA PRESERVACIÓN DE LA IDENTIDAD CULTURAL REGIONAL",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Producción, Comercio Exterior y Turismo",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-26",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE EL DESARROLLO Y LA COMERCIALIZACIÓN DE LA ARTESANÍA TRADICIONAL DEL DEPARTAMENTO DE JUNÍN"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 227,
+    "nombre": "Perez Quispe, Jessica Sadith",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416813,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODEz/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-959": {
+  "numero": "00959-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, LA INDUSTRIALIZACIÓN DESCENTRALIZADA, LA INNOVACIÓN TECNOLÓGICA Y LA GENERACIÓN DE EMPLEO FORMAL EN LAS NUEVE PROVINCIAS DEL DEPARTAMENTO DE JUNÍN.",
+  "sumilla": "PROPONE IMPULSAR EL DESARROLLO ECONÓMICO Y PRODUCTIVO DEL DEPARTAMENTO DE JUNÍN MEDIANTE LA INDUSTRIALIZACIÓN DESCENTRALIZADA DE SUS NUEVE PROVINCIAS, PROMOVIENDO LA TRANSFORMACIÓN DE MATERIAS PRIMAS, EL FORTALECIMIENTO DE LAS MYPE Y COOPERATIVAS, LA INNOVACIÓN TECNOLÓGICA Y EL ACCESO A NUEVOS MERCADOS.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Producción, Comercio Exterior y Turismo",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-26",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, LA INDUSTRIALIZACIÓN DESCENTRALIZADA, LA INNOVACIÓN TECNOLÓGICA Y LA GENERACIÓN DE EMPLEO FORMAL EN LAS NUEVE PROVINCIAS DEL DEPARTAMENTO DE JUNÍN."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 227,
+    "nombre": "Perez Quispe, Jessica Sadith",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416810,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODEw/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-958": {
+  "numero": "00958-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA SEGURIDAD CIUDADANA EN EL DEPARTAMENTO DE JUNÍN",
+  "sumilla": "PROPONE FORTALECER LA SEGURIDAD CIUDADANA EN LAS NUEVE PROVINCIAS DEL DEPARTAMENTO DE JUNÍN, MEDIANTE EL IMPULSO DE ACCIONES COORDINADAS ENTRE EL MINISTERIO DEL INTERIOR, LA POLICÍA NACIONAL, EL GOBIERNO REGIONAL Y LOS GOBIERNOS LOCALES ",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Defensa Nacional y Orden Interno",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-26",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA SEGURIDAD CIUDADANA EN EL DEPARTAMENTO DE JUNÍN"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 227,
+    "nombre": "Perez Quispe, Jessica Sadith",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416809,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODA5/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-957": {
+  "numero": "00957-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA ATENCIÓN Y PROTECCIÓN DE LAS MUJERES VÍCTIMAS DE VIOLENCIA EN LAS COMUNIDADES RURALES DEL DEPARTAMENTO DE JUNÍN.",
+  "sumilla": "PROPONE FORTALECER LOS MECANISMOS DE ATENCIÓN, PROTECCIÓN Y ORIENTACIÓN A LAS MUJERES VÍCTIMAS DE VIOLENCIA EN LAS COMUNIDADES RURALES Y CENTROS POBLADOS ALEJADOS DEL DEPARTAMENTO DE JUNÍN, GARANTIZANDO EL ACCESO OPORTUNO A LOS SERVICIOS DEL ESTADO.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-26",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA ATENCIÓN Y PROTECCIÓN DE LAS MUJERES VÍCTIMAS DE VIOLENCIA EN LAS COMUNIDADES RURALES DEL DEPARTAMENTO DE JUNÍN."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 227,
+    "nombre": "Perez Quispe, Jessica Sadith",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416808,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODA4/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-934": {
+  "numero": "00934-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA FINAL DE LA LEY 32520, A FIN DE VIABILIZAR EL PROCESO DE INCORPORACIÓN DE LOS SERVIDORES DE LA  SUPERINTENDENCIA NACIONAL DE MIGRACIONES AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728",
+  "sumilla": "PROPONE MODIFICAR LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA FINAL DE LA LEY 32520, LEY QUE ELIMINA LA DISCRIMINACIÓN LABORAL Y AUTORIZA A LA SUPERINTENDENCIA NACIONAL DE MIGRACIONES INCORPORAR AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO, A LOS TRABAJADORES QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS, A PLAZO INDETERMINADO ",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Economía, Banca, Finanzas e Inteligencia Financiera; Defensa Nacional y Orden Interno",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA FINAL DE LA LEY 32520, A FIN DE VIABILIZAR EL PROCESO DE INCORPORACIÓN DE LOS SERVIDORES DE LA  SUPERINTENDENCIA NACIONAL DE MIGRACIONES AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 202,
+    "nombre": "Manay Pillaca, Alejandro José",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 225,
+    "nombre": "Pérez Alccahuaman, Jesús",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416738,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzM4/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-933": {
+  "numero": "00933-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA, MINERÍA ARTESANAL Y MINERÍA ANCESTRAL.",
+  "sumilla": "PROPONE ESTABLECER EL MARCO JURÍDICO DE LA PEQUEÑA MINERÍA, LA MINERÍA ARTESANAL Y LA MINERÍA ANCESTRAL, PARA REGULAR EL PROCESO DE FORMALIZACIÓN MINERA Y EL REGISTRO INTEGRALES DE FORMALIZACIÓN MINERA (REINFO).",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Energía y Minas",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA DE LA PEQUEÑA MINERÍA, MINERÍA ARTESANAL Y MINERÍA ANCESTRAL."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 218,
+    "nombre": "Palomino Casavilca, Catherin Norma",
+    "rol": "Coautor"
+   },
+   {
+    "id": 230,
+    "nombre": "Poma Huamani, Haydee Celinda",
+    "rol": "Coautor"
+   },
+   {
+    "id": 158,
+    "nombre": "Cahuaza Mitivire, Oswar Elbis",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416727,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzI3/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-932": {
+  "numero": "00932-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE CONCEDE AMNISTÍA POR HECHOS VINCULADOS A LA CRISIS POLÍTICA, INSTITUCIONAL Y SOCIAL DESARROLLADA EN EL CONTEXTO DEL GOBIERNO DE PEDRO CASTILLO TERRONES Y POSTERIORES CONSECUENCIAS, ENTRE EL 28 DE JULIO DE 2021 Y EL 31 DE DICIEMBRE DE 2023",
+  "sumilla": "PROPONE CONCEDER AMNISTÍA RESPECTO DE LOS HECHOS QUE HAYA DADO LUGAR A ATRIBUCIONES DE RESPONSABILIDAD PENAL, OCURRIDOS ENTRE EL 28 DE JULIO DE 2021 Y EL 31 DE DICIEMBRE DE 2023, QUE GUARDEN UNA VINCULACIÓN DIRECTA Y OBJETIVAMENTE VERIFICABLE CON LA CRISIS POLÍTICA, INSTITUCIONAL Y SOCIAL DESARROLLADA DURANTE EL GOBIERNO DE PEDRO CASTILLO TERRONES Y SUS CONSECUENCIAS, CONFORME A LOS SUPUESTOS, CONDICIONES Y EXCLUSIONES ESTABLECIDOS EN LA PRESENTE LEY ",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE CONCEDE AMNISTÍA POR HECHOS VINCULADOS A LA CRISIS POLÍTICA, INSTITUCIONAL Y SOCIAL DESARROLLADA EN EL CONTEXTO DEL GOBIERNO DE PEDRO CASTILLO TERRONES Y POSTERIORES CONSECUENCIAS, ENTRE EL 28 DE JULIO DE 2021 Y EL 31 DE DICIEMBRE DE 2023"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 220,
+    "nombre": "Paredes Navarro, Yenifer Noelia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 225,
+    "nombre": "Pérez Alccahuaman, Jesús",
+    "rol": "Coautor"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 202,
+    "nombre": "Manay Pillaca, Alejandro José",
+    "rol": "Coautor"
+   },
+   {
+    "id": 248,
+    "nombre": "Tito Rojas, César Hugo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 150,
+    "nombre": "Avendaño Vilca, Giannina Iris",
+    "rol": "Coautor"
+   },
+   {
+    "id": 223,
+    "nombre": "Peña Córdova, Olver",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 230,
+    "nombre": "Poma Huamani, Haydee Celinda",
+    "rol": "Coautor"
+   },
+   {
+    "id": 178,
+    "nombre": "Fernández González, Svieta Valia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 166,
+    "nombre": "Chipana Condori, Graciela",
+    "rol": "Coautor"
+   },
+   {
+    "id": 196,
+    "nombre": "Jibaja Ramos, Luis Ángel",
+    "rol": "Coautor"
+   },
+   {
+    "id": 218,
+    "nombre": "Palomino Casavilca, Catherin Norma",
+    "rol": "Coautor"
+   },
+   {
+    "id": 158,
+    "nombre": "Cahuaza Mitivire, Oswar Elbis",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416726,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzI2/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-931": {
+  "numero": "00931-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28456 ARTÍCULO 10-A SOBRE EL TRABAJO DEL TECNÓLOGO MÉDICO EN EL ÁREA DE TERAPIA FÍSICA Y REHABILITACIÓN.",
+  "sumilla": "PROPONE MODIFICAR LA LEY 28456, LEY DEL TRABAJO DEL PROFESIONAL DE LA SALUD TECNÓLOGO MÉDICO, MEDIANTE LA INCORPORACIÓN DEL ARTÍCULO 10-A, A FIN DE DELIMITAR LAS FUNCIONES DEL TECNÓLOGO MÉDICO EN EL ÁREA DE TERAPIA FÍSICA Y REHABILITACIÓN.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Trabajo y Seguridad Social",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 28456 ARTÍCULO 10-A SOBRE EL TRABAJO DEL TECNÓLOGO MÉDICO EN EL ÁREA DE TERAPIA FÍSICA Y REHABILITACIÓN."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 185,
+    "nombre": "Gonzales Delgado, Gabriel Robertino",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 244,
+    "nombre": "Sulca Castillo, Pilar",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416724,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzI0/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-930": {
+  "numero": "00930-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1293 QUE DECLARA DE INTERÉS NACIONAL LA FORMALIZACIÓN DE LAS ACTIVIDADES DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+  "sumilla": "PROPONE PRORROGAR DE MANERA EXCEPCIONAL, Y POR ÚNICA VEZ, EL PLAZO DE VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL APLICABLE A LAS ACTIVIDADES QUE REALIZAN LOS SUJETOS DE LA PEQUEÑA MINERÍA Y LA MINERÍA ARTESANAL REGISTRADOS EN EL REGISTRO INTEGRAL DE FORMALIZACIÓN MINERA (REINFO)",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Energía y Minas",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1293 QUE DECLARA DE INTERÉS NACIONAL LA FORMALIZACIÓN DE LAS ACTIVIDADES DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 219,
+    "nombre": "Palomino Pacheco, Amalia Emilia",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 225,
+    "nombre": "Pérez Alccahuaman, Jesús",
+    "rol": "Coautor"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 230,
+    "nombre": "Poma Huamani, Haydee Celinda",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 158,
+    "nombre": "Cahuaza Mitivire, Oswar Elbis",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416725,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzI1/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-928": {
+  "numero": "00928-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL PARA FORTALECER LA ACUSACIÓN FISCAL FUNDADA E INDIVIDUALIZADA, PROHIBIR LA IMPUTACIÓN GLOBALIZADA Y PROMOVER LA CONCLUSIÓN DEL JUICIO ORAL EN SESENTA DÍAS.",
+  "sumilla": "PROPONE MODIFICAR LOS ARTÍCULOS 349, 350 Y 360 DEL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER EL DEBIDO PROCESO, EL DERECHO DE DEFENSA, LA IMPUTACIÓN NECESARIA Y LA CELERIDAD PROCESAL.",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PROCESAL PENAL PARA FORTALECER LA ACUSACIÓN FISCAL FUNDADA E INDIVIDUALIZADA, PROHIBIR LA IMPUTACIÓN GLOBALIZADA Y PROMOVER LA CONCLUSIÓN DEL JUICIO ORAL EN SESENTA DÍAS."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 218,
+    "nombre": "Palomino Casavilca, Catherin Norma",
+    "rol": "Coautor"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 244,
+    "nombre": "Sulca Castillo, Pilar",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416708,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzA4/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
+ "D-923": {
+  "numero": "00923-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL A FIN DE PROTEGER LOS DERECHOS PATRIMONIALES DERIVADOS DE LA UNIÓN DE HECHO EN LOS ACTOS A TÍTULO GRATUITO",
+  "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 326 DEL CÓDIGO CIVIL PARA PROTEGER LOS DERECHOS DE PROPIEDAD OBTENIDOS DE UNIONES DE HECHO A TRAVÉS DE ACTOS DE DISPOSICIÓN A TÍTULO GRATUITO DESTINADOS A AFECTAR BIENES COMUNES A SER LIQUIDADOS",
+  "bancada_autor": "Juntos por el Perú",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL A FIN DE PROTEGER LOS DERECHOS PATRIMONIALES DERIVADOS DE LA UNIÓN DE HECHO EN LOS ACTOS A TÍTULO GRATUITO"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 142,
+    "nombre": "Aguirre Ramos, Marlon Alberto",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 226,
+    "nombre": "Pérez Mallqui, Julián Luis",
+    "rol": "Coautor"
+   },
+   {
+    "id": 244,
+    "nombre": "Sulca Castillo, Pilar",
+    "rol": "Coautor"
+   },
+   {
+    "id": 191,
+    "nombre": "Holguín Aguirre, James Arturo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 185,
+    "nombre": "Gonzales Delgado, Gabriel Robertino",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416694,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2Njk0/pdf",
+  "cusco": {
+   "226": "Coautor"
+  }
+ },
  "D-907": {
   "numero": "00907-2026-2031-CD",
   "camara": "D",
@@ -10350,9 +12196,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 27795, LEY DE DEMARCACIÓN Y ORGANIZACIÓN TERRITORIAL, RESPECTO DE LAS ACCIONES DE DEMARCACIÓN TERRITORIAL EN ZONAS DE FRONTERA Y DE INTERÉS NACIONAL",
   "sumilla": "PROPONE MODIFICAR LA LEY 27795, LEY DE DEMARCACIÓN Y ORGANIZACIÓN TERRITORIAL, RESPECTO DE LAS ACCIONES DE DEMARCACIÓN TERRITORIAL EN ZONAS DE FRONTERA Y DE INTERÉS NACIONAL",
   "bancada_autor": "Juntos por el Perú",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -10400,6 +12252,11 @@
     "id": 230,
     "nombre": "Poma Huamani, Haydee Celinda",
     "rol": "Coautor"
+   },
+   {
+    "id": 244,
+    "nombre": "Sulca Castillo, Pilar",
+    "rol": "Adherente"
    }
   ],
   "pdf_id": 416608,
@@ -10415,9 +12272,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE EL LEGADO HISTÓRICO DE LA PROVINCIA DE HUANTA EN LA DEFENSA DE LA EDUCACIÓN GRATUITA Y PROMUEVE LA PRESERVACIÓN DE LA MEMORIA DE LOS MÁRTIRES DEL 22 DE JUNIO DE 1969.",
   "sumilla": "PROPONE RECONOCER LA CONTRIBUCIÓN HISTÓRICA DE LA PROVINCIA DE HUANTA, DEPARTAMENTO DE AYACUCHO, A LA DEFENSA DEL DERECHO A LA EDUCACIÓN GRATUITA.",
   "bancada_autor": "Juntos por el Perú",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -11079,9 +12942,21 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA ATENCIÓN MÉDICA Y LA VIGILANCIA EPIDEMIOLÓGICA PARA LA POBLACIÓN AFECTADA POR LA CONTAMINACIÓN CON METALES PESADOS Y OTRAS SUSTANCIAS QUÍMICAS DERIVADA DE LA ACTIVIDAD MINERA",
   "sumilla": "PROPONE ESTABLECER MEDIDAS IMPERATIVAS PARA LA VIGILANCIA EPIDEMIOLÓGICA Y EL SEGUIMIENTO DE LA SALUD DE LOS HABITANTES DEL TERRITORIO NACIONAL. (DERIVADO A RELATORIA EL 23 DE OCTUBRE DE 2026, CON RU 49752-CD).",
   "bancada_autor": "Juntos por el Perú",
-  "estado": "EN AGENDA DEL PLENO",
+  "estado": "APROBADO",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-26",
+    "estado": "APROBADO",
+    "comisiones": null,
+    "detalle": "ASISTENCIA Y VOTACIÓN - APROBADO"
+   },
+   {
+    "fecha": "2026-11-26",
+    "estado": "EN AGENDA DEL PLENO",
+    "comisiones": null,
+    "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 31189, LEY PARA FORTALECER LA PREVENCIÓN, MITIGACIÓN Y ATENCIÓN DE LA SALUD AFECTADA POR LA CONTAMINACIÓN CON METALES PESADOS Y OTRAS SUSTANCIAS QUÍMICAS, PARA ARTICULAR LA VIGILANCIA EN SALUD CON LA RESPUESTA INTERINSTITUCIONAL A LA EXPOSICIÓN"
+   },
    {
     "fecha": "2026-11-09",
     "estado": "EN AGENDA DEL PLENO",
@@ -11875,6 +13750,67 @@
    "226": "Coautor"
   }
  },
+ "D-927": {
+  "numero": "00927-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-24",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 31989 Y RESTITUYE LA PRIMERA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO LEGISLATIVO 1607.",
+  "sumilla": "PROPONE DEROGAR LA LEY 31989 Y RESTITUIR LA VIGENCIA DE LA PRIMERA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO LEGISLATIVO 1607, DECRETO LEGISLATIVO QUE MODIFICA LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO.",
+  "bancada_autor": "Partido del Buen Gobierno",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-25",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos; Energía y Minas",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-24",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE DEROGA LA LEY 31989 Y RESTITUYE LA PRIMERA DISPOSICIÓN COMPLEMENTARIA FINAL DEL DECRETO LEGISLATIVO 1607."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 175,
+    "nombre": "Espinoza Huillca, Edwin",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 193,
+    "nombre": "Huaman Cornejo, Miguel Félix",
+    "rol": "Coautor"
+   },
+   {
+    "id": 186,
+    "nombre": "Gonzales Polar, Édgar Dember",
+    "rol": "Coautor"
+   },
+   {
+    "id": 212,
+    "nombre": "Molina Soto, Nathaly Milagros",
+    "rol": "Coautor"
+   },
+   {
+    "id": 174,
+    "nombre": "Duarte Patiño de Pezet, Carmen Georgina",
+    "rol": "Coautor"
+   },
+   {
+    "id": 190,
+    "nombre": "Hirache Pizarro, Gloria Charito",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416701,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzAx/pdf",
+  "cusco": {
+   "175": "Autor principal"
+  }
+ },
  "D-909": {
   "numero": "00909-2026-2031-CD",
   "camara": "D",
@@ -11882,9 +13818,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 8 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA REGULAR EL CESE ANTICIPADO DEL COMANDANTE GENERAL DE LA POLICÍA NACIONAL DEL PERÚ ",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 8 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, MODIFICADO POR LA LEY 31570, A FIN DE ESTABLECER UN RÉGIMEN EXCEPCIONAL, OBJETIVO, VERIFICABLE Y DEBIDAMENTE MOTIVADO PARA LA CONCLUSIÓN ANTICIPADA DE LA DESIGNACIÓN DEL COMANDANTE GENERAL DE LA POLICÍA NACIONAL DEL PERÚ",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Defensa Nacional y Orden Interno",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -12016,6 +13958,153 @@
    "175": "Autor principal"
   }
  },
+ "D-938": {
+  "numero": "00938-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-25",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30364. LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, A EFECTOS DE FORTALECER LA RESPUESTA INSTITUCIONAL FRENTE A LA VIOLENCIA FACILITADA POR TECNOLOGÍAS DIGITALES.",
+  "sumilla": "PROPONE MODIFICAR LOS ARTÍCULO 8 Y 32 DE LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR.",
+  "bancada_autor": "Partido del Buen Gobierno",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-26",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Justicia y Derechos Humanos; Inclusión Social, Familia, Mujer y Pueblos Andinos, Amazónicos y Afroperuanos",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-25",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30364. LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, A EFECTOS DE FORTALECER LA RESPUESTA INSTITUCIONAL FRENTE A LA VIOLENCIA FACILITADA POR TECNOLOGÍAS DIGITALES."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 250,
+    "nombre": "Uribe Sáenz, Romina Alejandra",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 143,
+    "nombre": "Alayza Maccera, Rossana Herminia",
+    "rol": "Coautor"
+   },
+   {
+    "id": 174,
+    "nombre": "Duarte Patiño de Pezet, Carmen Georgina",
+    "rol": "Coautor"
+   },
+   {
+    "id": 152,
+    "nombre": "Benítez Barrionuevo, Jessica",
+    "rol": "Coautor"
+   },
+   {
+    "id": 190,
+    "nombre": "Hirache Pizarro, Gloria Charito",
+    "rol": "Coautor"
+   },
+   {
+    "id": 231,
+    "nombre": "Prado Vallejos, Lila Marianela",
+    "rol": "Coautor"
+   },
+   {
+    "id": 186,
+    "nombre": "Gonzales Polar, Édgar Dember",
+    "rol": "Coautor"
+   },
+   {
+    "id": 193,
+    "nombre": "Huaman Cornejo, Miguel Félix",
+    "rol": "Coautor"
+   },
+   {
+    "id": 175,
+    "nombre": "Espinoza Huillca, Edwin",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416749,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzQ5/pdf",
+  "cusco": {
+   "175": "Coautor"
+  }
+ },
+ "D-911": {
+  "numero": "00911-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-23",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONVIVENCIA ESCOLAR Y REGULA MEDIDAS PARA PREVENIR Y ATENDER LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA.",
+  "sumilla": "PROPONE ESTABLECER EL MARCO LEGAL PARA INSTITUCIONALIZAR LA PREVENCIÓN DE LA VIOLENCIA ESCOLAR, EL ACOSO ESCOLAR, EL CIBERACOSO Y LA DISCRIMINACIÓN EN LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA.",
+  "bancada_autor": "Partido del Buen Gobierno",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-23",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONVIVENCIA ESCOLAR Y REGULA MEDIDAS PARA PREVENIR Y ATENDER LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 160,
+    "nombre": "Castrejon Fernandez, Segundo Juan",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 250,
+    "nombre": "Uribe Sáenz, Romina Alejandra",
+    "rol": "Coautor"
+   },
+   {
+    "id": 175,
+    "nombre": "Espinoza Huillca, Edwin",
+    "rol": "Coautor"
+   },
+   {
+    "id": 233,
+    "nombre": "Quispe Candia, Luis Eliseo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 212,
+    "nombre": "Molina Soto, Nathaly Milagros",
+    "rol": "Coautor"
+   },
+   {
+    "id": 190,
+    "nombre": "Hirache Pizarro, Gloria Charito",
+    "rol": "Coautor"
+   },
+   {
+    "id": 186,
+    "nombre": "Gonzales Polar, Édgar Dember",
+    "rol": "Coautor"
+   },
+   {
+    "id": 231,
+    "nombre": "Prado Vallejos, Lila Marianela",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416628,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjI4/pdf",
+  "cusco": {
+   "175": "Coautor"
+  }
+ },
  "D-906": {
   "numero": "00906-2026-2031-CD",
   "camara": "D",
@@ -12023,9 +14112,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PASAJE DIFERENCIADO PARA LA PERSONA ADULTA MAYOR DE 60 AÑOS EN EL TRANSPORTE PÚBLICO TERRESTRE.",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 1 DE LA LEY 26271 E INCORPORAR EL ARTÍCULO 24-A A LA LEY 30490, LEY DE LA PERSONA ADULTA MAYOR A ACCEDER A UN PASAJE DIFERENCIADO EN EL SERVICIO DE TRANSPORTE PÚBLICO TERRESTRE DE PASAJEROS, EN LOS ÁMBITOS URBANO, INTERURBANO E INTERPROVINCIAL.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-24",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Infraestructura, Vivienda y Transportes",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -12108,9 +14203,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA AL DECRETO LEGISLATIVO 1156 MECANISMO DE VERIFICACIÓN PERIÓDICA Y ACTIVACIÓN OBLIGATORIA DE LA EVALUACIÓN ANTE INDICADORES EPIDEMIOLÓGICOS DE ARBOVIROSIS.",
   "sumilla": "PROPONE INCORPORAR AL DECRETO LEGISLATIVO 1156, DECRETO LEGISLATIVO QUE DICTA MEDIDAS DESTINADAS AL SERVICIO PÚBLICO DE SALUD EN LOS CASOS EN QUE EXISTA UN RIESGO ELEVADO O DAÑO A LA SALUD Y LA VIDA DE LAS POBLACIONES.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Salud",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -12183,9 +14284,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA OCTAVA DISPOSICIÓN COMPLEMENTARIA FINAL DE LA LEY 32394 PARA FACILITAR LA EJECUCIÓN CONJUNTA DE INVERSIONES DEL PRIMER NIVEL DE ATENCIÓN MEDIANTE OBRAS POR IMPUESTOS.",
   "sumilla": "PROPONE MODIFICAR EL EPÍGRAFE E INCORPORAR EL NUMERAL 3 EN LA OCTAVA DISPOSICIÓN COMPLEMENTARIA FINAL DE LA LEY 32394, LEY QUE APRUEBA DISPOSICIONES EXTRAORDINARIAS PARA FORTALECER EL DESARROLLO DEL SECTOR TURISMO Y DICTA OTRAS MEDIDAS. CON ELLO SE ESTABLECE UN RÉGIMEN ESPECIAL DE EJECUCIÓN CONJUNTA, MEDIANTE EL MECANISMO DE OBRAS POR IMPUESTOS, DE INVERSIONES EN ESTABLECIMIENTOS DE SALUD DEL PRIMER NIVEL DE ATENCIÓN CON PARTICIPACIÓN DE LA AUTORIDAD NACIONAL DE INFRAESTRUCTURA (ANIN).",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Economía, Banca, Finanzas e Inteligencia Financiera",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -12243,9 +14350,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30057, LEY DEL SERVICIO CIVIL, Y LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS, PARA REGULAR TANTO EL FINANCIAMIENTO, LA CONTRATACIÓN, LA RECUPERACIÓN DE LOS COSTOS DE DEFENSA Y ASESORÍA PÚBLICAS, COMO SU REGISTRO INTEGRADO.",
   "sumilla": "PROPONE ESTABLECER LAS NORMAS PARA LA EVALUACIÓN, CONTRATACIÓN, SEGUIMIENTO, REGISTRO Y RECUPERACIÓN DE LOS COSTOS DEL BENEFICIO RECONOCIDOS EN EL LITERAL I) DEL ARTÍCULO 35 DE LA LEY 30057, Y, COMPLEMENTARIAMENTE, PARA ADECUAR LA CAUSAL DE CONTRATACIÓN NO COMPETITIVA, PREVISTA EN EL LITERAL i) DEL NUMERAL 55.1 DEL ARTÍCULO 55 DE LA LEY 32069, LEY GENERAL DE CONTRACIONES PÚBLICAS.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -12313,9 +14426,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CALIDAD DE LA FORMACIÓN UNIVERSITARIA Y LAS COMPETENCIAS DE LOS PROFESIONALES DE LA SALUD.",
   "sumilla": "PROPONE MODIFICAR LOS NUMERALES 15.1 Y 15.5 DEL ARTÍCULO 15 DE LA LEY 30220, LEY UNIVERSITARIA Y FORTALECER LA CALIDAD DE LA FORMACIÓN UNIVERSITARIA Y LAS COMPETENCIAS DE LOS PROFESIONALES DE LA SALUD MEDIANTE EL LICENCIAMIENTO Y LA ACREDITACIÓN DE LOS PROGRAMAS ACADÉMICOS, LA FORMACIÓN PRÁCTICA PRESENCIAL, LA RECERTIFICACIÓN DE COMPETENCIAS Y EL RECONOCIMIENTO O LA REVALIDACIÓN DE TÍTULOS PROFESIONALES OBTENIDOS EN EL EXTRANJERO.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -12398,9 +14517,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA EQUIDAD EN EL ACCESO Y LA PERMANENCIA EN BECA 18 Y OTRAS BECAS ADMINISTRADAS POR EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO",
   "sumilla": "PROPONE MODIFICAR Y FORTALECER LA EQUIDAD EN EL ACCESO Y LA PERMANENCIA EN BECA 18 Y EN LAS DEMÁS BECAS CONCURSABLES ADMINISTRADAS POR EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO (PRONABEC), MEDIANTE CRITERIOS VERIFICABLES DE PRIORIZACIÓN POR VULNERABILIDAD ECONÓMICA Y FAMILIAR.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12483,9 +14608,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE REGULA EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE DE PERSONAS Y MERCANCÍAS.",
   "sumilla": "PROPONE ESTABLECER UN MARCO NORMATIVO PARA REGULAR EL SERVICIO DE INTERMEDIACIÓN DIGITAL PARA EL TRANSPORTE DE PERSONAS Y MERCANCÍAS EN EL ÁMBITO NACIONAL, REGIONAL Y PROVINCIAL.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Infraestructura, Vivienda y Transportes",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12558,9 +14689,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 1085, CON LA FINALIDAD DE FORTALECER LAS COMPETENCIAS DEL ORGANISMO DE SUPERVISIÓN DE LOS RECURSOS FORESTALES Y DE FAUNA SILVESTRE (OSINFOR).",
   "sumilla": "PROPONE MODIFICAR EL DECRETO LEGISLATIVO 1085.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Medio Ambiente y Sostenibilidad",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12623,9 +14760,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE GARANTIZA LA AUTONOMÍA E INDEPENDENCIA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA EN LA DESIGNACIÓN Y REMOCIÓN DEL JEFE DEL ÓRGANO DE CONTROL INSTITUCIONAL DEL CONGRESO DE LA REPÚBLICA Y REFUERZA LA FISCALIZACIÓN EN EL MARCO DEL DISEÑO PARLAMENTARIO BICAMERAL.",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 19 DE LA LEY 27785, LEY ORGÁNICA DEL SISTEMA NACIONAL DE CONTROL Y DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, A FIN DE ESTABLECER QUE LA DESIGNACIÓN Y SEPARACIÓN DE LOS JEFES DE LOS ÓRGANOS DE CONTROL INSTITUCIONAL DEL CONGRESO DE LA REPÚBLICA SEAN COMPETENCIA EXCLUSIVA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, GARANTIZANDO SU AUTONOMÍA FUNCIONAL, INDEPENDENCIA TÉCNICA Y AUSENCIA DE INJERENCIA POLÍTICA EN EL EJERCICIO DEL CONTROL GUBERNAMENTAL.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12688,9 +14831,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30936, LEY QUE PROMUEVE Y REGULA EL USO DE LA BICICLETA COMO MEDIO DE TRANSPORTE SOSTENIBLE; PARA FOMENTAR EL DESARROLLO DE LA INFRAESTRUCTURA CICLOVIAL SEGURA Y LOS SISTEMAS DE BICICLETAS PÚBLICAS ",
   "sumilla": "PROPONE MODIFICAR LA LEY 30936, LEY QUE PROMUEVE Y REGULA EL USO DE LA BICICLETA COMO MEDIO DE TRANSPORTE SOSTENIBLE; PARA FORTALECER LA PLANIFICACIÓN, IMPLEMENTACIÓN, INTEGRACIÓN Y MANTENIMIENTO DE LA INFRAESTRUCTURA CICLISTA, FACILITAR LA EJECUCIÓN DE INVERSIONES Y MEJORAR LA INFORMACIÓN PARA LA TOMA DE DECISIONES PÚBLICAS",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Infraestructura, Vivienda y Transportes",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12768,9 +14917,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL ARTÍCULO 6 A LA LEY 28858, LEY QUE COMPLEMENTA LA LEY 16053, PARA RECONOCER EXPRESAMENTE LAS COMPETENCIAS PROFESIONALES DEL INGENIERO ZOOTECNISTA.",
   "sumilla": "PROPONE INCORPORAR EL ARTÍCULO 6 A LA LEY 28858, LEY QUE COMPLEMENTA LA LEY 16053, LEY QUE AUTORIZA A LOS COLEGIOS DE ARQUITECTOS DEL PERÚ Y AL COLEGIO DE INGENIEROS DEL PERÚ PARA SUPERVISAR A LOS PROFESIONALES DE ARQUITECTURA E INGENIERÍA DE LA REPÚBLICA, A FIN DE DESARROLLAR Y RECONOCER DE MANERA EXPRESA LAS COMPETENCIAS PROFESIONALES DEL INGENIERO ZOOTECNISTA. ",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Educación, Cultura y Deporte",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12848,9 +15003,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LA COMPETENCIA FARMACÉUTICA Y LA ENTRADA OPORTUNA DE MEDICAMENTOS GENÉRICOS, BIOSIMILARES E INTERCAMBIABLES.",
   "sumilla": "PROPONE PROMOVER LA COMPETENCIA EFECTIVA EN EL MERCADO FARMACÉUTICO.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Salud",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12923,9 +15084,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE RECONOCE LA CONDICIÓN DE ELEGIBLE Y REGULA LA ASIGNACIÓN PROGRESIVA DE PLAZAS EN ESSALUD EN EL MARCO DE LA PROMOCIÓN INTERNA 2025-2026",
   "sumilla": "PROPONE RECONOCER, DE MANERA EXCEPCIONAL, LA CONDICIÓN DE ELEGIBLE DE LOS TRABAJADORES ASISTENCIALES Y ADMINISTRATIVOS DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE APROBARON EL PROCESO DE PROMOCIÓN INTERNA 2025-2026. ",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Trabajo y Seguridad Social; Economía, Banca, Finanzas e Inteligencia Financiera",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -12998,9 +15165,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA DE PREVENCIÓN DE LOS RIESGOS QUE AFECTAN LA INTEGRIDAD PÚBLICA DERIVADOS DEL OFRECIMIENTO, ENTREGA Y RECEPCIÓN DE REGALOS, ATENCIONES Y OTRAS CORTESÍAS EN LAS ENTIDADES DE LA ADMINISTRACIÓN PÚBLICA.",
   "sumilla": "PROPONE REGULAR EL OFRECIMIENTO, LA ENTREGA Y RECEPCIÓN DE REGALOS, ATENCIONES Y OTRAS CORTESÍAS EN LA ADMINISTRACIÓN PÚBLICA, ESTABLECIENDO PROHIBICIONES, EXCEPCIONES, OBLIGACIONES, INFRACCIONES Y RESPONSABILIDADES PARA PREVENIR RIESGOS QUE AFECTEN LA INTEGRIDAD PÚBLICA. ",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -13078,9 +15251,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTÍCULO 28 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, A FIN DE FORTALECER LAS NEGOCIACIONES COLECTIVAS.",
   "sumilla": "PROPONE MODIFICAR EL ARTÍCULO 28 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -13153,9 +15332,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA GARANTIZAR LA AUTENTICIDAD DE LA PROPAGANDA ELECTORAL FRENTE A LAS REDES COORDINADAS INAUTÉNTICAS, ESTABLECIENDO EL CESE DE SU DIFUSIÓN, LA EXCLUSIÓN DEL CANDIDATO RESPONSABLE Y LA SANCIÓN A LA ORGANIZACIÓN POLÍTICA",
   "sumilla": "PROPONE MODIFICAR E INCORPORAR LOS ARTÍCULOS 193-A, 193-8 Y 193-C A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA PROHIBIR LA PROPAGANDA ELECTORAL DIFUNDIDA MEDIANTE REDES COORDINADAS INAUTÉNTICAS Y ESTABLECER, DENTRO DEL PROPIO PROCESO ELECTORAL, SUS CONSECUENCIAS: EL CESE DE LA DIFUSIÓN, LA EXCLUSIÓN DEL CANDIDATO RESPONSABLE Y LA SANCIÓN A LA ORGANIZACIÓN POLÍTICA.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Constitución, Reglamento y Relaciones Exteriores",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -13223,9 +15408,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA TRANSPARENCIA Y EL ACCESO OPORTUNO A MEDICAMENTOS DE ALTO COSTO Y SIN COMPETENCIA EFECTIVA ",
   "sumilla": "PROPONE FORTALECER LA TRANSPARENCIA DE LOS PRECIOS EFECTIVAMENTE PAGADOS EN LA CADENA FARMACÉUTICA, ESTABLECER MEDIDAS EXCEPCIONALES Y PROPORCIONALES FRENTE A MEDICAMENTOS DE ALTO COSTO O MERCADOS SIN COMPETENCIA EFECTIVA, Y ARTICULAR LA EVALUACIÓN DE TECNOLOGÍAS SANITARIAS, LAS DECISIONES DE COBERTURA, LA ADQUISICIÓN Y EL ABASTECIMIENTO OPORTUNO",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Salud",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -13293,9 +15484,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30987, LEY QUE FORTALECE LA PLANIFICACIÓN DE LA PRODUCCIÓN AGRARIA, PARA MEJORAR LA INFORMACIÓN PARA LA TOMA DE DECISIONES DE LOS PRODUCTORES AGRARIOS Y PROMOVER LOS SISTEMAS DE GESTIÓN TERRITORIAL AGRARIA DE LAS ORGANIZACIONES DE USUARIOS DE AGUA.",
   "sumilla": "PROPONE MODIFICAR LOS ARTÍCULOS 1 Y 3 E INCORPORAR LOS ARTÍCULOS 3- A Y 3-B A LA LEY 30987, LEY QUE FORTALECE LA PLANIFICACIÓN DE LA PRODUCCIÓN AGRARIA.",
   "bancada_autor": "Partido del Buen Gobierno",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Desarrollo Agrario",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-18",
     "estado": "PRESENTADO",
@@ -15140,6 +17337,77 @@
    "201": "Autor principal"
   }
  },
+ "D-961": {
+  "numero": "00961-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-27",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30754, LEY MARCO SOBRE CAMBIO CLIMÁTICO",
+  "sumilla": " PROPONE MODIFICAR EL ARTÍCULO 16 DE LA LEY 30754, LEY MARCO SOBRE CAMBIO CLIMÁTICO,  MEDIDAS DE MITIGACIÓN AL CAMBIO CLIMÁTICO\n",
+  "bancada_autor": "Partido Cívico Obras",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-27",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Medio Ambiente y Sostenibilidad",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-27",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30754, LEY MARCO SOBRE CAMBIO CLIMÁTICO"
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 238,
+    "nombre": "Samanez Gonzales Vigil, Jeenny Cristina",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 228,
+    "nombre": "Piñán Mamani, Víctor Eduardo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 159,
+    "nombre": "Camargo Porta, Raúl Jesús",
+    "rol": "Coautor"
+   },
+   {
+    "id": 201,
+    "nombre": "López Letona, Heber",
+    "rol": "Coautor"
+   },
+   {
+    "id": 145,
+    "nombre": "Alvarón De la Cruz, Édgar Adrián",
+    "rol": "Coautor"
+   },
+   {
+    "id": 251,
+    "nombre": "Valqui Calderón, Demetrio Flavio",
+    "rol": "Coautor"
+   },
+   {
+    "id": 189,
+    "nombre": "Hancco Hancco, Dina Irene",
+    "rol": "Coautor"
+   },
+   {
+    "id": 144,
+    "nombre": "Albañil Carmona, Henry Antonio",
+    "rol": "Coautor"
+   }
+  ],
+  "pdf_id": 416830,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODMw/pdf",
+  "cusco": {
+   "201": "Coautor"
+  }
+ },
  "D-898": {
   "numero": "00898-2026-2031-CD",
   "camara": "D",
@@ -15147,9 +17415,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 61 DE LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS, PARA FORTALECER LA VERIFICACIÓN Y LA EJECUCIÓN DE LAS GARANTÍAS FINANCIERAS.",
   "sumilla": "PROPONE FORTALECER LA VERIFICACIÓN Y LA EJECUCIÓN DE LAS GARANTÍAS FINANCIERAS EN LAS CONTRATACIONES PÚBLICAS MEDIANTE LA MODIFICACIÓN DEL NUMERAL 61.7 Y LA INCORPORACIÓN DE LOS NUMERALES 61.13 Y 61.14 AL ARTÍCULO 61 DE LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS.",
   "bancada_autor": "Partido Cívico Obras",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Modernización de la Gestión del Estado y Contraloría; Economía, Banca, Finanzas e Inteligencia Financiera",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-20",
     "estado": "PRESENTADO",
@@ -15202,9 +17476,15 @@
   "titulo": "PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA ATENCIÓN INTEGRAL DE LAS PERSONAS CON FIBROMIALGIA Y PROMUEVE SU INCLUSIÓN LABORAL Y SOCIAL.",
   "sumilla": "PROPONE FORTALECER LA ATENCIÓN INTEGRAL DE LAS PERSONAS CON FIBROMIALGIA, MEDIANTE MEDIDAS ORIENTADAS AL DIAGNÓSTICO OPORTUNO, LA CONTINUIDAD DEL TRATAMIENTO Y LA REHABILITACIÓN, ASÍ COMO PROMOVER SU INCLUSIÓN LABORAL Y SOCIAL.",
   "bancada_autor": "Partido Cívico Obras",
-  "estado": "PRESENTADO",
+  "estado": "EN COMISIÓN",
   "legislatura": "Primera Legislatura Ordinaria 2026",
   "seguimiento": [
+   {
+    "fecha": "2026-11-23",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Salud; Trabajo y Seguridad Social",
+    "detalle": ""
+   },
    {
     "fecha": "2026-11-19",
     "estado": "PRESENTADO",
@@ -16747,6 +19027,122 @@
   "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDExNzI0/pdf",
   "cusco": {
    "201": "Coautor"
+  }
+ },
+ "D-823": {
+  "numero": "00823-2026-2031-CD",
+  "camara": "D",
+  "fecha": "2026-11-10",
+  "titulo": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26834, LEY DE ÁREAS NATURALES PROTEGIDAS PARA FORTALECER LA BIODIVERSIDAD ACUÁTICA.",
+  "sumilla": "PROPONE INCORPORAR EL ARTÍCULO 27-A EN LA LEY 26834, LEY DE ÁREAS NATURALES PROTEGIDAS.",
+  "bancada_autor": "Partido del Buen Gobierno",
+  "estado": "EN COMISIÓN",
+  "legislatura": "Primera Legislatura Ordinaria 2026",
+  "seguimiento": [
+   {
+    "fecha": "2026-11-13",
+    "estado": "EN COMISIÓN",
+    "comisiones": "Medio Ambiente y Sostenibilidad",
+    "detalle": ""
+   },
+   {
+    "fecha": "2026-11-10",
+    "estado": "PRESENTADO",
+    "comisiones": null,
+    "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26834, LEY DE ÁREAS NATURALES PROTEGIDAS PARA FORTALECER LA BIODIVERSIDAD ACUÁTICA."
+   }
+  ],
+  "firmantes": [
+   {
+    "id": 143,
+    "nombre": "Alayza Maccera, Rossana Herminia",
+    "rol": "Autor principal"
+   },
+   {
+    "id": 228,
+    "nombre": "Piñán Mamani, Víctor Eduardo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 261,
+    "nombre": "Zunini Yerren, Ernesto Alonzo",
+    "rol": "Coautor"
+   },
+   {
+    "id": 210,
+    "nombre": "Meneses Crispin, Ángel Renato",
+    "rol": "Coautor"
+   },
+   {
+    "id": 231,
+    "nombre": "Prado Vallejos, Lila Marianela",
+    "rol": "Coautor"
+   },
+   {
+    "id": 200,
+    "nombre": "Llaque Linares, Nora María",
+    "rol": "Coautor"
+   },
+   {
+    "id": 260,
+    "nombre": "Zegarra Sánchez, Carlos Alberto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 238,
+    "nombre": "Samanez Gonzales Vigil, Jeenny Cristina",
+    "rol": "Coautor"
+   },
+   {
+    "id": 174,
+    "nombre": "Duarte Patiño de Pezet, Carmen Georgina",
+    "rol": "Coautor"
+   },
+   {
+    "id": 256,
+    "nombre": "Yalta Sotelo, Carlos Alberto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 152,
+    "nombre": "Benítez Barrionuevo, Jessica",
+    "rol": "Coautor"
+   },
+   {
+    "id": 183,
+    "nombre": "García Huby, Fernando Alberto",
+    "rol": "Coautor"
+   },
+   {
+    "id": 150,
+    "nombre": "Avendaño Vilca, Giannina Iris",
+    "rol": "Coautor"
+   },
+   {
+    "id": 250,
+    "nombre": "Uribe Sáenz, Romina Alejandra",
+    "rol": "Coautor"
+   },
+   {
+    "id": 126,
+    "nombre": "Yarrow Lumbreras, Norma Martina",
+    "rol": "Coautor"
+   },
+   {
+    "id": 258,
+    "nombre": "Yonz Nuñez, Mady Verónica",
+    "rol": "Adherente"
+   },
+   {
+    "id": 201,
+    "nombre": "López Letona, Heber",
+    "rol": "Adherente"
+   }
+  ],
+  "pdf_id": 416722,
+  "pdf": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzIy/pdf",
+  "cusco": {
+   "201": "Adherente"
   }
  },
  "S-16": {
