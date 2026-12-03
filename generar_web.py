@@ -2,20 +2,38 @@
 """Arma la web de fiscalización a partir de los datos ya descargados.
 
 Uso:  python3 generar_web.py   (después de extraer_proyectos.py y votaciones.py)
-Escribe web/index.html: una sola página con los datos incluidos.
+Escribe docs/index.html (la hoja en papel antiguo de hoja.py) y docs/completo.html (la versión anterior,
+con buscador y ficha de cada representante). web/index.html y web/hoja.html son las vistas previas.
 """
 import base64
 import json
+import os
 import re
 import unicodedata
 from datetime import datetime
 from pathlib import Path
 
 import temas
+from hoja import construir
 
 BASE = Path(__file__).resolve().parent
 URL_PUBLICA = "https://fiscalizaperu.ciudadsur.pe/"
 DESCRIPCION = "Qué proponen, cuándo asisten y cómo votan los seis congresistas elegidos por Cusco. Cada dato enlaza al acta oficial del Congreso."
+
+# Vista previa al compartir el enlace (WhatsApp, Facebook, X, LinkedIn, Telegram)
+OG = [
+    '<meta property="og:type" content="website">',
+    '<meta property="og:site_name" content="Fiscaliza Perú">',
+    '<meta property="og:title" content="Fiscaliza Perú - observatorio ciudadano del Congreso desde Cusco">',
+    f'<meta property="og:description" content="{DESCRIPCION}">',
+    f'<meta property="og:url" content="{URL_PUBLICA}">',
+    f'<meta property="og:image" content="{URL_PUBLICA}og.png">',
+    '<meta property="og:image:width" content="1200">',
+    '<meta property="og:image:height" content="630">',
+    '<meta property="og:image:alt" content="Fiscaliza Perú: la Cámara de Diputados y los representantes de Cusco">',
+    '<meta property="og:locale" content="es_PE">',
+    '<meta name="twitter:card" content="summary_large_image">',
+]
 
 
 def slug(texto):
@@ -82,7 +100,8 @@ def main():
         e["_temas"] = temas.clasificar(e["asunto"]) if e["tipo"] == "VOTACIÓN" else []
 
     datos = {
-        "actualizado": datetime.now().strftime("%Y-%m-%d"),
+        # FISCALIZA_FECHA=AAAA-MM-DD regenera la web con la fecha de la última actualización (p. ej. al cambiar el diseño a mitad de semana).
+        "actualizado": os.environ.get("FISCALIZA_FECHA") or datetime.now().strftime("%Y-%m-%d"),
         "congresistas": [dict(id=str(c["id"]), slug=slug(c["corto"]), corto=c["corto"], nombre=c["nombre"],
                               camara=c["camara"], partido=c["partido"]) for c in congresistas],
         "proyectos": [{
@@ -127,22 +146,24 @@ def main():
     completo = ('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                 '<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>\n'
-                # Vista previa al compartir el enlace (WhatsApp, Facebook, X, LinkedIn, Telegram)
-                f'<meta property="og:type" content="website">\n'
-                f'<meta property="og:site_name" content="Fiscaliza Perú">\n'
-                f'<meta property="og:title" content="Fiscaliza Perú - observatorio ciudadano del Congreso desde Cusco">\n'
-                f'<meta property="og:description" content="{DESCRIPCION}">\n'
-                f'<meta property="og:url" content="{URL_PUBLICA}">\n'
-                f'<meta property="og:image" content="{URL_PUBLICA}og.png">\n'
-                f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
-                f'<meta property="og:image:alt" content="Fiscaliza Perú: la Cámara de Diputados y los representantes de Cusco">\n'
-                f'<meta property="og:locale" content="es_PE">\n'
-                f'<meta name="twitter:card" content="summary_large_image">\n'
+                + "".join(l + "\n" for l in OG) +
                 f'<link rel="canonical" href="{URL_PUBLICA}">\n'
                 f'{cabeza}</head>\n<body>\n<div class="wrap"{cuerpo}\n</body>\n</html>\n')
     (BASE / "docs").mkdir(exist_ok=True)
-    (BASE / "docs" / "index.html").write_text(completo, encoding="utf-8")
-    print(f'web/index.html y docs/index.html: {len(datos["proyectos"])} proyectos, {len(datos["eventos"])} registros del Pleno')
+    # La versión anterior, con buscador, agenda y ficha de cada representante, queda en docs/completo.html.
+    (BASE / "docs" / "completo.html").write_text(completo.replace(f'<link rel="canonical" href="{URL_PUBLICA}">', f'<link rel="canonical" href="{URL_PUBLICA}completo.html">'), encoding="utf-8")
+    # La portada es la hoja en papel antiguo (hoja.py), armada con los mismos datos.
+    hoja = construir(datos)
+    hoja = hoja.replace("<title>Fiscaliza Perú, papel antiguo</title>", "<title>Fiscaliza Perú - observatorio ciudadano del Congreso desde Cusco</title>", 1)
+    fin_cabeza = hoja.index("</style>") + len("</style>")
+    hoja = ('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+            f'<meta name="description" content="{DESCRIPCION}">\n'
+            '<link rel="icon" href="favicon.png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n'
+            + "".join(l + "\n" for l in OG) + f'<link rel="canonical" href="{URL_PUBLICA}">\n' + hoja[:fin_cabeza] + "\n</head>\n<body>\n" + hoja[fin_cabeza:].lstrip() + "\n</body>\n</html>\n")
+    (BASE / "docs" / "index.html").write_text(hoja, encoding="utf-8")
+    (BASE / "web" / "hoja.html").write_text(construir(datos), encoding="utf-8")  # vista previa sin <html> ni <head>
+    print(f'docs/index.html (hoja) y docs/completo.html: {len(datos["proyectos"])} proyectos, {len(datos["eventos"])} registros del Pleno')
 
 
 def escribir_busqueda(proyectos, resumenes, eventos, intervenciones, congresistas):

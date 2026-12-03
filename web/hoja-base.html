@@ -1,0 +1,595 @@
+<title>Fiscaliza Perú, papel antiguo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">
+<style>
+/* Prototipo: Fiscaliza Perú entero como una hoja volante larga. Una sola columna centrada, como un aviso de imprenta.
+   Dos tintas (negro y rojo) sobre papel; tipos de madera para lo grande, Fell para el texto; puntos guía para los datos. */
+:root{
+  --papel:#ebe2c9; --tinta:#201a12; --rojo:#8f1c13; --gris:#6e604c; --sombra:#d9cfb2;
+  --madera:"Alfa Slab One",Rockwell,Georgia,serif;
+  --negrita:"Archivo Black","Arial Black",Impact,sans-serif;
+  --fell:"IM Fell English",Georgia,"Times New Roman",serif;
+  --fellsc:"IM Fell English SC",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--papel:#1d1914;--tinta:#ece2cb;--rojo:#e07a6b;--gris:#a89a82;--sombra:#2b251e;color-scheme:dark}}
+:root[data-theme="dark"]{--papel:#1d1914;--tinta:#ece2cb;--rojo:#e07a6b;--gris:#a89a82;--sombra:#2b251e;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--papel);color:var(--tinta);font:18px/1.45 var(--fell);text-align:center}
+.hoja{max-width:640px;margin:0 auto;padding-block:8px 64px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--rojo);outline-offset:3px}
+p{margin:0}
+.it{font-style:italic}
+.sc{font-family:var(--fellsc);letter-spacing:.05em}
+.rojo{color:var(--rojo)}
+.gris{color:var(--gris)}
+.orn{letter-spacing:.6em;margin:10px 0;font-size:1rem}
+.doble{border-top:3px solid var(--tinta);border-bottom:1px solid var(--tinta);height:6px;margin:18px 0}
+.filete{border-top:2px solid var(--tinta);margin:12px 0}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* imprenta */
+.imprenta{font-family:var(--fellsc);font-size:.8rem;letter-spacing:.06em;display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--tinta);padding:6px 0;flex-wrap:wrap}
+.prototipo{font-style:italic;font-size:.82rem;color:var(--gris);padding:6px 0}
+
+/* cabecera */
+.cabecera{padding:20px 0 6px}
+.cabecera .pre{font-family:var(--fellsc);font-size:1.05rem;letter-spacing:.08em}
+.cabecera h1{font:400 min(6.4rem,14vw)/.9 var(--madera);letter-spacing:.02em;margin:8px 0 0}
+.cabecera .peru{font:400 clamp(1.6rem,7vw,2.6rem)/1 var(--negrita);letter-spacing:.42em;margin:6px 0 0 .42em;color:var(--rojo)}
+.cabecera .lema{font-style:italic;font-size:1.12rem;max-width:30ch;margin:14px auto 0;text-wrap:balance}
+
+/* menú */
+.menu{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--papel);border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta);margin:18px 0 0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--papel);z-index:10}
+.menu nav{display:flex;gap:4px 18px;overflow-x:auto;white-space:nowrap;padding:8px 2px;scrollbar-width:none;font-family:var(--fellsc);font-size:.98rem;letter-spacing:.04em}
+.menu nav::-webkit-scrollbar{display:none}
+.menu a{text-decoration:none}
+.menu a:hover{color:var(--rojo)}
+@media (min-width:660px){.menu nav{justify-content:center;flex-wrap:wrap;white-space:normal}}
+
+/* aviso de la semana */
+.aviso{padding:22px 0 8px}
+.aviso .a1{font:400 3.4rem/.95 var(--madera);letter-spacing:.04em}
+.aviso .grande{font:400 clamp(4.2rem,20vw,5.8rem)/.88 var(--madera);color:var(--rojo);margin-top:6px}
+.aviso .medio{font:400 1.8rem/1 var(--negrita);letter-spacing:.02em}
+.aviso .lista{font-family:var(--fellsc);font-size:1.12rem;line-height:1.35;border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta);padding:7px 0;margin:8px 0}
+.aviso .it{font-size:1.05rem;margin:4px auto;max-width:34ch;text-wrap:balance}
+
+/* encabezado de sección */
+.sec{padding-top:6px;scroll-margin-top:52px}
+.cab{margin:0 0 14px}
+.cab .ant{font-family:var(--fellsc);font-size:1rem;letter-spacing:.1em}
+.cab h2{font:400 clamp(2.2rem,10vw,3.3rem)/.95 var(--madera);letter-spacing:.02em;margin:4px 0 6px;text-wrap:balance}
+.cab .sub{font-style:italic;font-size:1.05rem;max-width:36ch;margin:0 auto;text-wrap:balance}
+.cab .sub.rojo{color:var(--tinta)}
+.titulillo{font:400 1.35rem/1.05 var(--negrita);letter-spacing:.03em;margin:22px 0 4px;text-wrap:balance}
+.titulillo small{display:block;font:italic 400 .95rem/1.3 var(--fell);letter-spacing:0;margin-top:4px}
+
+/* puntos guía */
+.guia{display:grid;text-align:left;margin:6px 0}
+.ln{display:flex;align-items:baseline;gap:6px;padding:5px 0}
+.ln .n{white-space:nowrap}
+.ln .p{flex:1;border-bottom:2px dotted var(--tinta);transform:translateY(-5px);min-width:16px}
+.ln .v{white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.ln .v b{font:400 1.25rem var(--madera)}
+.ln.mal .v,.ln.mal .v b{color:var(--rojo)}
+.ln small{display:block;font-size:.85rem;font-style:italic;color:var(--gris)}
+.ln a{text-decoration:none}
+.nota{font-style:italic;font-size:.95rem;margin:8px auto 0;max-width:40ch;text-wrap:balance}
+
+/* casillas de asistencia */
+.casillas{display:flex;flex-wrap:wrap;gap:3px;margin:2px 0 10px}
+.casillas i{width:9px;height:12px;background:var(--tinta)}
+.casillas i.f{background:none;outline:1.5px solid var(--rojo);outline-offset:-1.5px}
+.asis .ln{padding-bottom:2px}
+
+/* tabla de parecidos */
+.tw{overflow-x:auto;margin:6px 0}
+table{border-collapse:collapse;width:100%;min-width:430px;font-variant-numeric:tabular-nums lining-nums}
+th,td{padding:7px 4px;border-bottom:1px solid var(--tinta);text-align:center}
+thead th{font-family:var(--fellsc);font-weight:400;border-bottom:2px solid var(--tinta);font-size:.95rem}
+tbody th{text-align:left;font-weight:400}
+td.top{font-family:var(--madera);color:var(--rojo)}
+td.propia{text-decoration:underline;text-underline-offset:4px}
+
+/* conteo a palotes */
+.palotes{font-family:var(--madera);letter-spacing:.06em}
+.nadie{font-family:var(--negrita);color:var(--rojo);letter-spacing:.04em;font-size:.95rem}
+
+/* barra de recorrido */
+.recorrido{display:flex;height:26px;border:2px solid var(--tinta);margin:10px 0 4px}
+.recorrido i{display:block;height:100%}
+.recorrido .c{background:var(--tinta)}
+.recorrido .o{background:repeating-linear-gradient(90deg,var(--tinta) 0 2px,transparent 2px 5px)}
+.recorrido .r{background:var(--rojo)}
+
+/* botones de imprenta */
+.botones{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0}
+.boton{font-family:var(--fellsc);font-size:1rem;letter-spacing:.06em;border:2px solid var(--tinta);padding:9px 14px;background:none;color:var(--tinta);text-decoration:none;cursor:pointer}
+.boton.lleno{background:var(--tinta);color:var(--papel)}
+.boton:hover{border-color:var(--rojo)}
+.carta{text-align:left;border:2px solid var(--tinta);padding:14px 16px;margin:10px 0;font-size:1rem;line-height:1.5;background:var(--sombra)}
+.carta .sc{display:block;margin-bottom:6px}
+
+/* ficha */
+.ficha .foto{width:150px;height:150px;object-fit:cover;display:block;margin:8px auto 6px;filter:grayscale(1) contrast(1.25) sepia(.25);border:2px solid var(--tinta)}
+.ficha .pie-foto{font-size:.8rem;font-style:italic;color:var(--gris)}
+.ficha .nom{font:400 clamp(3rem,14vw,4.4rem)/.9 var(--madera);margin:6px 0 2px}
+.recuadro{border:2px solid var(--tinta);padding:14px 12px;margin:14px 0;position:relative}
+.recuadro::before{content:"";position:absolute;inset:4px;border:1px solid var(--tinta);pointer-events:none}
+
+/* pie */
+.pie{font-size:.92rem;line-height:1.5}
+.pie p{margin:6px auto;max-width:46ch}
+
+/* textura de papel periódico: grano fino de pulpa y fibras horizontales, dibujados con ruido SVG */
+:root{
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .1 0 0 0 0 .07 .7 0 0 0 -.26'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --fibra:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.003 .22' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .18 .5 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .89 0 0 0 0 .8 .5 0 0 0 -.22'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}}
+:root[data-theme="dark"]{
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .89 0 0 0 0 .8 .5 0 0 0 -.22'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body,.menu{background-image:var(--grano),var(--fibra);background-size:220px 220px,600px 600px}
+.carta{background-image:var(--grano);background-size:220px 220px}
+
+/* ===== variante papel antiguo: papel envejecido, manchas de humedad, puntos de óxido, bordes tostados y tinta corrida ===== */
+:root{
+  --papel:#e4d2a6; --tinta:#2b1d0e; --rojo:#8a2a14; --gris:#72603e; --sombra:#d6c08d; --borde:rgba(120,72,18,.34);
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .2 0 0 0 0 .06 .6 0 0 0 -.24'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --fibra:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='4' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .32 0 0 0 0 .1 1.1 0 0 0 -.5'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  --oxido:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='1100'%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='2.2'/%3E%3C/filter%3E%3Cg fill='%238a5a1c' fill-opacity='.22' filter='url(%23b)'%3E%3Ccircle cx='90' cy='140' r='6'/%3E%3Ccircle cx='104' cy='150' r='3'/%3E%3Ccircle cx='610' cy='320' r='8'/%3E%3Ccircle cx='330' cy='610' r='4'/%3E%3Ccircle cx='520' cy='880' r='10'/%3E%3Ccircle cx='536' cy='866' r='4'/%3E%3Ccircle cx='60' cy='960' r='5'/%3E%3Ccircle cx='250' cy='60' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--papel:#231a0f;--tinta:#ead9b4;--rojo:#e08a68;--gris:#ab9670;--sombra:#30251a;--borde:rgba(0,0,0,.55);
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .8 0 0 0 0 .6 .45 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color-scheme:dark}}
+:root[data-theme="dark"]{--papel:#231a0f;--tinta:#ead9b4;--rojo:#e08a68;--gris:#ab9670;--sombra:#30251a;--borde:rgba(0,0,0,.55);
+  --grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .8 0 0 0 0 .6 .45 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color-scheme:dark}
+body{background-image:var(--oxido),var(--grano),var(--fibra);background-size:700px 1100px,200px 200px,900px 900px}
+.menu{background-image:var(--grano),var(--fibra);background-size:200px 200px,900px 900px}
+/* bordes tostados: un marco fijo, sin capturar toques */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;box-shadow:inset 0 0 90px 20px var(--borde)}
+/* tinta corrida: el tipo de madera y las cursivas se ven impresos, no dibujados */
+.cabecera h1,.cab h2,.ficha .nom,.ln .v b,.titulillo,.cabecera .peru{text-shadow:0 0 .8px currentColor,.4px .3px 0 currentColor}
+.it,.cab .sub,.nota{text-shadow:0 0 .4px currentColor}
+.doble{opacity:.85}
+.ficha .foto{filter:grayscale(1) sepia(.6) contrast(1.1) brightness(.95)}
+.carta{background-color:transparent;border-style:solid;border-color:var(--tinta)}
+
+/* ===== más realismo: verjurado, pliegues, motas, manchas de agua, tinta gastada y hoja sobre la mesa ===== */
+:root{
+  --mancha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='d' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.018' numOctaves='3' seed='5' result='t'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='t' scale='70' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3Cg filter='url%28%23d%29'%3E%3Ccircle cx='200' cy='200' r='135' fill='%238a5a1c' fill-opacity='.07' stroke='%236e4210' stroke-opacity='.26' stroke-width='2.5'/%3E%3Ccircle cx='200' cy='200' r='122' fill='none' stroke='%236e4210' stroke-opacity='.07' stroke-width='14'/%3E%3C/g%3E%3C/svg%3E");
+  --motas:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520'%3E%3Cg fill='%233a2610' fill-opacity='.55'%3E%3Cellipse cx='40' cy='60' rx='1.4' ry='1'/%3E%3Cellipse cx='310' cy='42' rx='.9' ry='.7'/%3E%3Cellipse cx='455' cy='190' rx='1.8' ry='1.1'/%3E%3Cellipse cx='180' cy='250' rx='.8' ry='.8'/%3E%3Cellipse cx='95' cy='400' rx='1.2' ry='.9'/%3E%3Cellipse cx='370' cy='455' rx='1' ry='.6'/%3E%3Cellipse cx='260' cy='370' rx='2.2' ry='1.3' fill-opacity='.35'/%3E%3Cellipse cx='500' cy='330' rx='.7' ry='.7'/%3E%3Cellipse cx='20' cy='240' rx='.9' ry='.6'/%3E%3C/g%3E%3Cg fill='none' stroke='%235a3a18' stroke-opacity='.32' stroke-width='.8' stroke-linecap='round'%3E%3Cpath d='M120 80q6-4 13 0'/%3E%3Cpath d='M400 120q3 7 10 9'/%3E%3Cpath d='M220 160q-5 5-2 12'/%3E%3Cpath d='M60 300q8 2 12 8'/%3E%3Cpath d='M330 280q5-6 12-5'/%3E%3Cpath d='M150 470q4 6 11 5'/%3E%3Cpath d='M470 420q-6 3-8 10'/%3E%3Cpath d='M280 520q2-6 8-9'/%3E%3C/g%3E%3C/svg%3E");
+  --desgaste:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.2 0 0 0 2.75'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23w%29'/%3E%3C/svg%3E");
+  --mesa-veta:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.002 .09' numOctaves='3' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .06 0 0 0 0 .02 .9 0 0 0 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23m%29'/%3E%3C/svg%3E");
+  --mesa:#33261a;
+  --pliegue-osc:rgba(90,55,15,.12); --pliegue-luz:rgba(255,248,225,.35);
+  /* verjurado: líneas finas de la malla y corondeles cada 2,5 cm, como en el papel hecho a mano */
+  --verjurado:repeating-linear-gradient(0deg,rgba(100,65,20,.045) 0 1px,transparent 1px 3px);
+  --corondel:repeating-linear-gradient(90deg,transparent 0 94px,rgba(100,65,20,.07) 94px 96px);
+  /* la hoja doblada en cuatro a lo largo y por la mitad a lo ancho */
+  --pliegue-h:repeating-linear-gradient(180deg,transparent 0 900px,var(--pliegue-osc) 905px,var(--pliegue-luz) 907px,transparent 913px);
+  --pliegue-v:linear-gradient(90deg,transparent calc(50% - 7px),var(--pliegue-osc) calc(50% - 1px),var(--pliegue-luz) calc(50% + 1px),transparent calc(50% + 7px));
+  --capas:var(--mancha),var(--mancha),var(--pliegue-h),var(--pliegue-v),var(--motas),var(--oxido),var(--grano),var(--verjurado),var(--corondel),var(--fibra);
+  --tallas:520px 520px,680px 680px,auto,auto,520px 520px,700px 1100px,200px 200px,auto,auto,900px 900px;
+  --lugares:right -190px top 420px,left -260px top 2250px,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0;
+  --repite:no-repeat,no-repeat,repeat,repeat,repeat,repeat,repeat,repeat,repeat,repeat;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pliegue-osc:rgba(0,0,0,.4);--pliegue-luz:rgba(255,240,210,.06);--mesa:#120d08}}
+:root[data-theme="dark"]{--pliegue-osc:rgba(0,0,0,.4);--pliegue-luz:rgba(255,240,210,.06);--mesa:#120d08}
+body{background-color:var(--papel);background-image:var(--capas);background-size:var(--tallas);background-position:var(--lugares);background-repeat:var(--repite)}
+/* tinta de tipo móvil: la presión no es pareja y quedan huecos en las letras grandes */
+.cabecera h1,.cab h2,.ficha .nom,.cabecera .peru,.titulillo,.ln .v b,td.top,.recuadro p[style]{-webkit-mask-image:var(--desgaste);mask-image:var(--desgaste);-webkit-mask-size:180px 180px;mask-size:180px 180px}
+.cabecera h1{text-shadow:0 0 1px currentColor,0 1px 0 var(--pliegue-luz)}
+/* el rojo es una segunda pasada por la prensa: queda apenas corrido */
+.cabecera .peru{transform:translate(2px,1px) rotate(-.4deg)}
+td.top,.ln.mal .v b{position:relative;left:.6px;top:.4px}
+.doble,.filete,.menu{border-color:color-mix(in srgb,var(--tinta) 85%,transparent)}
+/* en pantallas anchas: la hoja suelta sobre una mesa de madera, con bordes tostados */
+/* la hoja suelta sobre la mesa, en todas las pantallas */
+@media all{
+  body{background-color:var(--mesa);background-image:var(--mesa-veta);background-size:800px 400px;background-position:0 0;background-repeat:repeat}
+  body::after{display:none}
+  .hoja{max-width:700px;margin:40px auto 60px;padding-left:44px;padding-right:44px;background-color:var(--papel);background-image:var(--capas);background-size:var(--tallas);background-position:var(--lugares);background-repeat:var(--repite);
+    box-shadow:inset 0 0 70px 14px var(--borde),inset 0 0 6px 2px var(--borde),0 2px 3px rgba(0,0,0,.45),0 22px 40px -8px rgba(0,0,0,.55)}
+  .menu{top:0}
+  body::before{background:var(--mesa)}
+}
+/* en el celular: menos mesa alrededor, sombra y bordes más finos */
+@media (max-width:759px){
+  .hoja{margin:10px max(8px,env(safe-area-inset-right,0px)) 28px max(8px,env(safe-area-inset-left,0px));padding-left:14px;padding-right:14px;
+    box-shadow:inset 0 0 38px 8px var(--borde),inset 0 0 4px 1px var(--borde),0 2px 3px rgba(0,0,0,.45),0 12px 22px -6px rgba(0,0,0,.5)}
+}
+
+/* escala de 0 a 100 con marca en la mitad */
+.escala{position:relative;height:14px;border:2px solid var(--tinta);margin:2px 0 10px}
+.escala i{display:block;height:100%;background:var(--tinta)}
+.escala::after{content:"";position:absolute;left:50%;top:-6px;bottom:-6px;border-left:2px dotted var(--tinta)}
+.guia .ln.mal + .escala i{background:var(--rojo)}
+.reglilla{display:flex;justify-content:space-between;font-family:var(--fellsc);font-size:.85rem;margin:-4px 0 6px;color:var(--gris)}
+
+/* la máscara de desgaste recorta lo que sobresale de la caja: se da aire arriba para las tildes */
+.cabecera h1,.cab h2,.ficha .nom,.cabecera .peru,.titulillo,.ln .v b,td.top,.recuadro p[style]{padding-top:.2em;margin-top:-.2em}
+
+.lema-nota{font-style:italic;font-size:.98rem;max-width:34ch;margin:8px auto 0;text-wrap:balance}
+.lema-nota a{text-decoration:none}
+.lema-nota a:hover{color:var(--rojo)}
+
+/* ===== portada: tres titulares y las seis cartas con esquinas cóncavas irregulares ===== */
+.tits{text-align:left;margin-top:4px}
+.tit{display:grid;grid-template-columns:3.6rem 1fr;gap:10px;align-items:center;padding:6px 0}
+.tit+.tit{border-top:1px solid color-mix(in srgb,var(--tinta) 30%,transparent)}
+.tit .n{font:400 1.7rem/.9 var(--madera);text-align:center}
+.tit .n.r{color:var(--rojo)}
+.tit p{font-size:.92rem;line-height:1.25}
+.tit-a{display:contents;color:inherit;text-decoration:none}
+.ant6{font:400 .92rem var(--fellsc);letter-spacing:.1em;margin:12px 0 8px}
+.seis{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.carta{display:block;width:100%;margin:0;align-self:stretch;position:relative;padding:9px 8px 7px;text-align:center;cursor:pointer;background:none;color:inherit;font:inherit;border:0}
+.carta svg.b{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.carta svg.b .fondo{fill:transparent}
+.carta.on svg.b .fondo{fill:color-mix(in srgb,var(--rojo) 12%,transparent)}
+.carta b{display:block;font:400 1.15rem/1 var(--madera);position:relative}
+.carta small{display:block;font:.68rem var(--fellsc);letter-spacing:.06em;margin:2px 0 5px;position:relative}
+.carta .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-top:1px solid color-mix(in srgb,var(--tinta) 30%,transparent);padding-top:4px;position:relative}
+.carta .tres span{font:400 .84rem/1 var(--madera)}
+.carta .tres span.r{color:var(--rojo)}
+.carta .tres em{display:block;font:italic .6rem/1.1 var(--fell);margin-top:2px}
+.carta.on b{color:var(--rojo)}
+.carta:focus-visible{outline:2px solid var(--rojo);outline-offset:3px}
+.f6{margin-top:12px;padding:10px 0 4px;border-top:3px double var(--tinta)}
+.f6 .nom{font:400 2rem/.95 var(--madera);padding-top:.15em}
+.f6 .una{font-style:italic;font-size:.98rem;margin:4px auto 6px;max-width:34ch;text-wrap:balance}
+.f6 .mas{font:.9rem var(--fellsc);letter-spacing:.05em;text-decoration:none;display:inline-block;margin-top:6px}
+.f6 .mas:hover{color:var(--rojo)}
+/* celular: primera pantalla más compacta, para que asome lo de abajo */
+@media (max-width:600px){
+  .imprenta{font-size:.72rem;padding:4px 0}
+  .prototipo{font-size:.72rem;padding:3px 0}
+  .cabecera{padding:6px 0 0}
+  .cabecera .pre{font-size:.82rem}
+  .cabecera h1{font-size:12.5vw;margin-top:4px}
+  .cabecera .peru{font-size:1.3rem;margin-top:2px}
+  .cabecera .orn{margin:4px 0;font-size:.85rem}
+  .cabecera .lema{font-size:.98rem;line-height:1.3;margin-top:4px}
+  .lema-nota{font-size:.84rem;margin-top:4px}
+  .menu{margin-top:10px}
+  .portada6{padding-top:4px}
+}
+
+/* celulares comunes (hasta 430 px): aún más compacto, para que bajo las cartas asome la sección siguiente */
+@media (max-width:430px){
+  .imprenta{font-size:.66rem;padding:3px 0}
+  .prototipo{font-size:.66rem;padding:2px 0}
+  .cabecera{padding:4px 0 0}
+  .cabecera .pre{font-size:.74rem}
+  .cabecera h1{font-size:12vw;margin-top:2px}
+  .cabecera .peru{font-size:1.1rem}
+  .cabecera .orn{margin:2px 0;font-size:.75rem}
+  .cabecera .lema{font-size:.9rem;line-height:1.25;margin-top:2px;max-width:36ch}
+  .lema-nota{font-size:.78rem;margin-top:2px;max-width:40ch}
+  .menu{margin-top:8px}
+  .menu nav{padding:6px 2px;font-size:.9rem}
+  .tit{padding:4px 0;grid-template-columns:3.2rem 1fr;gap:8px}
+  .tit .n{font-size:1.5rem}
+  .tit p{font-size:.84rem;line-height:1.22}
+  .ant6{margin:8px 0 6px;font-size:.84rem}
+  .seis{gap:7px}
+  .carta{padding:7px 6px 5px}
+  .carta b{font-size:1.05rem}
+  .carta small{margin:1px 0 4px}
+}
+
+/* en pantallas angostas el nombre se parte en dos líneas y la cifra nunca se corta */
+.ln .n{white-space:normal;min-width:0}
+.ln .v{flex:none}
+</style>
+
+<div class="hoja">
+  <div class="imprenta"><span>Un proyecto de Ciudad Sur</span><span>Actualizado el 28 de noviembre de 2026</span></div>
+  <p class="prototipo">Prototipo de diseño, versión en papel antiguo. Datos de fines de noviembre de 2026.</p>
+
+  <header class="cabecera">
+    <p class="pre">Observatorio ciudadano del Congreso</p>
+    <h1>FISCALIZA</h1>
+    <p class="peru">PERÚ</p>
+    <p class="orn">❦ ❦ ❦</p>
+    <p class="lema">Aquí podrás saber lo que hacen en el Congreso los representantes de tu región: si asisten, cómo votan y qué proponen.</p>
+    <p class="lema-nota"><a href="#fujimorismo">(*)Ahora una sección acerca de cuán similar votan con el fujimorismo</a></p>
+  </header>
+
+  <div class="menu"><nav aria-label="Secciones">
+    <a href="#representantes">Representantes</a><a href="#votos">Cómo votan</a><a href="#fujimorismo">Fujimorismo</a><a href="#territorio">Territorio</a><a href="#temas">Temas</a><a href="#habla">Quién habla</a><a href="#proyectos">Proyectos</a><a href="#redes">Con quién trabajan</a><a href="#escribele">Escríbele</a><a href="#agenda">Agenda</a>
+  </nav></div>
+
+  <section class="sec portada6" aria-labelledby="t-elige">
+    <div class="tits">
+      <div class="tit"><span class="n r">0</span><p>de sus <b>46 proyectos</b> propios es ley todavía.</p></div>
+      <div class="tit"><span class="n">94%</span><p>de asistencia al Pleno entre los seis. Pérez es quien más faltó: <b>6 sesiones</b>.</p></div>
+      <div class="tit"><a class="tit-a" href="#fujimorismo"><span class="n r">61%</span><p>de las veces, Pérez votó igual que <b>Fuerza Popular</b>. Es el más cercano al fujimorismo.</p></a></div>
+    </div>
+    <h2 class="ant6" id="t-elige">Elige a tu representante</h2>
+    <div class="seis" id="seis"></div>
+    <div class="f6" id="f6" hidden></div>
+  </section>
+
+  <p class="orn">❦ ❦ ❦</p>
+
+  <section class="sec" id="representantes" aria-labelledby="t-rep">
+    <div class="cab"><p class="ant">Padrón</p><h2 id="t-rep">Parte de asistencia</h2><p class="sub">Sesiones del Pleno a las que asistió cada uno. Cada casilla es una sesión; las vacías, en rojo, son faltas.</p></div>
+    <div class="guia asis" id="asis"></div>
+    <p class="nota">Promedio de la Cámara de Diputados: 86,4%. Del Senado: 82,2%. Verano es senador; el Senado tuvo 63 sesiones. Las faltas se muestran juntas al final, no en su fecha.</p>
+
+    <p class="titulillo">PROYECTOS PROPIOS<small>Presentados como autor principal</small></p>
+    <div class="guia">
+      <div class="ln"><span class="n">Márquez</span><span class="p"></span><span class="v"><b>22</b></span></div>
+      <div class="ln"><span class="n">Holguín</span><span class="p"></span><span class="v"><b>14</b></span></div>
+      <div class="ln"><span class="n">López</span><span class="p"></span><span class="v"><b>4</b></span></div>
+      <div class="ln"><span class="n">Pérez</span><span class="p"></span><span class="v"><b>3</b></span></div>
+      <div class="ln"><span class="n">Espinoza</span><span class="p"></span><span class="v"><b>3</b></span></div>
+      <div class="ln mal"><span class="n">Verano</span><span class="p"></span><span class="v"><b>0</b></span></div>
+    </div>
+    <p class="nota">Mediana de la Cámara de Diputados: 3 proyectos propios.</p>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="votos" aria-labelledby="t-votos">
+    <div class="cab"><p class="ant">Votaciones</p><h2 id="t-votos">Cómo votan</h2><p class="sub">Con qué frecuencia cada uno vota igual que su bancada.</p></div>
+    <div class="guia">
+      <div class="ln"><span class="n">Márquez</span><span class="p"></span><span class="v"><b>100%</b></span></div>
+      <div class="ln"><span class="n">Pérez</span><span class="p"></span><span class="v"><b>100%</b></span></div>
+      <div class="ln"><span class="n">Verano</span><span class="p"></span><span class="v"><b>96,9%</b></span></div>
+      <div class="ln"><span class="n">López</span><span class="p"></span><span class="v"><b>96,2%</b></span></div>
+      <div class="ln"><span class="n">Espinoza</span><span class="p"></span><span class="v"><b>96%</b></span></div>
+      <div class="ln mal"><span class="n">Holguín</span><span class="p"></span><span class="v"><b>84%</b></span></div>
+    </div>
+
+    <p class="titulillo">¿A QUIÉN SE PARECEN?<small>Porcentaje de votaciones en que coincidió con cada bancada. En rojo, la más parecida; subrayada, la propia.</small></p>
+    <div class="tw"><table>
+      <thead><tr><th></th><th>AN</th><th>FP</th><th>JP</th><th>PBG</th><th>PCO</th><th>RP</th></tr></thead>
+      <tbody>
+        <tr><th>Holguín</th><td class="propia">84</td><td>50</td><td class="top">86</td><td>77</td><td>75</td><td>43</td></tr>
+        <tr><th>Márquez</th><td>75</td><td>48</td><td class="top propia">98</td><td>76</td><td>78</td><td>40</td></tr>
+        <tr><th>Pérez</th><td>83</td><td>61</td><td class="top propia">98</td><td>85</td><td>93</td><td>56</td></tr>
+        <tr><th>Espinoza</th><td>72</td><td>54</td><td>71</td><td class="top propia">96</td><td>71</td><td>60</td></tr>
+        <tr><th>López</th><td>80</td><td>57</td><td>76</td><td>73</td><td class="top propia">94</td><td>61</td></tr>
+        <tr><th>Verano</th><td>72</td><td>45</td><td class="top propia">94</td><td>67</td><td>58</td><td>49</td></tr>
+      </tbody>
+    </table></div>
+    <p class="nota">Holguín, de Alianza Nacional, votó más parecido a Juntos por el Perú (86%) que a su propia bancada (84%).</p>
+
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="fujimorismo" aria-labelledby="t-fuji">
+    <div class="cab"><p class="ant">Fujimorismo</p><h2 id="t-fuji">¿Votan como Fuerza Popular?</h2><p class="sub">Porcentaje de votaciones en que cada representante votó igual que la bancada fujimorista.</p></div>
+    <div class="recuadro">
+      <p class="it">Se hace saber que quien más coincide con el fujimorismo es el diputado</p>
+      <p style="font:400 2.6rem/1 var(--madera);margin:4px 0">PÉREZ</p>
+      <p class="it">que votó igual que Fuerza Popular en el 61% de las votaciones. El que menos, el senador Verano, con 45%.</p>
+    </div>
+    <div class="guia">
+      <div class="ln mal"><span class="n">Pérez<small>diputado, JP</small></span><span class="p"></span><span class="v"><b>61%</b></span></div>
+      <div class="escala" aria-hidden="true"><i style="width:61%"></i></div>
+      <div class="ln"><span class="n">López<small>diputado, PCO</small></span><span class="p"></span><span class="v"><b>57%</b></span></div>
+      <div class="escala" aria-hidden="true"><i style="width:57%"></i></div>
+      <div class="ln"><span class="n">Espinoza<small>diputado, PBG</small></span><span class="p"></span><span class="v"><b>54%</b></span></div>
+      <div class="escala" aria-hidden="true"><i style="width:54%"></i></div>
+      <div class="ln"><span class="n">Holguín<small>diputado, AN</small></span><span class="p"></span><span class="v"><b>50%</b></span></div>
+      <div class="escala" aria-hidden="true"><i style="width:50%"></i></div>
+      <div class="ln"><span class="n">Márquez<small>diputada, JP</small></span><span class="p"></span><span class="v"><b>48%</b></span></div>
+      <div class="escala" aria-hidden="true"><i style="width:48%"></i></div>
+      <div class="ln"><span class="n">Verano<small>senador, JP</small></span><span class="p"></span><span class="v"><b>45%</b></span></div>
+      <div class="escala" aria-hidden="true"><i style="width:45%"></i></div>
+    </div>
+    <div class="reglilla"><span>0%</span><span>la mitad</span><span>100%</span></div>
+    <p class="nota">Coincidir no siempre es apoyar: muchas votaciones se aprueban casi sin oposición. Por eso importa más lo que hicieron cuando Fuerza Popular y Juntos por el Perú votaron distinto.</p>
+
+    <p class="titulillo">CUANDO FP Y JP VOTAN DISTINTO<small>12 votaciones en que Fuerza Popular y Juntos por el Perú se separaron</small></p>
+    <div class="guia">
+      <div class="ln"><span class="n">Márquez</span><span class="p"></span><span class="v">con JP 12 de 12</span></div>
+      <div class="ln"><span class="n">Holguín</span><span class="p"></span><span class="v">con JP 9 de 9</span></div>
+      <div class="ln"><span class="n">Pérez</span><span class="p"></span><span class="v">con JP 8 de 8</span></div>
+      <div class="ln"><span class="n">López</span><span class="p"></span><span class="v">8 con JP, 3 con FP</span></div>
+      <div class="ln"><span class="n">Espinoza</span><span class="p"></span><span class="v">6 con JP, 3 con FP</span></div>
+    </div>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="territorio" aria-labelledby="t-terr">
+    <div class="cab"><p class="ant">Territorio</p><h2 id="t-terr">Las trece provincias</h2><p class="sub">Veces que cada provincia del Cusco fue nombrada por sus representantes, en proyectos o en el Pleno. Un palote por vez.</p></div>
+    <div class="guia" id="prov"></div>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="temas" aria-labelledby="t-temas">
+    <div class="cab"><p class="ant">Temas</p><h2 id="t-temas">De qué se ocupan</h2><p class="sub">Asuntos según su tema, del más al menos tratado.</p></div>
+    <div class="guia">
+      <div class="ln"><span class="n">Seguridad</span><span class="p"></span><span class="v"><b>44</b></span></div>
+      <div class="ln"><span class="n">Control político</span><span class="p"></span><span class="v"><b>38</b></span></div>
+      <div class="ln"><span class="n">Organización del Congreso</span><span class="p"></span><span class="v"><b>28</b></span></div>
+      <div class="ln"><span class="n">Economía</span><span class="p"></span><span class="v"><b>21</b></span></div>
+      <div class="ln"><span class="n">Desastres</span><span class="p"></span><span class="v"><b>11</b></span></div>
+      <div class="ln"><span class="n">Derechos</span><span class="p"></span><span class="v"><b>10</b></span></div>
+      <div class="ln"><span class="n">Agro y agua</span><span class="p"></span><span class="v"><b>9</b></span></div>
+      <div class="ln"><span class="n">Educación</span><span class="p"></span><span class="v"><b>7</b></span></div>
+      <div class="ln mal"><span class="n">Salud</span><span class="p"></span><span class="v"><b>4</b></span></div>
+    </div>
+    <p class="nota">Salud, con 4, es de los temas menos tratados.</p>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="habla" aria-labelledby="t-habla">
+    <div class="cab"><p class="ant">Diario de Debates</p><h2 id="t-habla">Quién habla</h2><p class="sub">Veces que cada uno tomó la palabra en el Pleno, según la transcripción oficial.</p></div>
+    <div class="guia">
+      <div class="ln"><span class="n">Márquez</span><span class="p"></span><span class="v"><b>8</b> veces</span></div>
+      <div class="ln"><span class="n">Verano</span><span class="p"></span><span class="v"><b>6</b> veces</span></div>
+      <div class="ln"><span class="n">Holguín</span><span class="p"></span><span class="v"><b>4</b> veces</span></div>
+      <div class="ln"><span class="n">Espinoza</span><span class="p"></span><span class="v"><b>4</b> veces</span></div>
+      <div class="ln"><span class="n">López</span><span class="p"></span><span class="v"><b>3</b> veces</span></div>
+      <div class="ln mal"><span class="n">Pérez</span><span class="p"></span><span class="v"><b>1</b> vez</span></div>
+    </div>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="proyectos" aria-labelledby="t-proy">
+    <div class="cab"><p class="ant">Movimiento de proyectos</p><h2 id="t-proy">Lo que proponen</h2><p class="sub">Dónde está cada proyecto de la Cámara de Diputados.</p></div>
+    <div class="recorrido" role="img" aria-label="De 591 proyectos, 531 en comisión">
+      <i class="o" style="flex:19"></i><i class="c" style="flex:531"></i><i class="o" style="flex:11"></i><i class="r" style="flex:22"></i><i class="o" style="flex:8"></i>
+    </div>
+    <div class="guia">
+      <div class="ln"><span class="n">Presentados</span><span class="p"></span><span class="v"><b>19</b></span></div>
+      <div class="ln"><span class="n">En comisión</span><span class="p"></span><span class="v"><b>531</b></span></div>
+      <div class="ln"><span class="n">Con dictamen</span><span class="p"></span><span class="v"><b>11</b></span></div>
+      <div class="ln"><span class="n">Aprobados en el Pleno</span><span class="p"></span><span class="v"><b>22</b></span></div>
+      <div class="ln mal"><span class="n">Publicados como ley</span><span class="p"></span><span class="v"><b>0</b></span></div>
+      <div class="ln"><span class="n">Archivados o retirados</span><span class="p"></span><span class="v"><b>8</b></span></div>
+    </div>
+    <p class="nota">591 proyectos en la Cámara de Diputados, al 11 de noviembre. Nueve de cada diez siguen en comisión.</p>
+
+    <p class="titulillo">RECIÉN PRESENTADOS<small>por los representantes del Cusco</small></p>
+    <div class="guia">
+      <div class="ln"><span class="n">N.° 00927</span><span class="p"></span><span class="v">Espinoza, 24 de noviembre</span></div>
+      <div class="ln"><span class="n">N.° 00909</span><span class="p"></span><span class="v">Espinoza, 20 de noviembre</span></div>
+      <div class="ln"><span class="n">N.° 00864</span><span class="p"></span><span class="v">Holguín, 18 de noviembre</span></div>
+    </div>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="redes" aria-labelledby="t-redes">
+    <div class="cab"><p class="ant">Firmas compartidas</p><h2 id="t-redes">Con quién trabajan</h2><p class="sub">Cuánto firman proyectos junto a congresistas de otras bancadas.</p></div>
+    <div class="recuadro">
+      <p class="it">Se hace saber que el diputado</p>
+      <p style="font:400 2.6rem/1 var(--madera);margin:4px 0">HOLGUÍN</p>
+      <p class="it">tiene el 15% de sus firmas fuera de su bancada, y es el 4.° de 130 en conectar bancadas distintas.</p>
+    </div>
+    <div class="guia">
+      <div class="ln"><span class="n">Holguín</span><span class="p"></span><span class="v"><b>15%</b> fuera de su bancada</span></div>
+      <div class="ln"><span class="n">Mediana de la Cámara</span><span class="p"></span><span class="v"><b>5,8%</b></span></div>
+      <div class="ln mal"><span class="n">Espinoza</span><span class="p"></span><span class="v"><b>0%</b></span></div>
+    </div>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="escribele" aria-labelledby="t-esc">
+    <div class="cab"><p class="ant">Correspondencia</p><h2 id="t-esc">Escríbele</h2><p class="sub">Elige a quién y sobre qué. La carta sale armada con los datos; tú la firmas y la envías.</p></div>
+    <div class="botones" role="group" aria-label="Destinatario">
+      <button class="boton lleno" type="button">Pérez</button><button class="boton" type="button">Holguín</button><button class="boton" type="button">Márquez</button><button class="boton" type="button">Espinoza</button><button class="boton" type="button">López</button><button class="boton" type="button">Verano</button>
+    </div>
+    <div class="carta"><span class="sc">Señor diputado Pérez:</span>En 46 sesiones del Pleno usted tomó la palabra una vez. Le escribo como ciudadano del Cusco para pedirle que lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo, Anta, Paruro, Paucartambo y Quispicanchi.<br><br><span class="it">Atentamente,</span><br>________________</div>
+    <div class="botones"><button class="boton lleno" type="button">Copiar la carta</button></div>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec" id="agenda" aria-labelledby="t-ag">
+    <div class="cab"><p class="ant">Cartelera del Pleno</p><h2 id="t-ag">Lo que viene</h2></div>
+    <p style="font:400 4.6rem/.9 var(--madera)" class="rojo">30</p>
+    <p class="medio" style="font:400 1.5rem/1.05 var(--negrita)">DE 60 ASUNTOS</p>
+    <p class="it" style="margin-top:6px">pendientes en la agenda del Pleno tocan al Cusco.</p>
+
+    <p class="titulillo">FE DE ERRATAS<small>Votos por verificar</small></p>
+    <div class="guia">
+      <div class="ln mal"><span class="n">Verano</span><span class="p"></span><span class="v">acta del Senado del 28 de octubre, p. 6</span></div>
+    </div>
+    <p class="nota">Si tienes el acta, avísanos y corregimos.</p>
+  </section>
+
+  <div class="doble"></div>
+
+  <section class="sec ficha" id="ficha" aria-labelledby="t-ficha">
+    <div class="cab"><p class="ant">Ficha de ejemplo</p></div>
+    <img class="foto" src="perez.jpg" alt="Foto oficial del diputado Pérez">
+    <p class="pie-foto">Foto: Congreso de la República</p>
+    <h2 class="nom" id="t-ficha">PÉREZ</h2>
+    <p class="sc">Diputado por el Cusco - Juntos por el Perú</p>
+    <p class="orn">❦</p>
+    <div class="guia">
+      <div class="ln"><span class="n">Asistencia al Pleno</span><span class="p"></span><span class="v"><b>40</b> de 46</span></div>
+      <div class="ln"><span class="n">Proyectos propios</span><span class="p"></span><span class="v"><b>3</b>, ninguno es ley</span></div>
+      <div class="ln mal"><span class="n">Veces que habló</span><span class="p"></span><span class="v"><b>1</b></span></div>
+      <div class="ln"><span class="n">Votó con su bancada</span><span class="p"></span><span class="v"><b>100%</b></span></div>
+      <div class="ln"><span class="n">Bancada más parecida después de JP</span><span class="p"></span><span class="v">PCO, <b>93%</b></span></div>
+    </div>
+    <div class="botones"><a class="boton lleno" href="#escribele">Escríbele</a><a class="boton" href="#representantes">Volver al padrón</a></div>
+  </section>
+
+  <div class="doble"></div>
+
+  <footer class="pie">
+    <p class="sc">Del método</p>
+    <p>Cada dato sale de un documento oficial del Congreso: actas, transcripciones del Pleno y el sistema de proyectos de ley. Se actualiza cada sábado; cada actualización es una hoja nueva.</p>
+    <p class="orn">❦</p>
+    <p class="sc">Un proyecto de Ciudad Sur - Cusco</p>
+    <p class="it gris">fiscalizaperu.ciudadsur.pe</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var a=[["Holguín",46,46],["Márquez",46,46],["López",45,46],["Espinoza",42,46],["Verano",56,63],["Pérez",40,46]];
+  var h="";a.forEach(function(r){var pct=Math.round(100*r[1]/r[2]),bajo=(r[0]==="Verano"?pct<82.2:pct<86.4);
+    var c="";for(var i=0;i<r[2];i++)c+=i<r[1]?"<i></i>":'<i class="f"></i>';
+    h+='<div class="ln'+(r[1]<r[2]?' mal':'')+'"><span class="n">'+r[0]+'</span><span class="p"></span><span class="v"><b>'+r[1]+'</b> de '+r[2]+'</span></div><div class="casillas" aria-hidden="true">'+c+'</div>';});
+  document.getElementById("asis").innerHTML=h;
+  var p=[["Chumbivilcas",5],["La Convención",4],["Urubamba",4],["Canchis",2],["Espinar",2],["Calca",1],["Canas",1],["Cusco",1],["Acomayo",0],["Anta",0],["Paruro",0],["Paucartambo",0],["Quispicanchi",0]];
+  var s="";p.forEach(function(r){var v=r[1]?'<span class="palotes" aria-label="'+r[1]+'">'+(r[1]>=5?'<s>IIII</s>':'I'.repeat(r[1]))+'</span> '+r[1]:'<span class="nadie">NADIE</span>';
+    s+='<div class="ln'+(r[1]?'':' mal')+'"><span class="n">'+r[0]+'</span><span class="p"></span><span class="v">'+v+'</span></div>';});
+  document.getElementById("prov").innerHTML=s;
+  document.querySelectorAll("#escribele .botones[role=group] .boton").forEach(function(b,_,all){b.addEventListener("click",function(){all.forEach(function(x){x.classList.remove("lleno")});b.classList.add("lleno");});});
+})();
+</script>
+
+<script>
+(function(){
+  var P=[
+    {n:"Holguín",c:"Diputado - AN",a:[46,46],fp:50,pr:14,h:4},
+    {n:"Márquez",c:"Diputada - JP",a:[46,46],fp:48,pr:22,h:8},
+    {n:"Pérez",c:"Diputado - JP",a:[40,46],fp:61,pr:3,h:1},
+    {n:"Espinoza",c:"Diputado - PBG",a:[42,46],fp:54,pr:3,h:4},
+    {n:"López",c:"Diputado - PCO",a:[45,46],fp:57,pr:4,h:3},
+    {n:"Verano",c:"Senador - JP",a:[56,63],fp:45,pr:0,h:6}
+  ];
+  var pct=function(p){return Math.round(100*p.a[0]/p.a[1]);};
+  var minA=Math.min.apply(0,P.map(pct)),maxF=Math.max.apply(0,P.map(function(p){return p.fp;}));
+  var r=function(c){return c?' class="r"':'';};
+  // esquinas cóncavas irregulares (impresión desigual): radios distintos por esquina y línea con leve temblor
+  var sd=5;function rn(){sd=(sd*9301+49297)%233280;return sd/233280;}
+  function borde(o,R,j){var W=160,H=110,c=[[o,o],[W-o,o],[W-o,H-o],[o,H-o]];function J(){return ((rn()-.5)*2*j).toFixed(2)*1;}
+    var d="M"+(c[0][0]+R[0]+J())+" "+(c[0][1]+J());
+    d+=" L"+(W/2+J())+" "+(o+J()*1.2)+" L"+(c[1][0]-R[1]+J())+" "+(c[1][1]+J())+" A"+R[1]+" "+R[1]+" 0 0 0 "+(c[1][0]+J())+" "+(c[1][1]+R[1]+J());
+    d+=" L"+(W-o+J()*1.2)+" "+(H/2+J())+" L"+(c[2][0]+J())+" "+(c[2][1]-R[2]+J())+" A"+R[2]+" "+R[2]+" 0 0 0 "+(c[2][0]-R[2]+J())+" "+(c[2][1]+J());
+    d+=" L"+(W/2+J())+" "+(H-o+J()*1.2)+" L"+(c[3][0]+R[3]+J())+" "+(c[3][1]+J())+" A"+R[3]+" "+R[3]+" 0 0 0 "+(c[3][0]+J())+" "+(c[3][1]-R[3]+J());
+    d+=" L"+(o+J()*1.2)+" "+(H/2+J())+" L"+(c[0][0]+J())+" "+(c[0][1]+R[0]+J())+" A"+R[0]+" "+R[0]+" 0 0 0 "+(c[0][0]+R[0])+" "+c[0][1]+"Z";return d;}
+  function marco(i){var R=[0,0,0,0].map(function(){return 7+rn()*5;}),R2=R.map(function(x){return Math.max(3,x-2.5);}),id="cc"+i,d1=borde(1,R,.6);
+    return '<svg class="b" viewBox="0 0 160 110" preserveAspectRatio="none" aria-hidden="true"><filter id="'+id+'" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="'+(13+i)+'" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G"/></filter><g filter="url(#'+id+')" stroke="currentColor" stroke-linejoin="round"><path class="fondo" d="'+d1+'" stroke="none"/><path d="'+d1+'" fill="none" stroke-width="1.8" vector-effect="non-scaling-stroke"/><path d="'+borde(4.5,R2,.6)+'" fill="none" stroke-width=".8" vector-effect="non-scaling-stroke"/></g></svg>';}
+  var seis=document.getElementById("seis"),f6=document.getElementById("f6"),activa=-1;
+  function abre(i){var bs=seis.querySelectorAll(".carta");
+    if(activa===i){activa=-1;f6.hidden=true;bs.forEach(function(x){x.classList.remove("on");x.setAttribute("aria-expanded","false");});return;}
+    activa=i;var p=P[i];
+    bs.forEach(function(x,j){x.classList.toggle("on",j===i);x.setAttribute("aria-expanded",j===i);});
+    f6.innerHTML='<p class="nom">'+p.n.toUpperCase()+'</p><p class="sc">'+p.c+'</p>'+
+      '<p class="una">Fue a '+p.a[0]+' de '+p.a[1]+' sesiones, habló '+p.h+(p.h===1?' vez':' veces')+(p.pr?' y presentó '+p.pr+(p.pr===1?' proyecto propio; no es ley.':' proyectos propios; ninguno es ley.'):' y no presentó proyectos propios.')+'</p>'+
+      '<div class="guia"><div class="ln"><span class="n">Asistencia</span><span class="p"></span><span class="v"><b>'+pct(p)+'%</b></span></div>'+
+      '<div class="ln"><span class="n">Vota como Fuerza Popular</span><span class="p"></span><span class="v"><b>'+p.fp+'%</b></span></div>'+
+      '<div class="ln"><span class="n">Proyectos propios</span><span class="p"></span><span class="v"><b>'+p.pr+'</b></span></div></div>'+
+      '<a class="mas" href="#ficha">Ver su ficha completa →</a>';
+    f6.hidden=false;}
+  P.forEach(function(p,i){var b=document.createElement("button");b.type="button";b.className="carta";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","f6");
+    b.innerHTML=marco(i)+'<b>'+p.n+'</b><small>'+p.c+'</small><div class="tres"><span'+r(pct(p)===minA)+'>'+pct(p)+'%<em>asistió</em></span><span'+r(p.fp===maxF)+'>'+p.fp+'%<em>como FP</em></span><span'+r(!p.pr)+'>'+p.pr+'<em>proyectos</em></span></div>';
+    b.addEventListener("click",function(){abre(i);});seis.appendChild(b);});
+})();
+</script>
