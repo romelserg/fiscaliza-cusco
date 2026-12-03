@@ -508,6 +508,10 @@ def construir(D, prototipo=False):
 .f6 a.mas+a.mas{margin-left:14px}
 .nota.completo{margin:18px auto 6px}
 #correo[hidden]{display:none}
+.gancho{font:400 clamp(1.9rem,8.5vw,2.8rem)/1 var(--madera);letter-spacing:.01em;margin:18px 0 6px;text-wrap:balance}
+#caja-semana[hidden]{display:none}
+.cierra{margin:10px 0 0}
+.cierra .boton{font-size:.85rem;padding:6px 12px}
 details.mas{border-top:3px double var(--tinta);margin-top:18px}
     details.mas>summary{cursor:pointer;list-style:none;padding:14px 0;font:400 1.3rem var(--madera)}
     details.mas>summary::-webkit-details-marker{display:none}
@@ -579,7 +583,13 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
         b.addEventListener("click",function(){abre(i);});seis.appendChild(b);});
       function porHash(){var h=decodeURIComponent(location.hash.slice(1)),k=P.findIndex(function(p){return p.slug===h;});
         if(k>=0){if(activa!==k)abre(k);seis.scrollIntoView();}}
-      porHash();window.addEventListener("hashchange",porHash);
+      // «Esta semana» queda guardada: solo aparece si se pide desde la barra (o con el enlace #semana)
+      var cs=document.getElementById("caja-semana");
+      function verSemana(){cs.hidden=false;document.getElementById("semana").scrollIntoView();}
+      document.querySelectorAll('a[href="#semana"]').forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();verSemana();try{history.replaceState(null,"","#semana");}catch(_){}});});
+      document.getElementById("cierra-semana").addEventListener("click",function(){cs.hidden=true;try{history.replaceState(null,"",location.pathname);}catch(_){}seis.scrollIntoView();});
+      if(location.hash==="#semana")verSemana();
+      porHash();window.addEventListener("hashchange",function(){if(location.hash==="#semana")verSemana();porHash();});
     })();
     </script>
     """.replace("__DAT__", json.dumps(DAT, ensure_ascii=False)).replace("__NL__", str(n_lados)).replace("__PR__", json.dumps(PR, ensure_ascii=False)).replace("__CARTAS__", json.dumps(CARTAS, ensure_ascii=False).replace("</", "<\\/"))
@@ -588,6 +598,7 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
         <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#proyectos">Proyectos</a><a href="#fujimorismo">Fujimorismo</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a>
       </nav></div>'''
     seis = '''  <section class="sec portada6" id="los-seis" aria-labelledby="t-elige">
+        <p class="gancho">En qué anda tu congresista…</p>
         <h2 class="ant6" id="t-elige">Elige a tu representante</h2>
         <div class="seis" id="seis"></div>
         <div class="f6" id="f6" hidden></div>
@@ -602,8 +613,11 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
 
     {menu}
 
+    <div id="caja-semana" hidden>
     {chr(10).join(semana)}
+      <p class="cierra"><button type="button" class="boton" id="cierra-semana">Ocultar esta semana</button></p>
     {orn}
+    </div>
     {seis}
     {dbl}
     {chr(10).join(asi)}
