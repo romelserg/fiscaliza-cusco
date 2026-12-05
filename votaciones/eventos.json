@@ -3315,6 +3315,307 @@
  },
  {
   "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "01:02 PM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {
+   "192": "Constancia de la asistencia del diputado Holguín Loaiza."
+  },
+  "registro_sistema": {
+   "192": "AUS"
+  },
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 4
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "01:05 PM",
+  "asunto": "MOCIÓN DE ORDEN DEL DÍA 1105, QUE PROPONE INVITAR CON CARÁCTER DE URGENCIA, AL MINISTRO DE RELACIONES EXTERIORES, SEÑOR ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR,A CONCURRIR ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS PARA INFORMAR SOBRE LA NATURALEZA, LOS OBJETIVOS, EL ALCANCE Y LOS LÍMITES DE LAPARTICIPACIÓN DEL PERÚ EN LA INICIATIVA “ESCUDO DE LAS AMÉRICAS”; E INFORME SOBRE LA VISITA DE SU SANTIDAD EL PAPA LEÓN XIV, SOBRE LA PLANIFICACIÓN, EL PRESUPUESTO EJECUTADO, LOS PROCESOS DE CONTRATACIÓN Y LAS RESPONSABILIDADES FUNCIONALES RESPECTO A LAS FALLAS TÉCNICAS DE AUDIO Y VIDEO OCURRIDAS DURANTE LA MISA DE DESPEDIDA DEL 16 DE NOVIEMBRE DE 2026, REALIZADA EN LA BASE AÉREA LAS PALMAS.",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {
+   "192": "Constancia del voto a favor del diputado Holguín Loaiza."
+  },
+  "registro_sistema": {
+   "192": "AUS"
+  },
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "03:13 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 6
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "03:16 PM",
+  "asunto": "MOCIÓN 1105, PROPUESTA DE LA MESA DIRECTIVA DE LA CÁMARA DE DIPUTADOS PARA QUE EL MINISTRO DE RELACIONES EXTERIORES, SEÑOR ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR, CONCURRA AL PLENO DE LA CÁMARA DE DIPUTADOS CON LA FINALIDAD DE QUE INFORME SOBRE LA PARTICIPACIÓN DEL PERÚ EN LA INICIATIVA “ESCUDO DE LAS AMÉRICAS” Y SOBRE LA ORGANIZACIÓN, LA PLANIFICACIÓN, EL PRESUPUESTO EJECUTADO, LOS PROCESOS DE CONTRATACIÓN Y LAS RESPONSABILIDADES FUNCIONALES RESPECTO A LAS FALLAS TÉCNICAS DE AUDIO Y VIDEO OCURRIDAS DURANTE LA MISA DE DESPEDIDA DE LA VISITA DE SU SANTIDAD EL PAPA LEÓN XIV AL PERÚ, PARA EL MARTES 1 DE DICIEMBRE DE 2026, A LAS 15:00 HORAS Y QUE EL TIEMPO DEDEBATE, SEADE DOS HORAS DISTRIBUIDAS PROPORCIONALMENTE ENTRE LOS GRUPOS PARLAMENTARIOS, SIN TIEMPO ADICIONAL Y SIN INTERRUPCIONES.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 7
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "04:26 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 8
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "04:29 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 230, QUE PROPONE MODIFICAR LA LEY 31189, LEY PARA FORTALECER LA PREVENCIÓN, MITIGACIÓN Y ATENCIÓN DE LA SALUD AFECTADA POR LA CONTAMINACIÓN CON METALES PESADOS Y OTRAS SUSTANCIAS QUÍMICAS, PARA ARTICULAR LA VIGILANCIA EN SALUD CON LA RESPUESTA INTERINSTITUCIONAL A LA EXPOSICIÓN.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 9
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "04:59 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "REVISAR",
+   "175": "LV"
+  },
+  "constancias": {
+   "201": "Constancia de la asistencia de los diputados López Letona y Domínguez Herrera"
+  },
+  "registro_sistema": {
+   "201": "AUS"
+  },
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 10
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "05:01 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 168, QUE PROPONE MODIFICAR EL DECRETO LEGISLATIVO 1401, DECRETO LEGISLATIVO QUE APRUEBA EL RÉGIMEN ESPECIAL QUE REGULA LAS MODALIDADES FORMATIVAS DE SERVICIOS EN EL SECTOR PÚBLICO, PARA INCORPORAR INCENTIVOS MERITOCRÁTICOS A FAVOR DE LOS EGRESADOS DE LOS CURSOS Y PROGRAMAS DE EXTENSIÓN.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "REVISAR",
+   "175": "LV"
+  },
+  "constancias": {
+   "201": "Constancia del voto a favor de los diputados López Letona y Domínguez Herrera."
+  },
+  "registro_sistema": {
+   "201": "AUS"
+  },
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 11
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "05:35 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "REVISAR",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 12
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "05:37 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 20, QUE PROPONE CREAR EL DISTRITO DE TUYANKUWAS EN LA PROVINCIA DE BAGUA DEL DEPARTAMENTO DE",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "REVISAR",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 13
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "06:27 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "REVISAR",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 14
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "06:29 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 202 y 521, SE PROMUEVE LA ENTREGA VOLUNTARIA DE ARMAS DE FUEGO ILEGALES O IRREGULARES DE USO",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "REVISAR",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 15
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "11:12 AM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-11-26",
+  "hora": "11:48 AM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-26",
+  "hora": "11:50 AM",
+  "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 1105, QUE PROPONE INVITAR CON CARÁCTER DE URGENCIA, AL MINISTRO DE RELACIONES EXTERIORES, SEÑOR ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR.",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "ASISTENCIA",
   "fecha": "2026-11-27",
   "hora": "10:07 AM",
   "asunto": "",
@@ -3324,8 +3625,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 1
  },
  {
@@ -3339,9 +3640,24 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "10:39 AM",
+  "asunto": "TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 25-2026-2031-S, QUE PROPONE MODIFICAR LA LEY 30498, LEY QUE PROMUEVE LA DONACIÓN DE ALIMENTOS Y FACILITA EL TRANSPORTE DE DONACIONES EN SITUACIONES DE DESASTRES NATURALES, PARA AMPLIAR SU ALCANCE",
+  "votos": {
+   "305": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pagina": 3
  },
  {
   "tipo": "VOTACIÓN",
@@ -3377,6 +3693,21 @@
   "tipo": "VOTACIÓN",
   "fecha": "2026-11-27",
   "hora": "11:00 AM",
+  "asunto": "TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 28-2026-2031-S, QUE PROPONE MODIFICAR LA LEY DEL IMPUESTO A LA RENTA, A FIN DE PRORROGAR LA VIGENCIA DE LAS EXONERACIONES PREVISTAS EN EL ARTÍCULO 19 Y ESTABLECER REQUISITOS PARA EL GOCE DE LA EXONERACION CONTENIDA EN SU INCISO B)",
+  "votos": {
+   "305": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-11-27",
+  "hora": "11:00 AM",
   "asunto": "PROYECTO DE LEY 28-2026-2031-S, QUE PROPONE MODIFICAR LA LEY DEL IMPUESTO A LA RENTA, A FIN DE PRORROGAR LA VIGENCIA DE LAS EXONERACIONES PREVISTAS EN EL ARTÍCULO 19 Y ESTABLECER REQUISITOS PARA EL GOCE DE LA EXONERACIÓN CONTENIDA EN",
   "votos": {
    "305": "NO"
@@ -3399,8 +3730,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 6
  },
  {
@@ -3414,8 +3745,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 7
  },
  {
@@ -3429,8 +3760,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 8
  },
  {
@@ -3444,8 +3775,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 9
  },
  {
@@ -3459,8 +3790,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 10
  },
  {
@@ -3482,15 +3813,896 @@
   "tipo": "VOTACIÓN",
   "fecha": "2026-11-27",
   "hora": "12:56 PM",
-  "asunto": "RATIFICACIÓN DEL ACUERDO DE LA JUNTA DE PORTAVOCES REFERIDO A SOLICITAR UN INFORME A LA COMISIÓN DE CONSTITUCIÓN, REGLAMENTO Y RELACIONES EXTERIORES, RESPECTO DE LOS ALCANCES DEL PROCEDIMIENTO DE URGENCIA ESTABLECIDOS EN LOS ARTÍCULOS 116 DE LOS REGLAMENTOS DEL SENADO Y DE LA CÁMARA DE DIPUTADOS",
+  "asunto": "RATIFICACIÓN DEL ACUERDO DE LA JUNTA DE PORTAVOCES REFERIDO A SOLICITAR UN INFORME A LA COMISIÓN DE CONSTITUCIÓN, REGLAMENTO REGLAMENTOS DEL SENADO Y DE LA CÁMARA DE DIPUTADOS Y RELACIONES EXIFRIORES RESPECIO DE TOS AIHANCES DE PROCEDIMIENIO DE URGENHA ESIABI EHDOS EN OS ARIICULOS 0 DE LOS",
   "votos": {
    "305": "AUS"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "S",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
-  "pdf": "S_Asistencias_y_votaciones_PROVISIONAL_sesion_del_27_11_2026.pdf",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_27_11_2026_vb.pdf",
   "pagina": 12
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-01",
+  "hora": "03:17 PM",
+  "asunto": "",
+  "votos": {
+   "226": "PRE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-01",
+  "hora": "07:58 PM",
+  "asunto": "",
+  "votos": {
+   "226": "PRE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-01",
+  "hora": "08:00 PM",
+  "asunto": "CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS LA PROPOSICIÓN LEGISLATIVA 22, QUE PROPONE DEROGAR LA LEY 32130, LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES, Y RESTITUYE LA VIGENCIA DE LOS ARTÍCULOS MODIFICADOS POR ESTA LEY.",
+  "votos": {
+   "226": "NO",
+   "192": "NO",
+   "201": "NO",
+   "205": "AUS",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-02",
+  "hora": "11:05 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {
+   "305": "Constancia de la asistencia de los senadores Ccahuana Aymachoque, Calisto Giampietri, Cutipa Ccama, Verano Saravia, Del Águila Cárdenas, Velásquez Portocarrero y Astudillo Salcedo. O de Relatoria."
+  },
+  "registro_sistema": {
+   "305": "AUS"
+  },
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-02",
+  "hora": "11:13 AM",
+  "asunto": "",
+  "votos": {
+   "305": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-02",
+  "hora": "11:15 AM",
+  "asunto": "NÓMINA DE LA COMISIÓN ESPECIAL MULTIPARTIDARIA DE TRANSFERENCIA TECNOLÓGICA E INNOVACIÓN RURAL, ENCARGADA DE ESTUDIAR, REALIZAR SEGUIMIENTO, EVALUAR Y FORMULAR PROPUESTAS LEGISLATIVAS Y RECOMENDACIONES DE POLÍTICA PÚBLICA DESTINADAS A REDUCIR LAS BRECHAS DE INNOVACIÓN, CONOCIMIENTO Y TECNOLOGÍA EN EL SECTOR RURAL (MOCIÓN 72)",
+  "votos": {
+   "305": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-02",
+  "hora": "11:57 AM",
+  "asunto": "EXTO SUSTITUTORIO DEL PROYECTO DE LEY 26-2026-2031-S, QUE PROPONE OTORGAR TEMPORALMENTE EL REINTEGRO TRIBUTARIC DEL IMPUESTO GENERAL A LAS VENTAS A LAS EDITORIALES DE LIBROS",
+  "votos": {
+   "305": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "S",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pdf": "S_Asistencias_y_votaciones_sesion_del_2_12_2026_vb.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "03:45 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 8
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "03:46 PM",
+  "asunto": "PROPOSICIONES LEGISLATIVAS 535, 706 Y 816, QUE PROPONEN MODIFICAR LA LEY 32712 —LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "***",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 9
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "04:28 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 10
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "04:30 PM",
+  "asunto": "PROPOSICIONES LEGISLATIVAS 103, 169 y 208, QUE PROPONEN FORTALECER LA EFICIENCIA DE LA GESTIÓN DEL RIESGO DE DESASTRES (GRD) EN LOS GOBIERNOS REGIONALES Y GOBIERNOS LOCALES.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "***",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 11
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "04:53 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 12
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "04:55 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 544, PROPONE RECONOCER EL 26 DE JULIO DE 1560 COMO FECHA DE FUNDACIÓN HISTÓRICA DEL PUEBLO DE SANTA ANA DE CHUQUIBAMBA, PROVINCIA DE CONDESUYOS, DEPARTAMENTO DE AREQUIPA.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "***",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 13
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "05:17 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 14
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "05:18 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 127, QUE PROPONE MODIFICAR LA LEY 32069, LEY GENERAL DE CONTRATACIONES PÚBLICAS, A FIN DE INCORPORAR LA FICHA PÚBLICA ACUMULATIVA DE EJECUCIÓN CONTRACTUAL COMO HERRAMIENTA DIGITAL PARA FORTALECER LA",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 15
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "06:25 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 16
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "06:28 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 188, QUE PROPONE MODIFICAR EL CÓDIGO PROCESAL CIVIL, DECRETO LEGISLATIVO 768, PARA REGULAR LA EJECUCIÓN DE LAS OBLIGACIONES ALIMENTARIAS CONTENIDAS EN ACTAS DE CONCILIACIÓN.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 17
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "06:49 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 18
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "06:50 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 28, QUE PROPONE MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE PRODUCCIÓN O POSESIÓN DE MATERIAL DESTINADO A LA EXTORSIÓN.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 19
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "07:01 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 20
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "07:04 PM",
+  "asunto": "ADMISIÓN DE LA MOCIÓN 1070, QUE PROPONE INTERPELAR AL SEÑOR MINISTRO DE ENERGÍA Y MINAS, GUILLERMO SHINNO HUAMANI.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 21
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "08:37 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 22
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "08:38 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 76, QUE PROPONE FORTALECER LA INTEGRIDAD Y EL ANTISOBORNO EN LAS ENTIDADES PRESTADORAS DE SERVICIOS DE SANEAMIENTO.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 23
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "08:48 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "AUS",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 24
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "08:49 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 547, QUE PROPONE AUTORIZAR EL AUMENTO DE LA CUOTA DEL PERÚ EN EL FONDO MONETARIO INTERNACIONAL.",
+  "votos": {
+   "226": "LE",
+   "192": "AUS",
+   "201": "SI",
+   "205": "ABST",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 25
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "09:23 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 26
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "09:24 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 170, QUE PROPONE MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA SANCIONAR LA FALSIFICACIÓN Y LA UTILIZACIÓN FRAUDULENTA DE LA PLACA ÚNICA NACIONAL DE RODAJE.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 27
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "10:30 AM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "11:31 AM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "AUS",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "11:34 AM",
+  "asunto": "PROPOSICIONES LEGISLATIVAS 46 Y 679, QUE PROPONEN MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ESTABLECER AGRAVANTES ESPECÍFICAS EN EL DELITO DE EXTORSIÓN VINCULADO AL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "AUS",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 3
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "11:57 AM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "AUS",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 4
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "11:59 AM",
+  "asunto": "CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE MEDIO AMBIENTE Y SOSTENIBILIDAD LA PROPOSICIÓN LEGISLATIVA 683 (ACTUALIZADA), QUE PROPONE FORTALECER LA PREVENCIÓN Y LA GESTIÓN INTEGRAL DE LOS INCENDIOS FORESTALES.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "AUS",
+   "205": "SI",
+   "175": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-03",
+  "hora": "12:33 PM",
+  "asunto": "",
+  "votos": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "AUS",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 6
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-03",
+  "hora": "12:35 PM",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 683, QUE PROPONE FORTALECER LA PREVENCIÓN Y LA GESTIÓN INTEGRAL DE LOS INCENDIOS FORESTALES.",
+  "votos": {
+   "226": "LE",
+   "192": "ABST",
+   "201": "AUS",
+   "205": "NO",
+   "175": "ABST"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 7
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-04",
+  "hora": "02:06 PM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 4
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "02:08 PM",
+  "asunto": "CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ENERGÍA Y MINAS Y QUE PASE A LA COMISIÓN DE MEDIO AMBIENTE Y SOSTENIBILIDAD Y A LA COMISIÓN DE ECONOMÍA, BANCA, FINANZAS E INTELIGENCIA FINANCIERA",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "ABST",
+   "205": "SI",
+   "175": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 5
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "02:11 PM",
+  "asunto": "CUESTIÓN PREVIA PARA QUE SE DE POR CULMINADO EL DEBATE Y SE PASE AL VOTO",
+  "votos": {
+   "226": "AUS",
+   "192": "NO",
+   "201": "ABST",
+   "205": "NO",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 7
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-04",
+  "hora": "02:45 PM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 8
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "02:47 PM",
+  "asunto": "TEXTO SUSTITUTORIO CONTENIDO EN EL DICTAMEN APROBADO EN MAYORÍA DE LA COMISIÓN DE ENERGÍA Y MINAS RECAÍDO EN LAS PROPOSICIONES LEGISLATIVAS 520, 608, 929 Y 933, QUE PROPONE LA LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL.",
+  "votos": {
+   "226": "AUS",
+   "192": "ABST",
+   "201": "ABST",
+   "205": "AUS",
+   "175": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 9
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-04",
+  "hora": "02:49 PM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 10
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "02:51 PM",
+  "asunto": "TEXTO SUSTITUTORIO CONTENIDO EN EL PRIMER DICTAMEN EN MINORÍA RECAÍDO EN LAS PROPOSICIONES LEGISLATIVAS 520, 608, 929 Y 933, QUE PROPONE LA LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL.",
+  "votos": {
+   "226": "AUS",
+   "192": "NO",
+   "201": "ABST",
+   "205": "SINRES",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 11
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-04",
+  "hora": "03:08 PM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 12
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "03:10 PM",
+  "asunto": "ADMISIÓN DE LA MOCIÓN 1246, QUE PROPONE INTERPELAR AL SEÑOR MINISTRO DE ENERGÍA Y MINAS, GUILLERMO SHINNO HUAMANI.",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 13
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "03:13 PM",
+  "asunto": "CONCURRENCIA ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS EL SEÑOR MINISTRO DE ENERGÍA Y MINAS, GUILLERMO SHINNO HUAMANI EL DÍA VIENES 11 DE DICIEMBRE A LAS 10:00 AM",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 15
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-04",
+  "hora": "10:06 AM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 1
+ },
+ {
+  "tipo": "ASISTENCIA",
+  "fecha": "2026-12-04",
+  "hora": "11:17 AM",
+  "asunto": "",
+  "votos": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 2
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "11:20 AM",
+  "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN 1247, QUE PROPONE INVITAR AL SEÑOR MAURICIO ARNILLAS GONZÁLEZ, MINISTRO DE VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO, A FIN DE QUE INFORME ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS, CON SUSTENTO",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "NO",
+   "205": "SI",
+   "175": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 3
  }
 ]

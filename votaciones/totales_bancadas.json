@@ -3384,6 +3384,3207 @@
   }
  },
  {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 1,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "11:12 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 31,
+    "aus": 8,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 27,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 1,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 7,
+    "aus": 3,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 2,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "11:48 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 37,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 27,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 10,
+    "aus": 0,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 3,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "11:50 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 8,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 0,
+    "no": 37,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 26,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 1,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 1,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 4,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "01:02 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 38,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 27,
+    "aus": 3,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 10,
+    "aus": 0,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 5,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "01:05 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 7,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 0,
+    "no": 38,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 26,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 1,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 6,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "03:13 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 34,
+    "aus": 4,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 27,
+    "aus": 2,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 3,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 8,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "04:26 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 34,
+    "aus": 3,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 25,
+    "aus": 4,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 7,
+    "aus": 3,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 9,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "04:29 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 34,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 25,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PCO": {
+    "si": 7,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 10,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "04:59 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 34,
+    "aus": 3,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 26,
+    "aus": 2,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 6,
+    "aus": 4,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "REVISAR",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 11,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "05:01 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 6,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 34,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 26,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "REVISAR",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 12,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "05:35 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 35,
+    "aus": 1,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 26,
+    "aus": 1,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "REVISAR",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 13,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "05:37 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 35,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 26,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "REVISAR",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 14,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "06:27 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 36,
+    "aus": 1,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 25,
+    "aus": 2,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 13,
+    "aus": 2,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 8,
+    "aus": 2,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "REVISAR",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf",
+  "pagina": 15,
+  "camara": "D",
+  "fecha": "2026-11-26",
+  "hora": "06:29 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "AN": {
+    "si": 7,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "FP": {
+    "si": 35,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 23,
+    "no": 0,
+    "abst": 1,
+    "sinres": 1
+   },
+   "PBG": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 2
+   },
+   "PCO": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "REVISAR",
+   "175": "LV"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pagina": 1,
+  "camara": "D",
+  "fecha": "2026-12-01",
+  "hora": "03:17 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 36,
+    "aus": 1,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 24,
+    "aus": 4,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 12,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 13,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 3,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "PRE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pagina": 2,
+  "camara": "D",
+  "fecha": "2026-12-01",
+  "hora": "07:58 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 38,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 25,
+    "aus": 2,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 10,
+    "aus": 2,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "PRE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf",
+  "pagina": 3,
+  "camara": "D",
+  "fecha": "2026-12-01",
+  "hora": "08:00 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 38,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 0,
+    "no": 25,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 6,
+    "no": 8,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 10,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 1,
+    "no": 9,
+    "abst": 1,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 5,
+    "no": 2,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "NO",
+   "192": "NO",
+   "201": "NO",
+   "205": "AUS",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 1,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "10:30 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 34,
+    "aus": 4,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 7,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 12,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 2,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "11:31 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 37,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 22,
+    "aus": 6,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 13,
+    "aus": 2,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 9,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "AUS",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 3,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "11:34 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 37,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 21,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PBG": {
+    "si": 12,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "AUS",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 4,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "11:57 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 39,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 4,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 12,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 10,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "AUS",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 5,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "11:59 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 39,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 22,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 0,
+    "no": 14,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 12,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 1,
+    "no": 9,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 5,
+    "no": 1,
+    "abst": 0,
+    "sinres": 1
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "AUS",
+   "205": "SI",
+   "175": "NO"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 6,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "12:33 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 38,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 24,
+    "aus": 4,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "AUS",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 7,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "12:35 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 38,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 3,
+    "no": 20,
+    "abst": 1,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 9,
+    "no": 0,
+    "abst": 3,
+    "sinres": 2
+   },
+   "RP": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 4,
+    "no": 5,
+    "abst": 2,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 0,
+    "abst": 1,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "ABST",
+   "201": "AUS",
+   "205": "NO",
+   "175": "ABST"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 8,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "03:45 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 37,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 5,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 13,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 9,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "03:46 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 37,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 22,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PBG": {
+    "si": 15,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "***",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 10,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "04:28 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 38,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 5,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 13,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 11,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "04:30 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 38,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 22,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PBG": {
+    "si": 15,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "***",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 12,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "04:53 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 39,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 5,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 12,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 13,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "04:55 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 39,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 22,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 12,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "***",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 14,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "05:17 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 37,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 5,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 16,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 12,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 10,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 15,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "05:18 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 36,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 23,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 2
+   },
+   "RP": {
+    "si": 12,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "AN": {
+    "si": 7,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 16,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "06:25 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 35,
+    "aus": 4,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 21,
+    "aus": 7,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 12,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 0,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 17,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "06:28 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 35,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 21,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 12,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 18,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "06:49 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 36,
+    "aus": 3,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 24,
+    "aus": 4,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 0,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 19,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "06:50 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 34,
+    "no": 0,
+    "abst": 0,
+    "sinres": 2
+   },
+   "JP": {
+    "si": 24,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 13,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 20,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "07:01 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 34,
+    "aus": 4,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 5,
+    "lic": 4,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 13,
+    "aus": 3,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 8,
+    "aus": 5,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 21,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "07:04 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 34,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 21,
+    "no": 1,
+    "abst": 1,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 12,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 13,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 6,
+    "no": 0,
+    "abst": 2,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 22,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "08:37 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 38,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 24,
+    "aus": 3,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 13,
+    "aus": 3,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 10,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 0,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 23,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "08:38 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 38,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 22,
+    "no": 0,
+    "abst": 2,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 12,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 10,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 24,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "08:48 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 40,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 4,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 12,
+    "aus": 4,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 9,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 7,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "AUS",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 25,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "08:49 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 40,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 1,
+    "no": 13,
+    "abst": 9,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "AUS",
+   "201": "SI",
+   "205": "ABST",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 26,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "09:23 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 39,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 4,
+    "lic": 5,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 12,
+    "aus": 4,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 9,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 0,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261203-provisional.pdf",
+  "pagina": 27,
+  "camara": "D",
+  "fecha": "2026-12-03",
+  "hora": "09:24 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 39,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 23,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 1,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "10:06 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 37,
+    "aus": 3,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 23,
+    "aus": 6,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 14,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 13,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 12,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 2,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "11:17 AM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 37,
+    "aus": 2,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 26,
+    "aus": 3,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 13,
+    "aus": 2,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 14,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 1,
+    "lic": 2,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 3,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "11:20 AM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 36,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 25,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 10,
+    "no": 2,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 14,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 5,
+    "no": 6,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 0,
+    "abst": 2,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "NO",
+   "205": "SI",
+   "175": "NO"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 4,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:06 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 40,
+    "aus": 0,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 24,
+    "aus": 5,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 12,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 5,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:08 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 39,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 20,
+    "no": 1,
+    "abst": 3,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 0,
+    "no": 14,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 15,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 5,
+    "no": 4,
+    "abst": 3,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 2,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "ABST",
+   "205": "SI",
+   "175": "NO"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 7,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:11 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 39,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 1,
+    "no": 23,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 15,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 6,
+    "no": 4,
+    "abst": 1,
+    "sinres": 1
+   },
+   "AN": {
+    "si": 4,
+    "no": 5,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "NO",
+   "201": "ABST",
+   "205": "NO",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 8,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:45 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 38,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 16,
+    "aus": 13,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 9,
+    "aus": 1,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "AUS",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 9,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:47 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 37,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 1,
+    "no": 5,
+    "abst": 5,
+    "sinres": 5
+   },
+   "PBG": {
+    "si": 0,
+    "no": 14,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 14,
+    "abst": 0,
+    "sinres": 1
+   },
+   "PCO": {
+    "si": 3,
+    "no": 7,
+    "abst": 1,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 2,
+    "no": 4,
+    "abst": 3,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "ABST",
+   "201": "ABST",
+   "205": "AUS",
+   "175": "NO"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 10,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:49 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 39,
+    "aus": 1,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 12,
+    "aus": 17,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 11,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:51 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 38,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 1,
+    "no": 8,
+    "abst": 2,
+    "sinres": 1
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 15,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 7,
+    "no": 3,
+    "abst": 1,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 0,
+    "no": 5,
+    "abst": 3,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "NO",
+   "201": "ABST",
+   "205": "SINRES",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 12,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "03:08 PM",
+  "tipo": "ASISTENCIA",
+  "bancadas": {
+   "FP": {
+    "pre": 36,
+    "aus": 4,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "JP": {
+    "pre": 22,
+    "aus": 7,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "PBG": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 3,
+    "sus": 0,
+    "otr": 0
+   },
+   "RP": {
+    "pre": 15,
+    "aus": 0,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   },
+   "PCO": {
+    "pre": 11,
+    "aus": 2,
+    "lic": 1,
+    "sus": 0,
+    "otr": 0
+   },
+   "AN": {
+    "pre": 8,
+    "aus": 2,
+    "lic": 0,
+    "sus": 0,
+    "otr": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "PRE",
+   "201": "PRE",
+   "205": "PRE",
+   "175": "PRE"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 13,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "03:10 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 36,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 20,
+    "no": 2,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 15,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 5,
+    "no": 6,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 8,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 15,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "03:13 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 36,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 21,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 15,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
   "pdf": "D_ASISTENCIA-VOTACION-PLENO-DIPUTADOS-20260805_vb.pdf",
   "pagina": 1,
   "camara": "D",

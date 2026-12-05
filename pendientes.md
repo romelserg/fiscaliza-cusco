@@ -1,12 +1,18 @@
 Lista generada por la actualización automática. Lo que está aquí ya se publicó, marcado como pendiente.
 
-## Votos por verificar (1)
+## Votos por verificar (7)
 
 - [ ] 2026-10-28 - Wilfredo Verano - `S_Asistencias_y_votaciones_senado_sesion_del_28_10_2026_vb.pdf` pág. 6
+- [ ] 2026-11-26 - Analí Márquez - `D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf` pág. 10
+- [ ] 2026-11-26 - Analí Márquez - `D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf` pág. 11
+- [ ] 2026-11-26 - Analí Márquez - `D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf` pág. 12
+- [ ] 2026-11-26 - Analí Márquez - `D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf` pág. 13
+- [ ] 2026-11-26 - Analí Márquez - `D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf` pág. 14
+- [ ] 2026-11-26 - Analí Márquez - `D_ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf` pág. 15
 
 Se corrigen en `votaciones/correcciones.json` (clave `archivo.pdf#página|id`).
 
-## Proyectos sin resumen (15)
+## Proyectos sin resumen (17)
 
 - [ ] 2026-10-29 - 00705-2026-2031-CD - Proposición legislativa de reforma constitucional de los artículos 113 y 134 de la constitución política del perú para g
 - [ ] 2026-11-04 - 00744-2026-2031-CD - Proposición legislativa que amplía el proceso de formalización minera hasta la culminación del censo y la reversión de c
@@ -23,15 +29,25 @@ Se corrigen en `votaciones/correcciones.json` (clave `archivo.pdf#página|id`).
 - [ ] 2026-11-20 - 00909-2026-2031-CD - Proposición legislativa que modifica el artículo 8 del decreto legislativo 1267, ley de la policía nacional del perú, pa
 - [ ] 2026-11-24 - 00927-2026-2031-CD - Proposición legislativa que deroga la ley 31989 y restituye la primera disposición complementaria final del decreto legi
 - [ ] 2026-11-27 - 00971-2026-2031-CD - Proposición legislativa que dispone la institucionalización de la academia mayor de la lengua quechua.
+- [ ] 2026-11-30 - 00993-2026-2031-CD - Proposición legislativa que dispone la institucionalización de la academia mayor de la lengua quechua.
+- [ ] 2026-11-30 - 00998-2026-2031-CD - Proposición legislativa que incorpora a las personas adultas mayores como beneficiarias de una tarifa diferenciada en lo
 
 Los resúmenes van en `datos/resumenes.json`.
 
-## Intervenciones sin resumen (5)
+## Intervenciones sin resumen (13)
 
 - [ ] 2026-10-22 - César Holguín - 419 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-9A-DIPUTADOS.pdf#page=25)
 - [ ] 2026-10-22 - Analí Márquez - 336 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-9A-DIPUTADOS.pdf#page=15)
 - [ ] 2026-11-10 - César Holguín - 540 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-11-DIPUTADOS.pdf#page=123)
 - [ ] 2026-11-10 - César Holguín - 476 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-11-DIPUTADOS.pdf#page=92)
 - [ ] 2026-11-17 - Analí Márquez - 873 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-12-DIPUTADOS.pdf#page=4)
+- [ ] 2026-11-26 - César Holguín - 162 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-13-DIPUTADOS.pdf#page=33)
+- [ ] 2026-11-26 - César Holguín - 102 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-13-DIPUTADOS.pdf#page=33)
+- [ ] 2026-12-01 - Edwin Espinoza - 398 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-13A-DIPUTADOS.pdf#page=49)
+- [ ] 2026-12-01 - Analí Márquez - 349 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-13A-DIPUTADOS.pdf#page=46)
+- [ ] 2026-12-01 - Analí Márquez - 124 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-13A-DIPUTADOS.pdf#page=47)
+- [ ] 2026-12-01 - Edwin Espinoza - 303 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-13A-DIPUTADOS.pdf#page=95)
+- [ ] 2026-12-01 - Edwin Espinoza - 18 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-13A-DIPUTADOS.pdf#page=96)
+- [ ] 2026-12-01 - Heber López - 8 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-13A-DIPUTADOS.pdf#page=96)
 
 Los resúmenes van en `intervenciones/resumenes.json`.

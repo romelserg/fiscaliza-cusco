@@ -1,13 +1,56 @@
 {
  "D": {
-  "fecha": "2026-11-26",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/AGENDA-PLENO-DIPUTADOS-26-11-2026.pdf",
+  "fecha": "2026-12-04",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-DIPUTADOS-3-12-2026-1.pdf",
   "puntos": [
    {
     "seccion": "Dictámenes",
-    "texto": "Proposición Legislativa 230 . Se propone modificar la Ley 31189, Ley para fortalecer la prevención, mitigación y atención de la salud afectada por la contaminación con metales pesados y otras sustancias químicas, para articular la vigilancia en salud con la respuesta interinstitucional a la exposición. Iniciativa. Grupo Parlamentario Juntos por el Perú. Comisión de Salud . Dictamen por unanimidad , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 23 de octubre de 2026. La Junta de Portavoces, en sesión del 9 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno.",
+    "texto": "Proposición Legislativa 461. Se propone establecer la moratoria para la creación y autorización de funcionamiento de nuevas universidades públicas. Iniciativa. Poder Ejecutivo (con carácter de urgencia). Comisión de Educación . Dictamen en mayoría, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 10 de noviembre de 2026. La Junta de Portavoces, en sesión del 20 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno. Procedimiento de urgencia",
     "temas": [
-     "salud"
+     "educacion",
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Medio ambiente y sostenibilidad",
+    "texto": "Proposición Legislativa 683 (actualizada). Se propone fortalecer la prevención y la gestión integral de los incendios forestales. Iniciativa. Grupo Parlamentario Fuerza Popular. Comisión de Medio Ambiente . Dictamen en mayoría , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 26 de noviembre de 2026. Comisión de Modernización de la Gestión del Estado . Dictamen por unanimidad, por el cual se inhibe de pronunciarse respecto de la Proposición Legislativa 683, publicado en el Portal de la Cámara de Diputados el 20 de noviembre de 2026. La Junta de Portavoces, en sesión del 10 de noviembre de 2026, acordó que la",
+    "temas": [
+     "ambiente",
+     "desastres"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Medio ambiente y sostenibilidad",
+    "texto": "Proposición Legislativa 683 se tramite mediante el procedimiento de urgencia. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno. Procedimiento de urgencia",
+    "temas": [
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposiciones legislativas 535, 706 y 816 . Se propone modificar la Ley 32712 —Ley que fomenta la colaboración entre los gobiernos regionales y los gobiernos locales a favor de la Policía Nacional del Perú y la Autoridad Marítima Nacional con la finalidad de fortalecer la seguridad ciudadana — y el Decreto Legislativo 1267, Ley de la Policía Nacional del Perú, para precisar el ámbito de la referida colaboración, impulsar la suscripción de los conven ios y dar continuidad a las inversiones en trámite. Iniciativas. Grupo Parlamentario Ahora Nación. Grupo Parlamentario Renovación Popular. Comisión de Modernización de la Gestión del Estado . Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 27 de noviembre de 2026. La Junta de Portavoces, en sesión del 27 de octubre de 2026, acordó que la",
+    "temas": [
+     "seguridad",
+     "territorio"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 535 se tramite mediante el procedimiento de urgencia. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno. Procedimiento de urgencia",
+    "temas": [
+     "congreso"
     ],
     "cusqueños": [],
     "provincias": [],
@@ -15,39 +58,20 @@
    },
    {
     "seccion": "Justicia y derechos humanos",
-    "texto": "Proposición Legislativa 22. Se propone derogar la Ley 32130, Ley que modifica el Código Procesal Penal, Decreto Legislativo 957, para fortalecer la investigación del delito como función de la Policía Nacional del Perú y agilizar los procesos penales, y restituir la vigencia de los artículos modificados por esta ley. Iniciativa. Grupo Parlamentario Juntos por el Perú. Comisión de Justicia . Dictamen en mayoría , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 28 de octubre de 2026. La Junta de Portavoces, en sesión del 9 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno.",
-    "temas": [
-     "seguridad"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Modernización de la gestión del estado y contraloría",
-    "texto": "Proposición Legislativa 168. Se propone modificar el Decreto Legislativo 1401, Decreto Legislativo que aprueba el régimen especial que regula las modalidades formativas de servicios en el sector público, para incorporar incentivos meritocráticos a favor de los egresados de los cursos y programas de extensión. Iniciativa. Grupo Parlamentario Juntos por el Perú. Comisión de Modernización del Estado . Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 3 de noviembre de 2026. La Junta de Portavoces, en sesión del 20 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno.",
-    "temas": [
-     "congreso"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Modernización de la gestión del estado y contraloría",
-    "texto": "Proposición Legislativa 20 . Se propone crear el distrito de Tuyankuwas en la provincia de Bagua del departamento de Amazonas. Iniciativa. Poder Ejecutivo. Comisión de Modernización del Estado . Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 13 de noviembre de 2026. La Junta de Portavoces, en sesión del 20 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno. Procedimiento de urgencia",
-    "temas": [
-     "congreso"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Defensa nacional y orden interno",
-    "texto": "Proposiciones legislativas 202 y 521 . Se promueve la entrega voluntaria de armas de fuego ilegales o irregulares de uso civil y de armas de fuego de uso policial o militar, municiones, explosivos y granadas, a fin de contribuir al fortalecimiento de la seguridad ciudadana. Iniciativa. Grupo Parlamentario Renovación Popular. Comisión de Defensa Nacional . Dictamen por unanimidad , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 19 de noviembre de 2026. La Junta de Portavoces, en sesión del 10 de noviembre de 2026, acordó que la",
+    "texto": "Proposiciones legislativas 46 y 679 . Se propone modificar el Código Penal, Decreto Legislativo 635, para establecer agravantes específicas en el delito de extorsión vinculado al servicio de transporte público de pasajeros. Iniciativas. Grupo Parlamentario Renovación Popular. Grupo Parlamentario Partido del Buen Gobierno. Comisión de Justicia . Dictamen en mayoría , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 30 de noviembre de 2026. La Junta de Portavoces, en sesión del 10 de noviembre de 2026, acordó que la",
     "temas": [
      "seguridad",
+     "obras"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposición Legislativa 679 se tramite mediante el procedimiento de urgencia. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del Procedimiento de urgencia",
+    "temas": [
+     "economia",
      "congreso"
     ],
     "cusqueños": [],
@@ -55,11 +79,86 @@
     "menciona_cusco": false
    },
    {
-    "seccion": "Defensa nacional y orden interno",
-    "texto": "Proposición Legislativa 202 se tramite mediante el procedimiento de urgencia. La Junta de Portavoces, en sesión del 20 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno. Procedimiento de urgencia EDUCACIÓN, CULTURA Y DEPORTE",
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposiciones legislativas 94, 480 y 559. Se propone modificar el Código Penal, Decreto Legislativo 635, y el Código de Responsabilidad Penal de Adolescentes, Decreto Legislativo 1348, a fin de fortalecer la respuesta frente a los delitos graves cometidos por adolescentes y a su captación para la comisión de delitos. Iniciativa. Grupo Parlamentario Renovación Popular. Comisión de Justicia . Dictamen en mayoría , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 30 de noviembre de 2026. La Junta de Portavoces, en sesión del 10 de noviembre de 2026, acordó que la",
     "temas": [
-     "educacion",
-     "cultura"
+     "seguridad",
+     "derechos"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposición Legislativa 480 se tramite mediante el procedimiento de urgencia. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "economia",
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 76. Se propone fortalecer la integridad y el antisoborno en las entidades prestadoras de servicios de saneamiento. Iniciativa. Grupo Parlamentario Fuerza Popular. Comisión de Modernización de la Gestión del Estado . Dictamen en mayoría, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 17 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno.",
+    "temas": [
+     "agro",
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 127. Se propone modificar la Ley 32069, Ley general de contrataciones públicas, a fin de incorporar la ficha pública acumulativa de ejecución contractual como herramienta digital para fortalecer la transparencia y el control de las modificaciones en los contratos públicos. Iniciativa. Grupo Parlamentario Renovación Popular. Comisión de Modernización de la Gestión del Estado. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 15 de octubre de 2026. Comisión de Economía . Dictamen por unanimidad , por el cual se inhibe de pronunciarse respecto de la Proposición Legislativa 127, publicado en el Portal de la Cámara de Diputados el 19 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno.",
+    "temas": [
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 19. Se propone modificar las leyes 27867, Ley Orgánica de Gobiernos Regionales, y 27783, Ley de Bases de la Descentralización, a fin de fortalecer el desarrollo integral de las municipalidades de centros poblados. Iniciativa. Grupo Parlamentario Juntos por el Perú. Comisión de Modernización de la gestión del Estado. Dictamen en mayoría, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 24 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del PRODUCCIÓN, COMERCIO EXTERIOR Y TURISMO",
+    "temas": [
+     "territorio"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 213 . Se propone la promoción del consumo y adquisición de productos hidrobiológicos por las entidades del sector público. Iniciativa. Observación de la Presidencia de la República. (Periodo 2021-2026) Comisión de Producción . Dictamen por unanimidad , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 27 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "economia",
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 30. Se propone modificar la Ley 27972, Ley Orgánica de Municipalidades, a fin de autorizar excepcionalmente la postulación de los servidores, empleados y obreros municipales a los programas municipales de vivienda – PROMUVI. Iniciativa. Grupo Parlamentario Ahora Nación. Comisión de Modernización de la gestión del Estado. Dictamen en mayoría, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 27 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "economia",
+     "obras"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Modernización de la gestión del estado y contraloría",
+    "texto": "Proposición Legislativa 77. Se propone modificar la Ley 27972, Ley Orgánica de Municipalidades, para fortalecer las garantías en la retención de bienes durante la fiscalización municipal. Iniciativa. Grupo Parlamentario Juntos por el Perú. Comisión de Modernización de la gestión del Estado. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 27 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "economia",
+     "territorio"
     ],
     "cusqueños": [],
     "provincias": [],
@@ -67,10 +166,65 @@
    },
    {
     "seccion": "Defensa nacional y orden interno",
-    "texto": "Proposición Legislativa 461. Se propone establecer la moratoria para la creación y autorización de funcionamiento de nuevas universidades públicas. Iniciativa. Poder Ejecutivo (con carácter de urgencia). Comisión de Educación . Dictamen en mayoría, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 10 de noviembre de 2026. La Junta de Portavoces, en sesión del 20 de noviembre de 2026, tomó conocimiento del dictamen y lo incluyó en la Agenda del Pleno.",
+    "texto": "Proposiciones legislativas 103, 169 y 208 . Se propone fortalecer la eficiencia de la Gestión del Riesgo de Desastres (GRD) en los gobiernos regionales y gobiernos locales. Iniciativas. Grupo Parlamentario Fuerza Popular. Grupo Parlamentario Renovación Popular. Comisión de Modernización de la Gestión del Estado . Dictamen por unanimidad, respecto de las proposiciones legislativas 103 y 208, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 3 de noviembre de 2026. Comisión de Defensa Nacional . Dictamen por unanimidad , respecto de las",
     "temas": [
-     "educacion",
+     "desastres",
+     "territorio"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Defensa nacional y orden interno",
+    "texto": "proposiciones legislativas 169 y 208, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 27 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "economia",
      "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposición Legislativa 188 . Se propone modificar el Código Procesal civil, Decreto Legislativo 768, para regular la ejecución de las obligaciones alimentarias contenidas en actas de conciliación. Iniciativa. Grupo Parlamentario Renovación Popular. Comisión de Justicia. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 30 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del INFRAESTRUCTURA, VIVIENDA Y TRANSPORTES",
+    "temas": [
+     "obras",
+     "economia"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposición Legislativa 37 . Se propone modificar la Ley 27261, Ley de Aeronáutica Civil del Perú, para fortalecer la vigilancia continua de la seguridad operacional basada en riesgos. Iniciativa. Grupo Parlamentario Renovación Popular. Comisión de Infraestructura . Dictamen en mayoría , con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 30 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "economia",
+     "congreso"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposición Legislativa 28 . Se propone modificar el Código Penal, Decreto Legislativo 635, para incorporar el delito de producción o posesión de material destinado a la extorsión. Iniciativa. Grupo Parlamentario Ahora Nación. Comisión de Justicia. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 30 de noviembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "seguridad",
+     "economia"
+    ],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Justicia y derechos humanos",
+    "texto": "Proposición Legislativa 170 . Se propone modificar el Código Penal, Decreto Legislativo 635, para sancionar la falsificación y la utilización fraudulenta de la placa única nacional de rodaje. Iniciativa. Grupo Parlamentario Renovación Popular. Comisión de Justicia. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal de la Cámara de Diputados el 1 de diciembre de 2026. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó la exoneración de plazo de publicación en el portal de la Cámara de Diputados y la inclusión en la Agenda del Pleno, conforme a lo dispuesto en el literal j) del",
+    "temas": [
+     "seguridad",
+     "economia"
     ],
     "cusqueños": [],
     "provincias": [],
@@ -91,17 +245,19 @@
    },
    {
     "seccion": "Comisión de ética parlamentaria",
-    "texto": "Informe final presentado, el 22 de octubre de 2026. La Junta de Portavoces, en sesión del 9 de noviembre de 2026, acordó que el informe pase a la Agenda del Pleno.",
+    "texto": "Informe final presentado, el 22 de octubre de 2026. La Junta de Portavoces, en sesión del 9 de noviembre de 2026, acordó que el informe pase a la Agenda del Pleno. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, acordó, a solicitud del diputado Julián Luis Pérez Mallqui reprogramar, por única vez, el debate y votación del informe final de la Comisión de Ética Parlamentaria , para el jueves 10 de diciembre de 2026.",
     "temas": [
      "congreso"
     ],
-    "cusqueños": [],
+    "cusqueños": [
+     "226"
+    ],
     "provincias": [],
     "menciona_cusco": false
    },
    {
     "seccion": "Concurrencia de ministros de estado",
-    "texto": "En la sesión del Pleno del 10 de setiembre de 2026, se admitió a debate y aprobó la Moción de Orden del Día 186, que propone invitar a informar ante la Cámara de Diputados al presidente del Consejo de Ministros , señor Luis Fernando Galarreta Velarde ; al ministro del Interior, señor César Augusto Astudillo Salcedo; y al ministro de Defensa, señor Rafael Belaúnde Llosa. Pendiente de aprobar fecha y hora para la concurrencia de los ministros de Estado.",
+    "texto": "En la sesión del Pleno del 10 de setiembre de 2026, se admitió a debate y aprobó la Moción de Orden del Día 186, que propone invitar a informar ante la Cámara de Diputados al presidente del Consejo de Ministros, señor Luis Fernando Galarreta Velarde ; al ministro del Interior, señor César Augusto Astudillo Salcedo; y al ministro de Defensa, señor Rafael Belaúnde Llosa. Pendiente de aprobar fecha y hora para la concurrencia de los ministros de Estado.",
     "temas": [
      "seguridad",
      "control"
@@ -125,26 +281,21 @@
     "menciona_cusco": false
    },
    {
-    "seccion": "Invitaciones a informar a ministros de estado",
+    "seccion": "Interpelación",
+    "texto": "En la sesión del Pleno del 1 de diciembre de 2026 se dio cuenta de la moción.",
+    "temas": [],
+    "cusqueños": [],
+    "provincias": [],
+    "menciona_cusco": false
+   },
+   {
+    "seccion": "Invitación a informar a ministro de estado",
     "texto": "Moción 808, de los diputados Valqui Calderón, Albañil Carmona, Cabrera Nieto, Camargo Porta, Eusebio Padilla, Hancco Hancco, López Letona, Masco Cáceres, Medina Stein, Peralta Jorpa, Piñán Mamani, Samanez Gonzales Vigil y Yataco Torrealva, del Grupo Parlamentario Pa rtido Cívico Obras, mediante la cual proponen que la Cámara de Diputados exija al ministro del Interior que, en el uso de sus atribuciones y las de sus asesores profesionales, asuma la responsabilidad técnica exclusiva y publique de manera inmediata el derivadas de mesas de trabajo particulares que desnaturalicen los controles de fiscalización y cite al ministro del Interior ante el Pleno del Congreso de la República para que explique detalladamente la línea de tiempo de inacción de su sector desde el 10 de mayo de 2025, exponga el estado de las coordinaciones con los gobiernos locales para clausu rar los mercados clandestinos de ropa policial y rinda cuentas sobre la falta de celeridad de su equipo de asesores en la redacción de este reglamento de seguridad nacional. Moción presentada el 28 de octubre de 2026. La Junta de Portavoces, en sesión del 9 de noviembre de 2026, tomó conocimiento de la moción y la incluyó en la Agenda del Pleno.",
     "temas": [
      "seguridad"
     ],
     "cusqueños": [
      "201"
-    ],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Invitaciones a informar a ministros de estado",
-    "texto": "Moción 1105 , de los diputados Fern ández Nina, Alayza Maccera, Benítez Barrionuevo, Espinoza Huillca, García Huby, Hirache Pizarro, Prado Vallejos y Uribe Sáenz, del Grupo Parlamentario Partido del Buen Gobierno; Aranda Vásquez, Baella Malca, Chang Apuy, Rocha Gallegos, Yarrow Lumbreras y Yo nz Núñez, del Grupo Parlamentario Renovación Popular; Albañil Carmona, Cabrera Nieto, Masco Cáceres y Medina Stein, del Grupo Parlamentario Partido Cívico Obras; Avendaño Vilca y Zunini Yerren, del Grupo Parlamentario Juntos por el Perú; y Marcelo Salazar, del Grupo Parlamentario Ahora Nación, mediante la cual proponen que la Cámara de Diputados invite, con carácter de urgencia, al ministro de Relaciones Exteriores, señor Alfonso Carlos Espá y Garcés - Alvear, a concurrir ante el Pleno de la Cámara de Diputados para informar sobre la naturaleza, los objetivos, el alcance y los límites de la particip ación del Perú en la iniciativa “Escudo de las Américas”; sobre su sustento jurídico, los compromisos asumidos, las acciones implementadas o en curso; así como sobre su vigencia e implicancias para la soberanía nacional, la seguridad y la política exterior del país. Del mismo modo, para que informe sobre la visita de su Santidad el Papa León XIV, sobre la planificación, el presupuesto ejecutado, los procesos de contratación y las responsabilidades funcionales respecto a las fallas técnicas de audio y video ocurridas d urante la misa de despedida del 16 de noviembre de 2026, realizada en la Base Aérea Las Palmas.",
-    "temas": [
-     "exterior",
-     "economia"
-    ],
-    "cusqueños": [
-     "175"
     ],
     "provincias": [],
     "menciona_cusco": false
@@ -650,72 +801,30 @@
     "cusqueños": [],
     "provincias": [],
     "menciona_cusco": false
-   }
-  ]
- },
- "S": {
-  "fecha": "2026-11-27",
-  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/AGENDA-PLENO-SENADO-27-11-2026-V4.pdf",
-  "puntos": [
+   },
    {
-    "seccion": "Oficios del poder ejecutivo",
-    "texto": "Proyecto de Resolución Legislativa 31-2026-2031-S. La Junta de Portavoces del Senado, en sesión del 25 de noviembre de 2026, tomó conocimiento del oficio y lo incorporó en la Agenda del Pleno del Senado de la República.",
+    "seccion": "Comisiones especiales",
+    "texto": "Moción 1111, de los diputados Benítez Barrionuevo y Fernández Nina, del Grupo Parlamentario Partido del Buen Gobierno; y Zunini Yerren, del Grupo Parlamentario Juntos por el Perú, mediante la cual proponen que la Cámara de Diputados conforme la Comisión especial multipartidaria de estudio y seguimiento para el mejoramiento integral del Seguro Social de Salud (EsSalud)\"; con el objeto de formular propuestas y efectuar seguimiento a las medidas destinadas a optimizar su organización y f uncionamiento, fortalecer sus servicios y contribuir al bienestar y la atención oportuna, accesible y de calidad de los asegurados y sus derechohabientes. Priorice el abastecimiento de medicamentos e insumos; la dotación de personal, infraestructura y equipamiento; la reducción de tiempos de espera; y la modernización institucional, promoviendo funciones claras, servicios articulados, sostenibilidad financie ra, transparencia y continuidad de la atención ante emergencias. Moción presentada el 20 de noviembre de 2026. Plazo solicitado: 12 meses, desde su instalación. La Junta de Portavoces, en sesión del 1 de diciembre de 2026, tomó conocimiento de la moción y la incluyó en la Agenda del Pleno.",
     "temas": [
+     "salud",
      "congreso"
     ],
     "cusqueños": [],
     "provincias": [],
     "menciona_cusco": false
-   },
+   }
+  ]
+ },
+ "S": {
+  "fecha": "2026-12-02",
+  "fuente": "https://senado.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-SENADO-02-12-2026-V3.pdf",
+  "puntos": [
    {
-    "seccion": "Oficios del poder ejecutivo",
-    "texto": "De la Presidencia de la República, mediante los cuales requiere que el Senado de la República apruebe las solicitudes de prórroga del plazo de los siguientes decretos supremos de régimen de excepción sobre estados de emergencia: - Decreto Supremo 137-2026-PCM, que prorroga el estado de emergencia en la provincia de Pataz del departamento de La Libertad; cuyo plazo vence el 1 de diciembre de 2026. Oficio 330-2026-PR, recibido el 23 de noviembre de 2026. - Decreto Supremo 138-2026-PCM, que prorroga el estado de emergencia en las provincias de Putumayo y Mariscal Ramón Castilla y en los distritos de Torres Causana y Napo de la provincia de Maynas del departamento de Loreto; cuyo plazo vence el 1 de diciembre de 2026. Oficio 331-2026-PR, recibido el 23 de noviembre de 2026. La Junta de Portavoces del Senado, en sesión del 25 de noviembre de 2026, tomó conocimiento de los oficios y los incorporó en la Agenda del Pleno del Senado de la República. ECONOMÍA, MEDIO AMBIENTE Y DEFENSA DEL CONSUMIDOR",
-    "temas": [
-     "control",
-     "economia"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Dictámenes",
-    "texto": "Proyecto de Ley 25-2026-2031-S. Se propone modificar la Ley 30498, Ley que promueve la donación de alimentos y facilita el transporte de donaciones en situaciones de desastres naturales, para ampliar su alcance. Iniciativa. Remitida por la Cámara de Diputados. Poder Ejecutivo (con carácter de urgencia). Comisión de Economía , Medio Ambiente y Defensa del Consumidor. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal del Senado de la República el 23 de noviembre de 2026. Nota: Mediante el Oficio 54-2026-2027-ADP-P/CD, presentado el 17 de noviembre de 2026, el presidente de la Cámara de Diputados remitió al Senado de la República el expediente correspondiente al Proyecto de Ley 507 -2026-2031-CD, de conformidad con lo establecido en el artículo 105 de la Constitución Política del Perú y en el artículo 116 del Reglamento de la Cámara de Diputados. La Junta de Portavoces del Senado, en sesión del 25 de noviembre de 2026, tomó conocimiento del dictamen y lo incorporó de oficio en la Agenda del Pleno del Senado de la República. ECONOMÍA, MEDIO AMBIENTE Y DEFENSA DEL CONSUMIDOR",
+    "seccion": "Dictamen",
+    "texto": "Proyecto de Ley 26-2026-2031-S. Se propone otorgar temporalmente el reintegro tributario del Impuesto General a las Ventas a las editoriales de libros. Iniciativa. Remitida por la Cámara de Diputados. Grupo Parlamentario Partido del Buen Gobierno. Poder Ejecutivo (con carácter de urgencia). Comisión de Economía, Medio Ambiente y Defensa del Consumidor. Dictamen por unanimidad, con una fórmula sustitutoria, publicado en el Portal del Senado el 27 de noviembre de 2026. Notas: 1. Mediante el Oficio 53-2026-2027-ADP-P/CD, presentado el 17 de noviembre de 2026, el presidente de la Cámara de Diputados remitió al Senado de la República el expediente correspondiente a los proyectos de ley 306 y 508/2026-2031-CD (acumulados), de conformidad con lo establecido en el artículo 105 de la Constitución Política del Perú y en el 2. El dictamen contiene una fórmula sustitutoria con modificaciones respecto de la propuesta aprobada por la Cámara de Diputados. La Junta de Portavoces del Senado, en sesión del 1 de diciembre de 2026, tomó conocimiento del dictamen y lo incorporó de oficio en la Agenda del Pleno del Senado de la República, de conformidad con lo establecido en el literal c) del artículo 116 del Reglamento del Senado.",
     "temas": [
      "economia",
-     "ambiente"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Dictámenes",
-    "texto": "Proyecto de Ley 28 -2026-2031-S. Se propone modificar la Ley del Impuesto a la Renta , a fin de prorrogar la vigencia de las exoneraciones previstas en el artículo 19 y establecer requisitos para el goce de la exoneración contenida en su inciso b). Iniciativa. Remitida por la Cámara de Diputados. Grupo Parlamentario Ahora Nación. Poder Ejecutivo (con carácter de urgencia). Grupo Parlamentario Fuerza Popular. Comisión de Economía , Medio Ambiente y Defensa del Consumidor. Dictamen en mayoría , con una fórmula sustitutoria, publicado en el Portal del Senado de la República el 23 de noviembre de 2026. Nota: Mediante el Oficio 57-2026-2027-ADP-P/CD, presentado el 18 de noviembre de 2026, el presidente de la Cámara de Diputados remitió al Senado de la República el expediente correspondiente a los proyectos de ley 439, 509 y 581-2026-2031-CD (acumulados), de conformidad con lo establecido en el artículo 105 de la Constitución Política del Perú y en el La Junta de Portavoces del Senado, en sesión del 25 de noviembre de 2026, tomó conocimiento del dictamen y lo incorporó de oficio en la Agenda del Pleno del Senado de la República.",
-    "temas": [
-     "economia"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Dictámenes",
-    "texto": "de los senadores presentes, salvo disposición distinta para su aprobación. Igual regla se aplica para la aprobación de las proposiciones legislativas de exclusiva competencia del Senado, o las que, por su naturaleza de especial trascendencia, las califique así la Junta de Portavoces bajo el procedimiento de urgencia. SALUD, EDUCACIÓN, CULTURA, MUJER Y DESARROLLO SOCIAL Y DIGITAL",
-    "temas": [
-     "salud",
-     "educacion"
-    ],
-    "cusqueños": [],
-    "provincias": [],
-    "menciona_cusco": false
-   },
-   {
-    "seccion": "Dictámenes",
-    "texto": "Proyecto de Ley 18 -2026-2031-S. Se propone derogar la Ley 32645, Ley que crea el Colegio Profesional de Artistas del Perú (CPAP). Iniciativa. Remitida por la Cámara de Diputados. Grupo Parlamentario Partido del Buen Gobierno. Multipartidario. Grupo Parlamentario Juntos por el Perú. Comisión en asuntos de Salud, Educación, Cultura, Mujer y Desarrollo Social y Digital. Dictamen por unanimidad, que recomienda la aprobación de la iniciativa en sus términos, publicado en el Portal del Senado el 23 de noviembre de 2026. Nota: Mediante el Oficio 45-2026-2027-ADP-P/CD, presentado el 27 de octubre de 2026, el presidente de la Cámara de Diputados remitió al Senado de la República el expediente correspondiente a los proyectos de ley 12, 24 y 121-2026-2031-CD (acumulados), de conformidad con lo establecido en el artículo 105 de la Constitución Política del Perú y en los artículos 34 (literal f) y 148 del Reglamento de la Cámara de Diputados. La Junta de Portavoces del Senado, en sesión del 25 de noviembre de 2026, acordó la exoneración del plazo de publicación en el Portal del Senado y la incorporación del dictamen en la Agenda del Pleno del Senado de la República.",
-    "temas": [
-     "salud",
-     "educacion"
+     "congreso"
     ],
     "cusqueños": [],
     "provincias": [],
