@@ -1,11 +1,11 @@
 {
  "camaras": {
   "D": {
-   "pases": 74,
-   "votaciones": 54,
-   "asistencia": 84.4,
-   "participacion": 83.3,
-   "con_su_bancada": 97.0
+   "pases": 94,
+   "votaciones": 69,
+   "asistencia": 84.1,
+   "participacion": 83.4,
+   "con_su_bancada": 97.1
   },
   "S": {
    "pases": 37,
@@ -17,28 +17,28 @@
  },
  "bancadas": {
   "D-FP": {
-   "asistencia": 84.4,
-   "con_su_bancada": 99.6
+   "asistencia": 85.4,
+   "con_su_bancada": 99.7
   },
   "D-JP": {
-   "asistencia": 85.7,
-   "con_su_bancada": 96.2
+   "asistencia": 83.0,
+   "con_su_bancada": 95.9
   },
   "D-PBG": {
-   "asistencia": 85.6,
-   "con_su_bancada": 98.5
+   "asistencia": 86.3,
+   "con_su_bancada": 98.1
   },
   "D-RP": {
-   "asistencia": 83.4,
-   "con_su_bancada": 99.6
+   "asistencia": 83.2,
+   "con_su_bancada": 99.7
   },
   "D-PCO": {
-   "asistencia": 82.3,
-   "con_su_bancada": 91.0
+   "asistencia": 81.5,
+   "con_su_bancada": 91.1
   },
   "D-AN": {
-   "asistencia": 82.8,
-   "con_su_bancada": 90.7
+   "asistencia": 83.0,
+   "con_su_bancada": 92.1
   },
   "S-FP": {
    "asistencia": 83.2,
@@ -68,14 +68,14 @@
  "congresistas": {
   "192": {
    "bancada": "AN",
-   "pases": 74,
-   "presente": 73,
-   "asistencia": 98.6,
-   "votaciones": 54,
-   "participo": 53,
-   "participacion": 98.1,
-   "comparables": 53,
-   "con_su_bancada": 86.8,
+   "pases": 94,
+   "presente": 88,
+   "asistencia": 93.6,
+   "votaciones": 69,
+   "participo": 64,
+   "participacion": 92.8,
+   "comparables": 64,
+   "con_su_bancada": 87.5,
    "distinto": [
     {
      "fecha": "2026-10-06",
@@ -118,24 +118,30 @@
      "hora": "02:47 PM",
      "voto": "ABST",
      "bancada": "NO"
+    },
+    {
+     "fecha": "2026-12-09",
+     "hora": "12:40 PM",
+     "voto": "ABST",
+     "bancada": "SI"
     }
    ],
-   "palabras": 1980,
-   "puesto_palabras": 38,
-   "promedio_palabras": 1531,
-   "oradores": 110,
+   "palabras": 2538,
+   "puesto_palabras": 40,
+   "promedio_palabras": 2232,
+   "oradores": 118,
    "miembros": 130
   },
   "205": {
    "bancada": "JP",
-   "pases": 74,
-   "presente": 64,
-   "asistencia": 86.5,
-   "votaciones": 50,
-   "participo": 41,
-   "participacion": 82.0,
-   "comparables": 41,
-   "con_su_bancada": 97.6,
+   "pases": 94,
+   "presente": 83,
+   "asistencia": 88.3,
+   "votaciones": 65,
+   "participo": 55,
+   "participacion": 84.6,
+   "comparables": 55,
+   "con_su_bancada": 98.2,
    "distinto": [
     {
      "fecha": "2026-12-03",
@@ -144,39 +150,39 @@
      "bancada": "NO"
     }
    ],
-   "palabras": 4817,
-   "puesto_palabras": 9,
-   "promedio_palabras": 1531,
-   "oradores": 110,
+   "palabras": 6863,
+   "puesto_palabras": 7,
+   "promedio_palabras": 2232,
+   "oradores": 118,
    "miembros": 130
   },
   "226": {
    "bancada": "JP",
-   "pases": 74,
-   "presente": 40,
-   "asistencia": 54.1,
-   "votaciones": 54,
-   "participo": 22,
-   "participacion": 40.7,
-   "comparables": 22,
+   "pases": 94,
+   "presente": 43,
+   "asistencia": 45.7,
+   "votaciones": 69,
+   "participo": 23,
+   "participacion": 33.3,
+   "comparables": 23,
    "con_su_bancada": 100.0,
    "distinto": [],
    "palabras": 374,
-   "puesto_palabras": 96,
-   "promedio_palabras": 1531,
-   "oradores": 110,
+   "puesto_palabras": 106,
+   "promedio_palabras": 2232,
+   "oradores": 118,
    "miembros": 130
   },
   "175": {
    "bancada": "PBG",
-   "pases": 74,
-   "presente": 62,
-   "asistencia": 83.8,
-   "votaciones": 54,
-   "participo": 47,
-   "participacion": 87.0,
-   "comparables": 47,
-   "con_su_bancada": 91.5,
+   "pases": 94,
+   "presente": 82,
+   "asistencia": 87.2,
+   "votaciones": 69,
+   "participo": 62,
+   "participacion": 89.9,
+   "comparables": 62,
+   "con_su_bancada": 93.5,
    "distinto": [
     {
      "fecha": "2026-09-10",
@@ -203,22 +209,22 @@
      "bancada": "SI"
     }
    ],
-   "palabras": 2004,
-   "puesto_palabras": 37,
-   "promedio_palabras": 1531,
-   "oradores": 110,
+   "palabras": 2346,
+   "puesto_palabras": 44,
+   "promedio_palabras": 2232,
+   "oradores": 118,
    "miembros": 130
   },
   "201": {
    "bancada": "PCO",
-   "pases": 74,
-   "presente": 70,
-   "asistencia": 94.6,
-   "votaciones": 54,
-   "participo": 51,
-   "participacion": 94.4,
-   "comparables": 51,
-   "con_su_bancada": 88.2,
+   "pases": 94,
+   "presente": 89,
+   "asistencia": 94.7,
+   "votaciones": 69,
+   "participo": 66,
+   "participacion": 95.7,
+   "comparables": 65,
+   "con_su_bancada": 89.2,
    "distinto": [
     {
      "fecha": "2026-11-10",
@@ -255,12 +261,18 @@
      "hora": "03:10 PM",
      "voto": "SI",
      "bancada": "NO"
+    },
+    {
+     "fecha": "2026-12-09",
+     "hora": "12:40 PM",
+     "voto": "ABST",
+     "bancada": "SI"
     }
    ],
    "palabras": 991,
-   "puesto_palabras": 63,
-   "promedio_palabras": 1531,
-   "oradores": 110,
+   "puesto_palabras": 79,
+   "promedio_palabras": 2232,
+   "oradores": 118,
    "miembros": 130
   },
   "305": {
@@ -307,7 +319,7 @@
   }
  },
  "cobertura": {
-  "validas": 209,
-  "total": 274
+  "validas": 244,
+  "total": 309
  }
 }
