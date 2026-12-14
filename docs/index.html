@@ -381,6 +381,24 @@ body::after{display:none}
 #caja-semana[hidden]{display:none}
 .cierra{margin:10px 0 0}
 .cierra .boton{font-size:.85rem;padding:6px 12px}
+#buscar[hidden]{display:none}
+.buscador{text-align:left;border-bottom:3px double var(--tinta);padding-bottom:10px}
+.buscador .sc{display:block;font-family:var(--fellsc);letter-spacing:.06em;margin:4px 0 8px;text-align:center}
+.fila-q{display:flex;gap:8px}
+.fila-q input{flex:1;min-width:0;font:1.05rem var(--fell);color:var(--tinta);background:transparent;border:2px solid var(--tinta);padding:9px 10px;border-radius:0}
+.fila-q input:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.fila-q .boton{margin:0}
+.nota-q{font-style:italic;font-size:.88rem;color:var(--gris);margin:8px 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{font:.85rem var(--fellsc);letter-spacing:.04em;border:1px solid var(--tinta);background:none;color:var(--tinta);padding:4px 9px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--tinta);color:var(--papel)}
+.res-q{padding:9px 0;border-top:1px dotted var(--tinta)}
+.meta-q{font:.78rem var(--fellsc);letter-spacing:.05em;color:var(--gris);margin:0}
+.tit-q{font:400 1rem/1.25 var(--madera);margin:3px 0}
+.txt-q{font-size:.92rem;line-height:1.35;margin:2px 0 4px}
+.res-q a{font:.82rem var(--fellsc);letter-spacing:.04em;color:var(--rojo)}
+.buscador mark{background:color-mix(in srgb,var(--rojo) 22%,transparent);color:inherit;padding:0 1px}
+.menu a.lupa::before{content:"⌕ ";font-family:var(--fell)}
 details.mas{border-top:3px double var(--tinta);margin-top:18px}
     details.mas>summary{cursor:pointer;list-style:none;padding:14px 0;font:400 1.3rem var(--madera)}
     details.mas>summary::-webkit-details-marker{display:none}
@@ -402,8 +420,18 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
   </header>
 
       <div class="menu"><nav aria-label="Secciones">
-        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#proyectos">Proyectos</a><a href="#fujimorismo">Fujimorismo</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a>
+        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#proyectos">Proyectos</a><a href="#fujimorismo">Fujimorismo</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
       </nav></div>
+      <section class="sec buscador" id="buscar" aria-label="Buscador" hidden>
+        <form id="form-q" role="search">
+          <label for="q" class="sc">Buscar en los documentos del Congreso</label>
+          <div class="fila-q"><input type="search" id="q" placeholder="Bellas Artes, agua, Espinar…" autocomplete="off"><button type="submit" class="boton lleno">Buscar</button></div>
+        </form>
+        <p class="nota-q">Proyectos de ley, votaciones y todo el Diario de Debates de ambas cámaras.</p>
+        <div class="chips" role="group" aria-label="Tipo de documento" id="q-tipos"></div>
+        <div id="q-res" aria-live="polite"></div>
+        <p class="cierra"><button type="button" class="boton" id="cierra-q">Cerrar el buscador</button></p>
+      </section>
 
     <div id="caja-semana" hidden>
       <section class="sec titulares" id="semana" aria-labelledby="t-semana">
@@ -737,7 +765,50 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
       document.querySelectorAll('a[href="#semana"]').forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();verSemana();try{history.replaceState(null,"","#semana");}catch(_){}});});
       document.getElementById("cierra-semana").addEventListener("click",function(){cs.hidden=true;try{history.replaceState(null,"",location.pathname);}catch(_){}seis.scrollIntoView();});
       if(location.hash==="#semana")verSemana();
-      porHash();window.addEventListener("hashchange",function(){if(location.hash==="#semana")verSemana();porHash();});
+      // Buscador: el índice (busqueda.json) se descarga la primera vez que se abre
+      var bq=document.getElementById("buscar"),fq=document.getElementById("form-q"),iq=document.getElementById("q"),rq=document.getElementById("q-res"),tq=document.getElementById("q-tipos");
+      var IDX=null,cargando=null,tipoQ="",limQ=10,MESC=["ene.","feb.","mar.","abr.","may.","jun.","jul.","ago.","sep.","oct.","nov.","dic."];
+      var NOMQ={proyecto:"Proyectos","votación":"Votaciones",diario:"Diario de Debates"};
+      var nq=function(t){return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();};
+      var esq=function(t){return String(t||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};
+      var fq_=function(f){if(!f)return "";var p=f.slice(0,10).split("-");return (+p[2])+" "+MESC[+p[1]-1]+" "+p[0];};
+      function indice(){if(IDX)return Promise.resolve(IDX);if(cargando)return cargando;
+        cargando=fetch(new URL("busqueda.json",location.href)).then(function(r){if(!r.ok)throw r.status;return r.json();})
+          .then(function(d){IDX=d.map(function(x){x.n=nq((x.h||"")+" "+(x.q||"")+" "+(x.x||""));return x;});return IDX;})
+          .catch(function(){cargando=null;return null;});return cargando;}
+      function abreQ(){bq.hidden=false;bq.scrollIntoView();setTimeout(function(){iq.focus();},250);indice();}
+      function buscarQ(mas){var q=iq.value;limQ=mas?limQ+20:10;
+        var terms=nq(q).split(/\s+/).filter(function(w){return w.length>1;});
+        if(!terms.length){rq.innerHTML="";tq.innerHTML="";return;}
+        rq.innerHTML='<p class="nota-q">Buscando…</p>';
+        indice().then(function(I){
+          if(!I){rq.innerHTML='<p class="nota-q">No se pudo cargar el índice. Revisa tu conexión e inténtalo de nuevo.</p>';return;}
+          var er=function(t){return t.replace(/[.*+?^$()|[\]\\{}]/g,"\\$&");};
+          var fin=function(t){return t.length>=6?"":"(?:s|es)?(?![a-z0-9])";};
+          var pr=terms.map(function(t){return new RegExp("(?<![a-z0-9])"+er(t)+fin(t));});
+          var hall=I.filter(function(d){return pr.every(function(r){return r.test(d.n);});});
+          var pt={};hall.forEach(function(d){pt[d.t]=(pt[d.t]||0)+1;});
+          if(tipoQ&&!pt[tipoQ])tipoQ="";
+          tq.innerHTML=hall.length?[["","Todo",hall.length]].concat(Object.keys(pt).map(function(t){return [t,NOMQ[t]||t,pt[t]];}))
+            .map(function(x){return '<button type="button" class="chip" data-qt="'+x[0]+'" aria-pressed="'+(tipoQ===x[0])+'">'+x[1]+' <b>'+x[2]+'</b></button>';}).join(""):"";
+          var todos=hall.filter(function(d){return !tipoQ||d.t===tipoQ;}).sort(function(a,b){return (b.f||"").localeCompare(a.f||"");});
+          var V={a:"[aáàä]",e:"[eéèë]",i:"[iíìï]",o:"[oóòö]",u:"[uúùü]",n:"[nñ]"};
+          var pat=function(t){return t.split("").map(function(ch){return V[ch]||er(ch);}).join("");};
+          var rec=function(d){var n=nq(d.x),m=n.search(pr[0]),i=Math.max(0,m-110),s=esq((d.x||"").slice(i,i+300));
+            terms.forEach(function(t){s=s.replace(new RegExp("(?<!\\p{L})("+pat(t)+(t.length>=6?"":"(?:s|es)?(?!\\p{L})")+")","giu"),"<mark>$1</mark>");});
+            return (i?"…":"")+s+"…";};
+          rq.innerHTML=hall.length?'<p class="nota-q">'+hall.length+(hall.length===1?" resultado":" resultados")+', del más reciente al más antiguo.</p>'+
+            todos.slice(0,limQ).map(function(d){return '<div class="res-q"><p class="meta-q">'+fq_(d.f)+' - '+(NOMQ[d.t]||d.t)+(d.c&&d.c.length&&d.t!=="votación"?' - <span class="rojo">Cusco</span>':'')+'</p>'+
+              '<p class="tit-q">'+esq(d.t==="diario"?d.q:d.h)+'</p><p class="txt-q">'+rec(d)+'</p><a href="'+esq(d.u)+'" target="_blank" rel="noopener">Ver el documento oficial →</a></div>';}).join("")+
+            (todos.length>limQ?'<p><button type="button" class="boton" id="mas-q">Ver más ('+(todos.length-limQ)+' restantes)</button></p>':'')
+            :'<p class="nota-q">Sin resultados para «'+esq(q)+'».</p>';});}
+      fq.addEventListener("submit",function(ev){ev.preventDefault();tipoQ="";buscarQ();});
+      tq.addEventListener("click",function(ev){var b=ev.target.closest("[data-qt]");if(b){tipoQ=b.dataset.qt;buscarQ();}});
+      rq.addEventListener("click",function(ev){if(ev.target.id==="mas-q")buscarQ(true);});
+      document.querySelectorAll('a[href="#buscar"]').forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();abreQ();});});
+      document.getElementById("cierra-q").addEventListener("click",function(){bq.hidden=true;});
+      if(location.hash==="#buscar")abreQ();
+      porHash();window.addEventListener("hashchange",function(){if(location.hash==="#semana")verSemana();if(location.hash==="#buscar")abreQ();porHash();});
     })();
     </script>
     
