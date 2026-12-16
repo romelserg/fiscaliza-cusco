@@ -1,0 +1,85 @@
+{
+ "criterio": "Votaciones del Pleno sobre asuntos que tocan al Cusco (gas, minería, incendios, metales pesados) o que definieron la relación con el Gobierno y la justicia.",
+ "votos": [
+  {
+   "camara": "D",
+   "fecha": "2026-12-11",
+   "hora": "12:33 PM",
+   "titulo": "Censura al canciller",
+   "que": "Moción 1259 para censurar al ministro de Relaciones Exteriores, Alfonso Espá. Una censura obliga al ministro a dejar el cargo.",
+   "resultado": "No se aprobó y pasó al archivo"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-12-09",
+   "hora": "12:40 PM",
+   "titulo": "Gastar por encima del límite fiscal",
+   "que": "Proposición 791: permite aplicar la cláusula de excepción a las reglas que limitan el gasto y la deuda del Estado, con un retorno gradual.",
+   "resultado": "Aprobada"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-12-04",
+   "hora": "03:10 PM",
+   "titulo": "Interpelar al ministro de Energía y Minas",
+   "que": "Moción 1246, sustentada en el Pleno por Analí Márquez. Cusco es la región del gas de Camisea.",
+   "resultado": "Admitida, porque basta el voto de un tercio de la cámara; el ministro respondió el 11 de diciembre"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-12-04",
+   "hora": "02:51 PM",
+   "titulo": "Ley de la pequeña minería",
+   "que": "Texto del dictamen en minoría de la ley de la pequeña minería y minería artesanal. El dictamen en mayoría se había rechazado minutos antes.",
+   "resultado": "Aprobado"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-12-03",
+   "hora": "12:35 PM",
+   "titulo": "Incendios forestales",
+   "que": "Proposición 683, sobre prevención y gestión de los incendios forestales. Antes se rechazó devolverla a comisión.",
+   "resultado": "Aprobada"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-12-01",
+   "hora": "08:00 PM",
+   "titulo": "Frenar la derogación de la Ley 32130",
+   "que": "La Ley 32130 amplió el papel de la Policía en la investigación del delito. Aquí se votó devolver a comisión la propuesta que la deroga: votar sí es frenar el cambio.",
+   "resultado": "Aprobado: la propuesta volvió a comisión"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-11-26",
+   "hora": "04:29 PM",
+   "titulo": "Salud de las personas expuestas a metales pesados",
+   "que": "Proposición 230: cambia la Ley 31189 para unir la vigilancia en salud con la respuesta del Estado ante la contaminación.",
+   "resultado": "Aprobada sin votos en contra"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-11-10",
+   "hora": "10:46 PM",
+   "titulo": "Extinción de dominio",
+   "que": "Cambia la ley que permite al Estado quedarse con bienes de origen ilícito, para devolverle autonomía al proceso. Incluye un proyecto de César Holguín.",
+   "resultado": "Aprobada"
+  },
+  {
+   "camara": "D",
+   "fecha": "2026-10-06",
+   "hora": "11:13 PM",
+   "titulo": "Facultades para legislar, en Diputados",
+   "que": "Proposición 98: deja que el Gobierno dicte normas con rango de ley sobre seguridad ciudadana y Fenómeno El Niño.",
+   "resultado": "Aprobado en la segunda votación; la primera lo rechazó"
+  },
+  {
+   "camara": "S",
+   "fecha": "2026-10-21",
+   "hora": "01:29 PM",
+   "titulo": "Facultades para legislar, en el Senado",
+   "que": "El mismo pedido del Gobierno, visto por el Senado.",
+   "resultado": "Aprobado"
+  }
+ ]
+}

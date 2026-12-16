@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Arma Fiscaliza Perú en papel antiguo: una sola hoja larga a partir del objeto DATOS de generar_web.py.
 
-La portada va por prioridades: esta semana, los seis, asistencia, autoría de proyectos, fujimorismo y
-quién une bancadas (con la red de coautorías). El resto queda plegado en «Más datos». El estilo y la
+La portada va por prioridades: esta semana, los seis, asistencia, votos clave, fujimorismo, control
+político, semana de representación (las tres nuevas en secciones.py), proyectos y quién une bancadas. El resto queda plegado en «Más datos». El estilo y la
 cabecera salen de web/hoja-base.html; todas las cifras salen de los datos.
 
 Uso:  from hoja import construir; html = construir(DATOS)
@@ -15,6 +15,8 @@ import sys
 from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
+
+import secciones
 
 BASE = Path(__file__).resolve().parent
 e = html.escape
@@ -43,11 +45,16 @@ def construir(D, prototipo=False):
         return ("Senador" if c["camara"] == "S" else ("Diputada" if fem else "Diputado")) + " - " + SIG.get(c["partido"], c["partido"])
 
     # ---------- asistencia desde los pases de lista ----------
-    asis = {}
+    asis, licen, fuera_susp = {}, {}, {}
+    SUSP = D.get("suspensiones") or {}
     for c in CONG:
         ev = [x for x in D["eventos"] if x["camara"] == c["camara"] and x["tipo"] == "ASISTENCIA"]
+        todos = len(ev)
+        ev = [x for x in ev if not secciones.suspendido(D, c["id"], x["fecha"], x["hora"], x["votos"].get(c["id"]))]
+        fuera_susp[c["id"]] = todos - len(ev)
         pre = sum(1 for x in ev if x["votos"].get(c["id"]) in ("PRE", "***"))
         asis[c["id"]] = (pre, len(ev), len({x["fecha"] for x in ev}))
+        licen[c["id"]] = sum(1 for x in ev if x["votos"].get(c["id"]) in ("LO", "LP", "LE", "LV"))
     prom = {k: v["asistencia"] for k, v in D["contexto"]["camaras"].items()}
 
     # ---------- proyectos: tipo y estado ----------
@@ -129,14 +136,21 @@ def construir(D, prototipo=False):
     rango = (f"del {int(ini.day)} al {fecha(fin.isoformat())}" if ini.month == fin.month else f"del {fecha(ini.isoformat())} al {fecha(fin.isoformat())}")
 
     # titulares de la semana: la agenda sobre el Cusco, los proyectos nuevos y el Pleno
-    grupos = {}
+    grupos, piezas = {}, []
     for p in sobre:
+        t_ = re.sub(r"\s+([.,;])", r"\1", re.sub(r"\s+", " ", p["texto"]))
+        pl_ = re.match(r"(Proposici(?:ón|ones) legislativas? [\d, y]+)\. Se propone (.+?)(?:\.\s|$)", t_)
+        if pl_:  # proyectos de ley: número y lo que proponen, sin la lista de departamentos
+            varias = pl_.group(1).startswith("Proposiciones")
+            que = re.sub(r" en los departamentos de .*?, para ", ", para ", pl_.group(2)).replace(",,", ",")
+            lug = ", ".join(x.title().replace("Convencion", "Convención") for x in p.get("provincias", [])) or "el Cusco"
+            piezas.append(f'{"las proposiciones" if varias else "la proposición"}{e(pl_.group(1).split(" ", 1)[1].join([" ", ""]))} {"proponen" if varias else "propone"} {e(que)} (el texto menciona {e(lug)})')
+            continue
         a_, desc, prov, cus = asunto_ag(p)
         m_ = re.search(r"Comisi[oó]n especial[^,.;]*?(Apur[ií]mac|$)", desc)
         clave = (prov, "VRAEM" if "VRAEM" in p["texto"] else (m_.group(0)[:40] if m_ else desc[:60]))
         g = grupos.setdefault(clave, {"n": [], "desc": desc, "prov": prov, "cus": set()})
         g["n"].append(a_.replace("Moción ", "")); g["cus"].update(c for c in cus.split(", ") if c)
-    piezas = []
     for (prov, k), g in grupos.items():
         que = "formar la Comisión especial del VRAEM" if k == "VRAEM" else g["desc"][:1].lower() + g["desc"][1:]
         nums = (("las mociones " + " y ".join(g["n"])) if len(g["n"]) > 1 else "la moción " + g["n"][0])
@@ -154,8 +168,10 @@ def construir(D, prototipo=False):
             partes.append(f'<b>{e(aut_)}</b> (<a href="{e(p["pdf"])}">{p["numero"][:5]}</a>) {e(c_)}' + (' <span class="rojo">- menciona al Cusco</span>' if toca else ""))
         tit.append((str(len(nuevos)), False, f'<b>{"proyecto nuevo" if len(nuevos)==1 else "proyectos nuevos"}</b> de los seis: ' + "; ".join(partes) + ".",
                     f'Además firmaron {len(coaut)} como coautores.' if coaut else ""))
+    def hablo(i):
+        return f'{APE[i["congresista"]]} sobre {e(i["tema"])}' if i.get("tema") else f'{APE[i["congresista"]]}, el {fecha(i["fecha"])} (tema por resumir)'
     if interv:
-        tit.append((str(len(interv)), False, f'<b>{"intervención" if len(interv)==1 else "intervenciones"}</b> de los seis en el Pleno: ' + "; ".join(f'{APE[i["congresista"]]} sobre {e(i.get("tema") or "")}' for i in interv) + ".", ""))
+        tit.append((str(len(interv)), False, f'<b>{"intervención" if len(interv)==1 else "intervenciones"}</b> de los seis en el Pleno: ' + "; ".join(hablo(i) for i in interv) + ".", ""))
     else:
         det = []
         for (cam, f_), evs in sorted(ses.items()):
@@ -177,10 +193,12 @@ def construir(D, prototipo=False):
         <div class="guia">''']
     for c in filas:
         pre, tot, _ = asis[c["id"]]; pc = 100 * pre / tot
-        asi.append("      " + ln(APE[c["id"]] + (" (Senado)" if c["camara"] == "S" else ""), f"<b>{pre}</b> de {tot} - {num(pc)}%", pc < prom[c["camara"]]))
+        asi.append("      " + ln(APE[c["id"]] + (" (Senado)" if c["camara"] == "S" else ""), f"<b>{pre}</b> de {tot} - {num(pc)}%{"*" if licen[c["id"]] else ""}", pc < prom[c["camara"]]))
     dD = next(asis[c["id"]] for c in CONG if c["camara"] == "D"); dS = next(asis[c["id"]] for c in CONG if c["camara"] == "S")
-    asi.append(f'''    </div>
-      </section>''')
+    con_lic = sorted((c for c in CONG if licen[c["id"]]), key=lambda c: -licen[c["id"]])
+    pie = "; ".join(f'{APE[c["id"]]}, {licen[c["id"]]} de {asis[c["id"]][1] - asis[c["id"]][0]}' for c in con_lic)
+    asi.append("    </div>" + (f'\n        <p class="nota">* Faltas con licencia: {pie}. El porcentaje las cuenta como faltas.</p>' if con_lic else "")
+               + "".join(f'\n        <p class="nota">El Pleno suspendió a {APE[i]} por {s_["dias"]} días el {fecha(s_["aprobada"])}. No se cuentan los {fuera_susp.get(i, 0)} pases de lista posteriores.</p>' for i, s_ in SUSP.items() if i in APE and not s_.get("hasta")) + "\n      </section>")
 
     # ---------- autoría ----------
     tot_prop = sum(len(v) for v in PROP.values())
@@ -261,7 +279,7 @@ def construir(D, prototipo=False):
         <div class="cab"><p class="ant">Intermediación</p><h2 id="t-pue">¿Unen bancadas?</h2></div>
         <div class="recuadro explica">
           <p class="sc">Qué mide</p>
-          <p>Imagina a todos los diputados unidos por los proyectos que firman juntos. La intermediación cuenta cuántas veces alguien queda en el camino entre dos colegas que no firman entre sí. Quien tiene un valor alto <b>une bancadas</b>: sin él, esos grupos no se tocarían. Quien tiene cero puede firmar con muchos, pero sus coautores ya firman entre sí sin pasar por él.</p>
+          <p>Imagina a todos los diputados unidos por los proyectos que firman juntos. La intermediación cuenta cuántas veces alguien queda en el camino entre dos colegas que no firman entre sí. Quien tiene un valor alto <b>une bancadas</b>: varios de los caminos más cortos entre colegas pasan por su firma, aunque no sea la única conexión entre ellos. Quien tiene cero puede firmar con muchos, pero sus coautores ya firman entre sí sin pasar por él.</p>
         </div>
         <div class="guia">''']
     for c in sorted(CONG, key=lambda c: -inter(c)[0]):
@@ -288,7 +306,7 @@ def construir(D, prototipo=False):
     # Fujimorismo
     fpc = sorted([c for c in CONG if fp(c) is not None], key=lambda c: -fp(c))
     fuji = [f'''  <section class="sec" id="fujimorismo" aria-labelledby="t-fuji">
-{cab("Fujimorismo", "t-fuji", "¿Votan como Fuerza Popular?", "Porcentaje de votaciones en que cada representante votó igual que la bancada fujimorista.")}''']
+{cab("Fujimorismo", "t-fuji", '¿Votan como Fuerza Popular? <span class="aclara">(Posible apoyo al Oficialismo)</span>', "Porcentaje de votaciones en que cada representante votó igual que la bancada fujimorista.")}''']
     if fpc:
         t_, b_ = fpc[0], fpc[-1]
         fuji.append(f'''    <div class="recuadro">
@@ -316,6 +334,10 @@ def construir(D, prototipo=False):
         fuji.append("    </div>")
     fuji.append("  </section>")
     fuji = "\n".join(fuji)
+
+    clave = secciones.votos_clave(D, CONG, APE, fecha, cab)
+    ctl, FIS = secciones.control(D, CONG, APE, fecha, cab)
+    vis, VIS = secciones.representacion(D, CONG, APE, fecha, cab, ln)
 
     # Cómo votan con su bancada y a qué bancada se parecen
     leal = [(c, VOT[c["camara"]]["metricas"].get(c["id"], {})) for c in CONG]
@@ -415,8 +437,10 @@ def construir(D, prototipo=False):
         habl = "no tomó la palabra ni una vez" if not n_ else ("tomó la palabra una vez" if n_ == 1 else f"tomó la palabra {n_} veces")
         pide = (f"lleve al Pleno los problemas de las provincias que nadie ha nombrado: {', '.join(nadie[:-1]) + ' y ' + nadie[-1] if len(nadie) > 1 else nadie[0]}."
                 if nadie else "siga llevando al Pleno los problemas de las trece provincias.")
+        if c["id"] in SUSP and not SUSP[c["id"]].get("hasta"):
+            pide = "cuando termine su suspensión, " + pide
         saludo = ("Señora " if c["id"] in FEM else "Señor ") + quien(c) + " " + APE[c["id"]] + ":"
-        texto = f"En {ses_} sesiones del Pleno usted asistió a {pre} de {tot} pases de lista y {habl}. Le escribo como ciudadano del Cusco para pedirle que {pide}"
+        texto = f"En {ses_} sesiones del Pleno usted asistió a {pre} de {tot} pases de lista{f" ({licen[c['id']]} de sus {tot - pre} faltas fueron con licencia)" if licen[c["id"]] else ""} y {habl}. Le escribo como ciudadano del Cusco para pedirle que {pide}"
         CARTAS.append({"n": APE[c["id"]], "s": saludo, "t": texto, "m": (D.get("contacto", {}).get(c["id"]) or {}).get("correo")})
     escribe = f'''  <section class="sec" id="escribele" aria-labelledby="t-esc">
 {cab("Correspondencia", "t-esc", "Escríbele", "Elige a quién. La carta sale armada con los datos; tú la firmas y la envías.")}
@@ -434,6 +458,7 @@ def construir(D, prototipo=False):
     pie = viejo[pie_a:pie_b]
 
     css_extra = """
+    .cab h2 .aclara{display:block;font:italic 400 1.15rem/1.3 var(--fell);letter-spacing:0;margin-top:6px}
     /* ===== portada por prioridades: esta semana, los seis, asistencia, autoría, puentes y fujimorismo ===== */
     .guia{grid-template-columns:minmax(0,1fr)}
     .titulares .tit p small{display:block;font-style:italic;font-size:.8rem;color:var(--gris);margin-top:3px;line-height:1.25}
@@ -539,13 +564,14 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
                    (".carta{background-image:var(--grano)", ".misiva{background-image:var(--grano)"), (".carta{background-color:transparent", ".misiva{background-color:transparent")]:
         cabeza = cabeza.replace(a_, b_)
     escribe = escribe.replace('class="carta"', 'class="misiva"')
-    cabeza = cabeza.replace("</style>", css_extra + "</style>", 1)
+    cabeza = cabeza.replace("</style>", css_extra + secciones.CSS + "</style>", 1)
 
     DAT = []
     for c in CONG:
         pre, tot, _ = asis[c["id"]]; v = PROP[c["id"]]
         iv, pto, n, fuera, _m = inter(c)
-        DAT.append({"n": APE[c["id"]], "c": cargo(c), "a": [pre, tot], "fp": int((fp(c) or 0) + 0.5), "pr": len(v),
+        DAT.append({"n": APE[c["id"]], "c": cargo(c), "a": [pre, tot], "lic": licen[c["id"]], "fis": FIS.get(c["id"]), "vis": VIS.get(c["id"]),
+                    "susp": {k: SUSP[c["id"]][k] for k in ("corto", "texto", "fuente")} if c["id"] in SUSP and not SUSP[c["id"]].get("hasta") else None, "fp": int((fp(c) or 0) + 0.5), "pr": len(v),
                     "decl": sum(1 for p in v if tipo(p["titulo"]) == "Declarativo"),
                     "av": sum(1 for p in v if estado(p["estado"]) not in ("En comisión", "Presentado")),
                     "pto": pto if iv > 0 else 0, "nn": n, "lados": lados.get(c["id"]),
@@ -589,15 +615,18 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
         var avz=p.pr?(p.av?(p.av===1?'Uno de sus proyectos avanzó':p.av+' de sus proyectos avanzaron')+' más allá de la comisión. ':'Todos sus proyectos siguen en comisión o recién presentados. '):'';
         var lado=p.lados?' Cuando FP y JP votaron distinto, se puso con FP '+p.lados[0]+' '+(p.lados[0]===1?'vez':'veces')+' y con JP '+p.lados[1]+'.':'';
         f6.innerHTML=(p.foto?'<img class="foto6" src="'+p.foto+'" alt="Foto oficial de '+p.n+'">':'')+'<p class="nom">'+p.n.toUpperCase()+'</p><p class="sc">'+p.c+'</p>'+
-          '<div class="guia"><div class="ln"><span class="n">Asistencia</span><span class="p"></span><span class="v"><b>'+p.a[0]+'</b> de '+p.a[1]+'</span></div>'+
+          (p.susp?'<p class="susp"><b>'+p.susp.corto+'</b>'+p.susp.texto+' <a href="'+p.susp.fuente+'">Fuente: RPP</a></p>':'')+
+          '<div class="guia"><div class="ln"><span class="n">Asistencia</span><span class="p"></span><span class="v"><b>'+p.a[0]+'</b> de '+p.a[1]+(p.lic?'*':'')+'</span></div>'+
           '<div class="ln"><span class="n">Proyectos como autor</span><span class="p"></span><span class="v">'+pr+'</span></div>'+
           '<div class="ln'+(p.pto?'':' mal')+'"><span class="n">Une bancadas</span><span class="p"></span><span class="v">'+(p.pto?'<b>'+p.pto+'.°</b> de '+p.nn:'no')+'</span></div>'+
-          '<div class="ln"><span class="n">Vota como Fuerza Popular</span><span class="p"></span><span class="v"><b>'+p.fp+'%</b></span></div></div>'+
-          '<p class="nota">'+avz+lado+'</p><a class="mas" href="#proyectos">Ver sus proyectos →</a> <a class="mas" href="#escribele" data-carta="'+i+'">Escríbele →</a>';
+          '<div class="ln"><span class="n">Vota como Fuerza Popular<small>(posible apoyo al oficialismo)</small></span><span class="p"></span><span class="v"><b>'+p.fp+'%</b></span></div>'+
+          (p.fis!=null?'<div class="ln'+(p.fis?'':' mal')+'"><span class="n">Mociones para fiscalizar</span><span class="p"></span><span class="v"><b>'+p.fis+'</b></span></div>':'')+
+          (p.vis!=null?'<div class="ln"><span class="n">Provincias que visitó</span><span class="p"></span><span class="v"><b>'+p.vis+'</b> de 13</span></div>':'')+'</div>'+
+          (p.lic?'<p class="nota">* '+p.lic+' de sus '+(p.a[1]-p.a[0])+' faltas son con licencia.</p>':'')+'<p class="nota">'+avz+lado+'</p><a class="mas" href="#proyectos">Ver sus proyectos →</a> <a class="mas" href="#escribele" data-carta="'+i+'">Escríbele →</a>';
         var ec=f6.querySelector("[data-carta]");if(ec)ec.addEventListener("click",function(){carta(+ec.dataset.carta);});
         f6.hidden=false;}
       P.forEach(function(p,i){var b=document.createElement("button");b.type="button";b.className="carta";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","f6");
-        b.innerHTML=marco(i)+'<b>'+p.n+'</b><small>'+p.c+'</small><div class="tres"><span'+r(pct(p)===minA)+'>'+pct(p)+'%<em>asistió</em></span><span'+r(p.fp===maxF)+'>'+p.fp+'%<em>como FP</em></span><span'+r(!p.pr)+'>'+p.pr+'<em>proyectos</em></span></div>';
+        b.innerHTML=marco(i)+'<b>'+p.n+'</b><small>'+p.c+(p.susp?'<br><span class="sus">Suspendido</span>':'')+'</small><div class="tres"><span'+r(pct(p)===minA)+'>'+pct(p)+'%<em>asistió</em></span><span'+r(p.fp===maxF)+'>'+p.fp+'%<em>como FP</em></span><span'+r(!p.pr)+'>'+p.pr+'<em>proyectos</em></span></div>';
         b.addEventListener("click",function(){abre(i);});seis.appendChild(b);});
       function porHash(){var h=decodeURIComponent(location.hash.slice(1)),k=P.findIndex(function(p){return p.slug===h;});
         if(k>=0){if(activa!==k)abre(k);seis.scrollIntoView();}}
@@ -656,7 +685,7 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
     """.replace("__DAT__", json.dumps(DAT, ensure_ascii=False)).replace("__NL__", str(n_lados)).replace("__PR__", json.dumps(PR, ensure_ascii=False)).replace("__CARTAS__", json.dumps(CARTAS, ensure_ascii=False).replace("</", "<\\/"))
 
     menu = '''  <div class="menu"><nav aria-label="Secciones">
-        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#proyectos">Proyectos</a><a href="#fujimorismo">Fujimorismo</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
+        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#votos-clave">Votos clave</a><a href="#fujimorismo">Fujimorismo</a><a href="#control">Control</a><a href="#visitas">Visitas</a><a href="#proyectos">Proyectos</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
       </nav></div>'''
     seis = '''  <section class="sec portada6" id="los-seis" aria-labelledby="t-elige">
         <p class="gancho">En qué anda tu congresista…</p>
@@ -693,9 +722,15 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
     {dbl}
     {chr(10).join(asi)}
     {dbl}
-    {chr(10).join(aut)}
+    {clave}
     {dbl}
     {fuji}
+    {dbl}
+    {ctl}
+    {dbl}
+    {vis}
+    {dbl}
+    {chr(10).join(aut)}
     {dbl}
     {chr(10).join(pu)}
     {dbl}

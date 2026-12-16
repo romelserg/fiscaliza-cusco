@@ -6,6 +6,7 @@ Escribe docs/index.html (la hoja en papel antiguo de hoja.py) y docs/completo.ht
 con buscador y ficha de cada representante). web/index.html y web/hoja.html son las vistas previas.
 """
 import base64
+from collections import Counter
 import json
 import os
 import re
@@ -131,6 +132,7 @@ def main():
         "padron": {c: [{"id": str(m["id"]), "n": m["nombre"], "b": m["bancada"]} for m in cargar(f"votaciones/padron_{c}.json", [])] for c in "DS"},
         "presidio": presidio,
         "contexto": cargar("datos/contexto.json", None),
+        "suspensiones": cargar("datos/suspensiones.json", {}),
     }
     escribir_busqueda(proyectos, resumenes, eventos, intervenciones, congresistas)
     plantilla = (BASE / "web" / "plantilla.html").read_text(encoding="utf-8")
@@ -153,7 +155,8 @@ def main():
     # La versión anterior, con buscador, agenda y ficha de cada representante, queda en docs/completo.html.
     (BASE / "docs" / "completo.html").write_text(completo.replace(f'<link rel="canonical" href="{URL_PUBLICA}">', f'<link rel="canonical" href="{URL_PUBLICA}completo.html">'), encoding="utf-8")
     # La portada es la hoja en papel antiguo (hoja.py), armada con los mismos datos.
-    hoja = construir(datos)
+    solo_hoja = datos_de_la_hoja(datos, eventos)
+    hoja = construir(solo_hoja)
     hoja = hoja.replace("<title>Fiscaliza Perú, papel antiguo</title>", "<title>Fiscaliza Perú - observatorio ciudadano del Congreso desde Cusco</title>", 1)
     fin_cabeza = hoja.index("</style>") + len("</style>")
     hoja = ('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
@@ -162,8 +165,29 @@ def main():
             '<link rel="icon" href="favicon.png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n'
             + "".join(l + "\n" for l in OG) + f'<link rel="canonical" href="{URL_PUBLICA}">\n' + hoja[:fin_cabeza] + "\n</head>\n<body>\n" + hoja[fin_cabeza:].lstrip() + "\n</body>\n</html>\n")
     (BASE / "docs" / "index.html").write_text(hoja, encoding="utf-8")
-    (BASE / "web" / "hoja.html").write_text(construir(datos), encoding="utf-8")  # vista previa sin <html> ni <head>
+    (BASE / "web" / "hoja.html").write_text(construir(solo_hoja), encoding="utf-8")  # vista previa sin <html> ni <head>
     print(f'docs/index.html (hoja) y docs/completo.html: {len(datos["proyectos"])} proyectos, {len(datos["eventos"])} registros del Pleno')
+
+
+def datos_de_la_hoja(datos, eventos):
+    """DATOS más lo que solo usa la portada: votos clave, control político e informes de representación."""
+    clave = cargar("datos/votos_clave.json", {})
+    nominal = {(n["pdf"], n["pagina"]): n["votos"] for n in cargar("votaciones/nominal.json", [])}
+    bancada = {str(m["id"]): m["bancada"] for c in "DS" for m in cargar(f"votaciones/padron_{c}.json", [])}
+    elegidos = {(v["camara"], v["fecha"], v["hora"]) for v in clave.get("votos", [])}
+    extra = {}
+    for e in eventos:
+        k = (e["camara"], e["fecha"], e["hora"])
+        if k not in elegidos or e["tipo"] == "ASISTENCIA":
+            continue
+        extra[k] = {"pagina": e["pagina"]}
+        v = nominal.get((e["pdf"], e["pagina"]))
+        if v:
+            c = Counter(v.values())
+            fp = Counter(x for i, x in v.items() if bancada.get(i) == "FP" and x in ("SI", "NO", "ABST")).most_common(1)
+            extra[k]["nominal"] = {"si": c["SI"], "no": c["NO"], "ab": c["ABST"], "fp": {"SI": "a favor", "NO": "en contra", "ABST": "abstención"}[fp[0][0]] if fp else None}
+    return {**datos, "eventos": [{**x, **extra.get((x["camara"], x["fecha"], x["hora"]), {})} if x["tipo"] != "ASISTENCIA" else x for x in datos["eventos"]],
+            "votos_clave": clave, "control": cargar("datos/control.json", {}), "representacion": cargar("datos/representacion.json", {}), "informes": cargar("datos/informes.json", {})}
 
 
 def escribir_busqueda(proyectos, resumenes, eventos, intervenciones, congresistas):

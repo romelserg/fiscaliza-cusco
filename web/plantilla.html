@@ -879,6 +879,7 @@ function ficha(c) {
     ${((DATOS.contacto || {})[c.id] || {}).correo ? `<span class="small">Correo institucional: <a class="acta" href="mailto:${esc(DATOS.contacto[c.id].correo)}">${esc(DATOS.contacto[c.id].correo)}</a> - <a href="#escribele" data-ir="escribele">escríbele desde aquí</a></span>` : ""}
   </header>
   ${tocapu()}
+  ${(DATOS.suspensiones || {})[c.id] ? `<p class="resumen-prosa"><b>${esc(DATOS.suspensiones[c.id].corto)}.</b> ${esc(DATOS.suspensiones[c.id].texto)} Las cifras de esta ficha incluyen las sesiones posteriores. <a href="${esc(DATOS.suspensiones[c.id].fuente)}">Fuente: RPP</a></p>` : ""}
   <p class="resumen-prosa">Desde julio de 2026 estuvo presente en <b>${k.presente} de ${k.pases}</b> pases de lista del Pleno y votó en <b>${k.participo} de ${k.votables}</b> votaciones: ${k.si} a favor, ${k.no} en contra y ${k.abst} ${k.abst === 1 ? "abstención" : "abstenciones"}${k.presidio ? `; en otras ${k.presidio} presidía la sesión y no votaba` : ""}. Es autor principal de <b>${k.autor}</b> ${k.autor === 1 ? "proyecto" : "proyectos"} de ley y firmó otros ${k.coautor} como coautor. En el Diario de Debates figura con <b>${k.habla}</b> ${k.habla === 1 ? "intervención" : "intervenciones"} como orador${DATOS.presidio[c.id] ? ` y ${DATOS.presidio[c.id]} turnos presidiendo la sesión` : ""}.</p>
 
   <div class="cifras">

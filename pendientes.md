@@ -12,7 +12,7 @@ Lista generada por la actualización automática. Lo que está aquí ya se publi
 
 Se corrigen en `votaciones/correcciones.json` (clave `archivo.pdf#página|id`).
 
-## Proyectos sin resumen (18)
+## Proyectos sin resumen (17)
 
 - [ ] 2026-10-29 - 00705-2026-2031-CD - Proposición legislativa de reforma constitucional de los artículos 113 y 134 de la constitución política del perú para g
 - [ ] 2026-11-04 - 00744-2026-2031-CD - Proposición legislativa que amplía el proceso de formalización minera hasta la culminación del censo y la reversión de c
@@ -31,11 +31,10 @@ Se corrigen en `votaciones/correcciones.json` (clave `archivo.pdf#página|id`).
 - [ ] 2026-11-27 - 00971-2026-2031-CD - Proposición legislativa que dispone la institucionalización de la academia mayor de la lengua quechua.
 - [ ] 2026-11-30 - 00993-2026-2031-CD - Proposición legislativa que dispone la institucionalización de la academia mayor de la lengua quechua.
 - [ ] 2026-11-30 - 00998-2026-2031-CD - Proposición legislativa que incorpora a las personas adultas mayores como beneficiarias de una tarifa diferenciada en lo
-- [ ] 2026-12-10 - 01104-2026-2031-CD - Proposición legislativa que crea la universidad nacional de naciones originarias machupicchu (unoma).
 
 Los resúmenes van en `datos/resumenes.json`.
 
-## Intervenciones sin resumen (22)
+## Intervenciones sin resumen (21)
 
 - [ ] 2026-10-22 - César Holguín - 419 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-9A-DIPUTADOS.pdf#page=25)
 - [ ] 2026-10-22 - Analí Márquez - 336 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-9A-DIPUTADOS.pdf#page=15)
@@ -58,6 +57,11 @@ Los resúmenes van en `datos/resumenes.json`.
 - [ ] 2026-12-04 - Analí Márquez - 11 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-15-DIPUTADOS.pdf#page=67)
 - [ ] 2026-12-04 - César Holguín - 143 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-15-DIPUTADOS.pdf#page=8)
 - [ ] 2026-12-04 - Analí Márquez - 137 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-15-DIPUTADOS.pdf#page=74)
-- [ ] 2026-12-09 - César Holguín - 415 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16-DIPUTADOS.pdf#page=29)
 
 Los resúmenes van en `intervenciones/resumenes.json`.
+
+## Informes de representación por leer (0)
+
+Ninguno.
+
+Se resumen en `datos/representacion.json`.

@@ -1,0 +1,258 @@
+{
+ "nota": "Leído a mano por Ciudad Sur en los informes oficiales. Una provincia cuenta solo si el informe dice que la actividad fue allí.",
+ "semanas": {
+  "2026-08": "24 al 28 de agosto",
+  "2026-09": "21 al 25 de septiembre",
+  "2026-10": "12 al 16 de octubre",
+  "2026-11": "2 al 6 de noviembre"
+ },
+ "proxima": "14 al 18 de diciembre",
+ "informes": {
+  "192": [
+   {
+    "semana": "2026-08",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/HOLGUIN-LOAYZA_23-09-2026.pdf",
+    "actividades": 5,
+    "provincias": [
+     "La Convención",
+     "Cusco",
+     "Urubamba"
+    ],
+    "resumen": "Gremios de La Convención en Quillabamba, Municipalidad del Cusco, Gobierno Regional, comunidad de Yanacona (Chinchero) e informe ciudadano en la Casa de la Cultura."
+   },
+   {
+    "semana": "2026-09",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/HOLGUIN-LOAIZA_12-10-2026.pdf",
+    "actividades": 5,
+    "provincias": [
+     "Cusco",
+     "Paruro"
+    ],
+    "resumen": "Sedacusco, Consejo Regional, comunidades de Colcha, mercado de Ccascaparo y la Federación Agraria Túpac Amaru."
+   }
+  ],
+  "205": [
+   {
+    "semana": "2026-08",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Marquez_Huanca_11_09.pdf",
+    "actividades": 20,
+    "provincias": [
+     "Cusco",
+     "Chumbivilcas"
+    ],
+    "resumen": "Corte Superior, Policía, fiscales, Unsaac y hospital Antonio Lorena; alcaldes, salud y docentes de Chumbivilcas.",
+    "fuera": "Tacna"
+   },
+   {
+    "semana": "2026-09",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/MARQUEZ-HUANCA_05-10-2026.pdf",
+    "actividades": 13,
+    "provincias": [
+     "Quispicanchi",
+     "Cusco",
+     "Calca",
+     "Canchis"
+    ],
+    "resumen": "Comunidades de Cusipata, sindicatos de educación y salud, Lares y Qquehuar; comisarías y Sedapal en Lima.",
+    "fuera": "Lima"
+   },
+   {
+    "semana": "2026-10",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/MARQUEZ-HUANCA_09-10-2026.pdf",
+    "exonerada": "Pidió que la exoneren de esta semana por sus tareas como primera vicepresidenta de la Cámara y que no le paguen el apoyo logístico."
+   },
+   {
+    "semana": "2026-11",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/MARQUEZ-HUANCA_20-11-2026.pdf",
+    "actividades": 22,
+    "provincias": [
+     "Cusco",
+     "Chumbivilcas",
+     "Espinar"
+    ],
+    "resumen": "Sindicatos y salud en Cusco; colegios, comunidades y mineros de Velille, Llusco y Colquemarca; alcaldes y 19 comunidades de Espinar."
+   }
+  ],
+  "226": [
+   {
+    "semana": "2026-08",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Perez_Malqui_14_09.pdf",
+    "actividades": 12,
+    "provincias": [
+     "Cusco",
+     "Quispicanchi",
+     "La Convención"
+    ],
+    "resumen": "Gobierno Regional, 28 comunidades de Quispicanchi por el agua, universidades y centros poblados de La Convención y el Vraem."
+   },
+   {
+    "semana": "2026-09",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/PEREZ-MALLQUI_01-10-2026.pdf",
+    "actividades": 6,
+    "provincias": [
+     "Cusco",
+     "Calca"
+    ],
+    "resumen": "Ministerio de Transportes por el puente San Francisco, Consejo Regional, instituto Túpac Amaru, mercado de Calca y adultos mayores.",
+    "fuera": "Lima"
+   },
+   {
+    "semana": "2026-10",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/PEREZ-MALLQUI_23-10-2026.pdf",
+    "actividades": 11,
+    "provincias": [
+     "Acomayo",
+     "Cusco",
+     "Canchis",
+     "Anta"
+    ],
+    "resumen": "Obras en Acomayo, Santiago y Zurite; riego en Canchis y Pitumarca; audiencia sobre el gas."
+   },
+   {
+    "semana": "2026-11",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PEREZ-MALLQUI_10-11-2026.pdf",
+    "actividades": 12,
+    "provincias": [
+     "Cusco"
+    ],
+    "resumen": "Feria de cafés especiales, adultos mayores y trabajadores de la Fiscalía; aniversario de Puno y audiencia de su bancada.",
+    "fuera": "Puno"
+   }
+  ],
+  "175": [
+   {
+    "semana": "2026-08",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Espinoza_Huillca.pdf",
+    "actividades": 17,
+    "provincias": [
+     "Canchis",
+     "Cusco"
+    ],
+    "resumen": "Alcaldes de Canchis, hospitales Lorena y Regional, Unsaac, Cámara de Comercio y gremios de turismo."
+   },
+   {
+    "semana": "2026-09",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ESPINOZA-HUILLCA_06-10-2026-MOD.pdf",
+    "actividades": 17,
+    "provincias": [
+     "Cusco",
+     "La Convención"
+    ],
+    "resumen": "Colegios de Quillabamba y Huayopata, Cultura, escuela de Policía, boleto turístico y docentes."
+   },
+   {
+    "semana": "2026-10",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ESPINOZA-HUILLCA_30-10-2026.pdf",
+    "actividades": 11,
+    "provincias": [
+     "Cusco",
+     "Canchis",
+     "Calca"
+    ],
+    "resumen": "Audiencia sobre el gas, comunidades y nueva universidad en Sicuani, mercado de Calca."
+   },
+   {
+    "semana": "2026-11",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ESPINOZA-HUILLCA_18-11-2026.pdf",
+    "actividades": 8,
+    "provincias": [
+     "Cusco",
+     "Canchis"
+    ],
+    "resumen": "Autoridades electas, aniversario de Sicuani, Tinta y el centenario de Pampachiri; encuentro de estudiantes en Juliaca.",
+    "fuera": "Puno"
+   }
+  ],
+  "201": [
+   {
+    "semana": "2026-08",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Lopez_Letona_10_09.pdf",
+    "actividades": 8,
+    "provincias": [
+     "La Convención"
+    ],
+    "resumen": "Alcaldes, instituto pedagógico, Quellouno y Maranura; docentes contratados."
+   },
+   {
+    "semana": "2026-09",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/LOPEZ-LETONA_02-10-2026.pdf",
+    "actividades": 2,
+    "provincias": [
+     "Cusco"
+    ],
+    "resumen": "Consejo Regional y audiencia sobre las facultades legislativas."
+   },
+   {
+    "semana": "2026-10",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/LOPEZ-LETONA_29-10-2026.pdf",
+    "actividades": 8,
+    "provincias": [
+     "Cusco",
+     "Urubamba"
+    ],
+    "resumen": "Audiencia sobre el gas, Gobierno Regional, universidades, Colegio de Abogados y una cumbre de infraestructura en Yanahuara."
+   },
+   {
+    "semana": "2026-11",
+    "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/LOPEZ-LETONA_20-11-2026.pdf",
+    "actividades": 9,
+    "provincias": [
+     "Cusco",
+     "Urubamba",
+     "La Convención"
+    ],
+    "resumen": "Hospital Regional, colegio Ciencias, Santiago; comisaría, centro de salud y Fiscalía de Machupicchu; Santa Teresa."
+   }
+  ],
+  "305": [
+   {
+    "semana": "2026-08",
+    "url": "https://senado.congreso.gob.pe/wp-content/uploads/2026/09/IR_Verano_Saravia_10_09.pdf",
+    "actividades": 5,
+    "provincias": [
+     "Cusco"
+    ],
+    "resumen": "Trabajadores de Cultura, hospitales Lorena y Regional, Gobierno Regional y Gerencia de Educación."
+   },
+   {
+    "semana": "2026-09",
+    "url": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/VERANO-SARAVIA_27-11-2026.pdf",
+    "actividades": 5,
+    "provincias": [
+     "Cusco",
+     "La Convención"
+    ],
+    "resumen": "ProInversión, Consejo Regional, hospital de Quillabamba (no lo dejaron entrar) y trabajadores de Copesco e IMA."
+   },
+   {
+    "semana": "2026-10",
+    "url": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/VERANO-SARAVIA_27-11-2026-1.pdf",
+    "actividades": 6,
+    "provincias": [
+     "Cusco",
+     "Canas",
+     "Anta"
+    ],
+    "resumen": "Emergencia por los incendios, gas, aniversario de Canas, estudiantes de Ccatcca y comunidades en Anta."
+   },
+   {
+    "semana": "2026-11",
+    "url": "https://senado.congreso.gob.pe/wp-content/uploads/2026/11/VERANO-SARAVIA_17-11-2026-1.pdf",
+    "actividades": 4,
+    "provincias": [
+     "Cusco"
+    ],
+    "resumen": "Arzobispo, Sedacusco por Vilcanota II; universidad y audiencia de su bancada en Puno.",
+    "fuera": "Puno"
+   }
+  ]
+ },
+ "despues": {
+  "192": "Pidió información sobre el hospital de Quillabamba, el Antonio Lorena, Chinchero y el gas, temas de sus visitas. Le respondieron.",
+  "205": "Vio a trabajadores CAS-Covid de EsSalud en septiembre y presentó un proyecto sobre su contrato en noviembre. Tras Chumbivilcas, presentó una moción por el límite con Arequipa.",
+  "226": "Se reunió dos veces con adultos mayores y el 30 de noviembre presentó un proyecto de tarifa diferenciada en el transporte para ellos.",
+  "175": null,
+  "201": null,
+  "305": "En agosto vio más de 50 ambulancias a la intemperie en el Hospital Regional. El 28 de octubre presentó una moción para que se entreguen a las provincias."
+ }
+}
