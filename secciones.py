@@ -7,6 +7,7 @@ from collections import Counter
 from datetime import datetime
 from html import escape as e
 
+VISOR = "https://wb2server.congreso.gob.pe/visor-pedidos-informacion/#/publico/consulta/pedidos-diputado"
 PROVS = ["Acomayo", "Anta", "Calca", "Canas", "Canchis", "Chumbivilcas", "Cusco", "Espinar", "La Convención", "Paruro", "Paucartambo", "Quispicanchi", "Urubamba"]
 FISCALIZA = ("interpelacion", "censura", "invitacion", "investigacion", "vacancia")
 DICE = {"SI": ("sí", "si"), "NO": ("no", "no"), "ABST": ("abstención", "ab"), "AUS": ("ausente", "fa"), "SINRES": ("no marcó", "fa"), "***": ("presidía", "ab"),
@@ -131,14 +132,16 @@ def control(D, CONG, APE, fecha, cab):
     con = [(c, P[c["id"]]) for c in CONG if P.get(c["id"])]
     tp = sum((K.get("pedidos_total") or {}).values())
     if K.get("pedidos_al"):
-        ped.append(f'    <p class="titulillo">PEDIDOS DE INFORMACIÓN<small>Oficios con que exigen datos a ministerios y otras entidades</small></p>')
+        ped.append(f'    <p class="titulillo">PEDIDOS DE INFORMACIÓN<small>Oficios con que exigen datos a ministerios y otras entidades, según el <a href="{VISOR}">portal de pedidos del Congreso</a></small></p>')
         if con:
             sin = [APE[c["id"]] for c in CONG if not P.get(c["id"])]
             for c, L in con:
                 tarde = sum(1 for p in L if p["respuesta"] and p["vence"] and p["respuesta"] > p["vence"])
-                ped.append(f'    <div class="tipos"><p><b>{e(APE[c["id"]])}: {len(L)} pedidos respondidos.</b> En {tarde} la respuesta llegó después del plazo.</p></div>')
+                resp = sum(1 for p in L if p["respuesta"])
+                ped.append(f'    <div class="tipos"><p><b>{e(APE[c["id"]])}: {len(L)} pedidos en el portal.</b> {"Todos tienen" if resp == len(L) else f"{resp} tienen"} respuesta publicada; en {tarde} llegó después del plazo.</p></div>')
             if sin:
-                ped.append(f'    <p class="nota">De {e(_y(sin))} no figura ninguno. Ojo: el portal solo publica pedidos ya respondidos ({f"{tp:,}".replace(",", " ")} en las dos cámaras), así que esto no prueba que no hayan pedido información.</p>')
+                fuera = "".join(f' {e(APE[x["id"]])}, por ejemplo, <a href="{e(x["url"])}">{e(x["texto"])}</a>, que no aparecen.' for x in (D.get("representacion") or {}).get("pedidos_sin_registro", []) if x["id"] in APE)
+                ped.append(f'    <p class="nota">De {e(_y(sin))} no figura ninguno. Estas cifras son las del portal del Congreso, que reúne los pedidos registrados, con respuesta o sin ella: {f"{tp:,}".replace(",", " ")} en las dos cámaras. El portal puede estar incompleto.{fuera}</p>')
             for c, L in con:
                 ped.append(f'    <details class="mas2"><summary>Ver qué pidió {e(APE[c["id"]])}</summary>')
                 for p in L:
@@ -146,7 +149,7 @@ def control(D, CONG, APE, fecha, cab):
                     ped.append(f'      <div class="vis"><p>{e(p["sumilla"])}</p><p class="cu">{e(p["entidad"])}. Pedido el {fecha(p["fecha"])}, {r_}</p></div>')
                 ped.append("    </details>")
         else:
-            ped.append('    <p class="nota">Ninguno figura en el portal, que solo publica los pedidos ya respondidos.</p>')
+            ped.append('    <p class="nota">Ninguno figura entre los pedidos registrados en el Congreso.</p>')
     mas = [c for c in CONG if n[c["id"]]["saludo"] > sum(n[c["id"]].values()) / 2]
     nota = "; ".join(f'{n[c["id"]]["saludo"]} de las {sum(n[c["id"]].values())} mociones de {APE[c["id"]]} son saludos' for c in mas)
     html = f'''  <section class="sec" id="control" aria-labelledby="t-ctl">

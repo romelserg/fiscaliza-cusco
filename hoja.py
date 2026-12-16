@@ -193,7 +193,7 @@ def construir(D, prototipo=False):
         <div class="guia">''']
     for c in filas:
         pre, tot, _ = asis[c["id"]]; pc = 100 * pre / tot
-        asi.append("      " + ln(APE[c["id"]] + (" (Senado)" if c["camara"] == "S" else ""), f"<b>{pre}</b> de {tot} - {num(pc)}%{"*" if licen[c["id"]] else ""}", pc < prom[c["camara"]]))
+        asi.append("      " + ln(APE[c["id"]] + (" (Senado)" if c["camara"] == "S" else ""), f"<b>{pre}</b> de {tot} - {num(pc)}%" + ("*" if licen[c["id"]] else ""), pc < prom[c["camara"]]))
     dD = next(asis[c["id"]] for c in CONG if c["camara"] == "D"); dS = next(asis[c["id"]] for c in CONG if c["camara"] == "S")
     con_lic = sorted((c for c in CONG if licen[c["id"]]), key=lambda c: -licen[c["id"]])
     pie = "; ".join(f'{APE[c["id"]]}, {licen[c["id"]]} de {asis[c["id"]][1] - asis[c["id"]][0]}' for c in con_lic)
@@ -440,7 +440,8 @@ def construir(D, prototipo=False):
         if c["id"] in SUSP and not SUSP[c["id"]].get("hasta"):
             pide = "cuando termine su suspensión, " + pide
         saludo = ("Señora " if c["id"] in FEM else "Señor ") + quien(c) + " " + APE[c["id"]] + ":"
-        texto = f"En {ses_} sesiones del Pleno usted asistió a {pre} de {tot} pases de lista{f" ({licen[c['id']]} de sus {tot - pre} faltas fueron con licencia)" if licen[c["id"]] else ""} y {habl}. Le escribo como ciudadano del Cusco para pedirle que {pide}"
+        con_l = f" ({licen[c['id']]} de sus {tot - pre} faltas fueron con licencia)" if licen[c["id"]] else ""
+        texto = f"En {ses_} sesiones del Pleno usted asistió a {pre} de {tot} pases de lista{con_l} y {habl}. Le escribo como ciudadano del Cusco para pedirle que {pide}"
         CARTAS.append({"n": APE[c["id"]], "s": saludo, "t": texto, "m": (D.get("contacto", {}).get(c["id"]) or {}).get("correo")})
     escribe = f'''  <section class="sec" id="escribele" aria-labelledby="t-esc">
 {cab("Correspondencia", "t-esc", "Escríbele", "Elige a quién. La carta sale armada con los datos; tú la firmas y la envías.")}

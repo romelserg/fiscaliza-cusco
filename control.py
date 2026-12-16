@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Control político: mociones que firmaron los representantes de Cusco y pedidos de información respondidos.
+"""Control político: mociones que firmaron los representantes de Cusco y pedidos de información registrados.
 
 Fuentes: los servicios públicos del portal del Congreso (mociones y visor de pedidos de información).
-Ojo: el visor solo publica los pedidos que la entidad ya respondió (al 16/12/2026, los 1 256 de ambas
-cámaras figuran como "ATENDIDO"), así que no tener pedidos ahí no prueba que no se hayan hecho.
+Ojo: en el visor "ATENDIDO" significa que el Congreso tramitó el pedido, no que la entidad respondió. La respuesta
+existe solo si hay un documento "Oficio de Respuesta". El visor reúne todos los pedidos registrados (su total calza
+con los "ingresados" del cuadro estadístico oficial), pero no los oficios que un despacho envía sin registrar.
 El servicio identifica a cada persona por su documento; se lee en el momento y nunca se guarda.
 
 Uso:  python3 control.py   → datos/control.json   (si el portal no responde, conserva el último dato)

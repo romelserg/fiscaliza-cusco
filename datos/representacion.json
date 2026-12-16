@@ -254,5 +254,12 @@
   "175": null,
   "201": null,
   "305": "En agosto vio más de 50 ambulancias a la intemperie en el Hospital Regional. El 28 de octubre presentó una moción para que se entreguen a las provincias."
- }
+ },
+ "pedidos_sin_registro": [
+  {
+   "id": "205",
+   "texto": "en su informe de agosto adjunta dos pedidos, a Sunafil y a la Fiscalía, por la muerte de dos trabajadores de turismo",
+   "url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Marquez_Huanca_11_09.pdf#page=134"
+  }
+ ]
 }
