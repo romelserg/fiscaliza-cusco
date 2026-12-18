@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Arma Fiscaliza Perú en papel antiguo: una sola hoja larga a partir del objeto DATOS de generar_web.py.
 
-La portada va por prioridades: esta semana, los seis, asistencia, votos clave, fujimorismo, control
-político, semana de representación (las tres nuevas en secciones.py), proyectos y quién une bancadas. El resto queda plegado en «Más datos». El estilo y la
+La portada va por prioridades: esta semana, los seis, asistencia, fujimorismo, semana de
+representación, control político (las dos en secciones.py), proyectos y atracción parlamentaria. El resto queda plegado en «Más datos». El estilo y la
 cabecera salen de web/hoja-base.html; todas las cifras salen de los datos.
 
 Uso:  from hoja import construir; html = construir(DATOS)
@@ -276,15 +276,15 @@ def construir(D, prototipo=False):
 
     # ---------- intermediación ----------
     pu = ['''  <section class="sec" id="puentes" aria-labelledby="t-pue">
-        <div class="cab"><p class="ant">Intermediación</p><h2 id="t-pue">¿Unen bancadas?</h2></div>
+        <div class="cab"><p class="ant">Intermediación</p><h2 id="t-pue">Atracción parlamentaria</h2></div>
         <div class="recuadro explica">
           <p class="sc">Qué mide</p>
-          <p>Imagina a todos los diputados unidos por los proyectos que firman juntos. La intermediación cuenta cuántas veces alguien queda en el camino entre dos colegas que no firman entre sí. Quien tiene un valor alto <b>une bancadas</b>: varios de los caminos más cortos entre colegas pasan por su firma, aunque no sea la única conexión entre ellos. Quien tiene cero puede firmar con muchos, pero sus coautores ya firman entre sí sin pasar por él.</p>
+          <p>Imagina a todos los diputados unidos por los proyectos que firman juntos. La intermediación cuenta cuántas veces alguien queda en el camino entre dos colegas que no firman entre sí. Quien tiene un valor alto tiene <b>atracción parlamentaria</b>: varios de los caminos más cortos entre colegas pasan por su firma, aunque no sea la única conexión entre ellos. Quien tiene cero puede firmar con muchos, pero sus coautores ya firman entre sí sin pasar por él.</p>
         </div>
         <div class="guia">''']
     for c in sorted(CONG, key=lambda c: -inter(c)[0]):
         v, pto, n, fuera, med = inter(c)
-        val = f"<b>{pto}.°</b> de {n}" if v > 0 else "no une bancadas"
+        val = f"<b>{pto}.°</b> de {n}" if v > 0 else "sin atracción"
         pu.append("      " + ln(APE[c["id"]] + (" (Senado)" if c["camara"] == "S" else ""), val, v == 0, f"{num(fuera,1)}% de sus firmas con otras bancadas"))
     medD = inter(next(c for c in CONG if c["camara"] == "D"))[4]
     pu.append(f'''    </div>
@@ -335,7 +335,6 @@ def construir(D, prototipo=False):
     fuji.append("  </section>")
     fuji = "\n".join(fuji)
 
-    clave = secciones.votos_clave(D, CONG, APE, fecha, cab)
     ctl, FIS = secciones.control(D, CONG, APE, fecha, cab)
     vis, VIS = secciones.representacion(D, CONG, APE, fecha, cab, ln)
 
@@ -430,24 +429,21 @@ def construir(D, prototipo=False):
     reco.append("  </section>")
     reco = "\n".join(reco)
 
-    # Escríbele: una carta por representante, armada con sus datos
-    CARTAS = []
-    for c in CONG:
-        pre, tot, ses_ = asis[c["id"]]; n_ = chab.get(c["id"], 0)
-        habl = "no tomó la palabra ni una vez" if not n_ else ("tomó la palabra una vez" if n_ == 1 else f"tomó la palabra {n_} veces")
-        pide = (f"lleve al Pleno los problemas de las provincias que nadie ha nombrado: {', '.join(nadie[:-1]) + ' y ' + nadie[-1] if len(nadie) > 1 else nadie[0]}."
-                if nadie else "siga llevando al Pleno los problemas de las trece provincias.")
-        if c["id"] in SUSP and not SUSP[c["id"]].get("hasta"):
-            pide = "cuando termine su suspensión, " + pide
-        saludo = ("Señora " if c["id"] in FEM else "Señor ") + quien(c) + " " + APE[c["id"]] + ":"
-        con_l = f" ({licen[c['id']]} de sus {tot - pre} faltas fueron con licencia)" if licen[c["id"]] else ""
-        texto = f"En {ses_} sesiones del Pleno usted asistió a {pre} de {tot} pases de lista{con_l} y {habl}. Le escribo como ciudadano del Cusco para pedirle que {pide}"
-        CARTAS.append({"n": APE[c["id"]], "s": saludo, "t": texto, "m": (D.get("contacto", {}).get(c["id"]) or {}).get("correo")})
+    # Escríbele: el ciudadano pone su nombre, el asunto y su mensaje; la carta se arma debajo
+    COPIA = "contacto@ciudadsur.pe"   # Ciudad Sur recibe copia para seguir las respuestas
+    CARTAS = [{"n": APE[c["id"]], "s": ("Señora " if c["id"] in FEM else "Señor ") + quien(c) + " " + APE[c["id"]] + ":",
+               "m": (D.get("contacto", {}).get(c["id"]) or {}).get("correo")} for c in CONG]
     escribe = f'''  <section class="sec" id="escribele" aria-labelledby="t-esc">
-{cab("Correspondencia", "t-esc", "Escríbele", "Elige a quién. La carta sale armada con los datos; tú la firmas y la envías.")}
+{cab("Correspondencia", "t-esc", "Escríbele", "Elige a quién, escribe tu nombre, el asunto y tu mensaje. La carta se arma abajo mientras escribes.")}
     <div class="botones" role="group" aria-label="Destinatario">{"".join(f'<button class="boton{" lleno" if k == 0 else ""}" type="button" data-i="{k}" aria-pressed="{"true" if k == 0 else "false"}">{e(x["n"])}</button>' for k, x in enumerate(CARTAS))}</div>
+    <div class="campos">
+      <label for="c-nom">Tu nombre</label><input id="c-nom" type="text" autocomplete="name" maxlength="80">
+      <label for="c-asu">Asunto</label><input id="c-asu" type="text" maxlength="120">
+      <label for="c-txt">Tu mensaje</label><textarea id="c-txt" rows="6" maxlength="4000"></textarea>
+    </div>
     <div class="misiva" id="carta" aria-live="polite"></div>
     <div class="botones"><button class="boton lleno" type="button" id="copiar">Copiar la carta</button><a class="boton" id="correo" href="#">Enviar por correo</a></div>
+    <p class="nota" id="c-aviso">Se abre en tu propio correo para que lo revises y lo envíes tú. Ciudad Sur ({COPIA}) va en copia para hacer seguimiento de las respuestas. Esta página no guarda nada.</p>
   </section>'''
 
     mas_html = "\n".join([votos, terr, tem, hab, reco, f'  <p class="nota completo"><a href="completo.html">Versión completa con buscador, agenda y ficha de cada representante</a></p>'])
@@ -544,6 +540,14 @@ def construir(D, prototipo=False):
 .fila-q{display:flex;gap:8px}
 .fila-q input{flex:1;min-width:0;font:1.05rem var(--fell);color:var(--tinta);background:transparent;border:2px solid var(--tinta);padding:9px 10px;border-radius:0}
 .fila-q input:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.campos{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:18px 0 14px;text-align:left}
+.campos label{font:600 .8rem/1.2 var(--fell);letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
+.campos input,.campos textarea{width:100%;box-sizing:border-box;font:1.05rem/1.4 var(--fell);color:var(--tinta);background:transparent;border:2px solid var(--tinta);padding:9px 10px;border-radius:0}
+.campos textarea{resize:vertical;min-height:8em}
+.campos input:focus,.campos textarea:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.misiva .asu{display:block;font-size:.9rem;margin-bottom:12px}
+.misiva .hueco{color:var(--gris);font-style:italic}
+#correo.apagado{opacity:.45;cursor:not-allowed}
 .fila-q .boton{margin:0}
 .nota-q{font-style:italic;font-size:.88rem;color:var(--gris);margin:8px 0 4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
@@ -585,12 +589,23 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
       var pv=document.getElementById("prov");
       if(pv){var PR=__PR__;
         pv.innerHTML=PR.map(function(r){var v=r[1]?'<span class="palotes" aria-label="'+r[1]+'">'+(r[1]>=5?'<s>IIII</s>':'I'.repeat(r[1]))+'</span> '+r[1]:'<span class="nadie">NADIE</span>';return '<div class="ln'+(r[1]?'':' mal')+'"><span class="n">'+r[0]+'</span><span class="p"></span><span class="v">'+v+'</span></div>';}).join("");}
-      var CA=__CARTAS__,ca=document.getElementById("carta"),co=document.getElementById("correo"),cual=0;
-      function carta(i){cual=i;var x=CA[i];ca.innerHTML='<span class="sc">'+x.s+'</span>'+x.t+'<br><br><span class="it">Atentamente,</span><br>________________';
-        co.hidden=!x.m;if(x.m)co.href="mailto:"+x.m+"?subject="+encodeURIComponent("Carta de un ciudadano del Cusco")+"&body="+encodeURIComponent(x.s+"\\n\\n"+x.t+"\\n\\nAtentamente,\\n");
+      var CA=__CARTAS__,CC=__COPIA__,ca=document.getElementById("carta"),co=document.getElementById("correo"),cual=0;
+      var fn=document.getElementById("c-nom"),fa=document.getElementById("c-asu"),ft=document.getElementById("c-txt");
+      var es=function(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");};
+      var hueco=function(t){return '<span class="hueco">'+t+'</span>';};
+      function texto(){var x=CA[cual];return x.s+"\\n\\n"+ft.value.trim()+"\\n\\nAtentamente,\\n"+fn.value.trim();}
+      function arma(){var x=CA[cual],n=fn.value.trim(),a=fa.value.trim(),t=ft.value.trim(),listo=n&&a&&t;
+        ca.innerHTML='<span class="asu">Asunto: '+(a?es(a):hueco("el asunto"))+'</span>'+
+          '<span class="sc">'+x.s+'</span>'+(t?es(t).replace(/\\n/g,"<br>"):hueco("Aquí aparecerá tu mensaje."))+
+          '<br><br><span class="it">Atentamente,</span><br>'+(n?es(n):hueco("tu nombre"));
+        co.hidden=!x.m;co.classList.toggle("apagado",!listo);co.setAttribute("aria-disabled",!listo);
+        co.href=listo&&x.m?"mailto:"+x.m+"?cc="+CC+"&subject="+encodeURIComponent(a)+"&body="+encodeURIComponent(texto().replace(/\\n/g,"\\r\\n")):"#escribele";}
+      function carta(i){cual=i;arma();
         document.querySelectorAll("#escribele [data-i]").forEach(function(b){var on=+b.dataset.i===i;b.classList.toggle("lleno",on);b.setAttribute("aria-pressed",on);});}
       document.querySelectorAll("#escribele [data-i]").forEach(function(b){b.addEventListener("click",function(){carta(+b.dataset.i);});});
-      document.getElementById("copiar").addEventListener("click",function(){var x=CA[cual],t=x.s+"\\n\\n"+x.t+"\\n\\nAtentamente,\\n",b=this;
+      [fn,fa,ft].forEach(function(c){c.addEventListener("input",arma);});
+      co.addEventListener("click",function(ev){if(co.classList.contains("apagado")){ev.preventDefault();(fn.value.trim()?(fa.value.trim()?ft:fa):fn).focus();}});
+      document.getElementById("copiar").addEventListener("click",function(){var b=this,t="Asunto: "+fa.value.trim()+"\\n\\n"+texto();
         function ok(){b.textContent="Copiada";setTimeout(function(){b.textContent="Copiar la carta";},1800);}
         if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){});});
       carta(0);
@@ -619,7 +634,7 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
           (p.susp?'<p class="susp"><b>'+p.susp.corto+'</b>'+p.susp.texto+' <a href="'+p.susp.fuente+'">Fuente: RPP</a></p>':'')+
           '<div class="guia"><div class="ln"><span class="n">Asistencia</span><span class="p"></span><span class="v"><b>'+p.a[0]+'</b> de '+p.a[1]+(p.lic?'*':'')+'</span></div>'+
           '<div class="ln"><span class="n">Proyectos como autor</span><span class="p"></span><span class="v">'+pr+'</span></div>'+
-          '<div class="ln'+(p.pto?'':' mal')+'"><span class="n">Une bancadas</span><span class="p"></span><span class="v">'+(p.pto?'<b>'+p.pto+'.°</b> de '+p.nn:'no')+'</span></div>'+
+          '<div class="ln'+(p.pto?'':' mal')+'"><span class="n">Atracción parlamentaria</span><span class="p"></span><span class="v">'+(p.pto?'<b>'+p.pto+'.°</b> de '+p.nn:'no')+'</span></div>'+
           '<div class="ln"><span class="n">Vota como Fuerza Popular<small>(posible apoyo al oficialismo)</small></span><span class="p"></span><span class="v"><b>'+p.fp+'%</b></span></div>'+
           (p.fis!=null?'<div class="ln'+(p.fis?'':' mal')+'"><span class="n">Mociones para fiscalizar</span><span class="p"></span><span class="v"><b>'+p.fis+'</b></span></div>':'')+
           (p.vis!=null?'<div class="ln"><span class="n">Provincias que visitó</span><span class="p"></span><span class="v"><b>'+p.vis+'</b> de 13</span></div>':'')+'</div>'+
@@ -683,10 +698,10 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
       porHash();window.addEventListener("hashchange",function(){if(location.hash==="#semana")verSemana();if(location.hash==="#buscar")abreQ();porHash();});
     })();
     </script>
-    """.replace("__DAT__", json.dumps(DAT, ensure_ascii=False)).replace("__NL__", str(n_lados)).replace("__PR__", json.dumps(PR, ensure_ascii=False)).replace("__CARTAS__", json.dumps(CARTAS, ensure_ascii=False).replace("</", "<\\/"))
+    """.replace("__DAT__", json.dumps(DAT, ensure_ascii=False)).replace("__NL__", str(n_lados)).replace("__PR__", json.dumps(PR, ensure_ascii=False)).replace("__CARTAS__", json.dumps(CARTAS, ensure_ascii=False).replace("</", "<\\/")).replace("__COPIA__", json.dumps(COPIA))
 
     menu = '''  <div class="menu"><nav aria-label="Secciones">
-        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#votos-clave">Votos clave</a><a href="#fujimorismo">Fujimorismo</a><a href="#control">Control</a><a href="#visitas">Visitas</a><a href="#proyectos">Proyectos</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
+        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#fujimorismo">Fujimorismo</a><a href="#visitas">Visitas</a><a href="#control">Control</a><a href="#proyectos">Proyectos</a><a href="#puentes">Atracción</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
       </nav></div>'''
     seis = '''  <section class="sec portada6" id="los-seis" aria-labelledby="t-elige">
         <p class="gancho">En qué anda tu congresista…</p>
@@ -723,13 +738,11 @@ details.mas{border-top:3px double var(--tinta);margin-top:18px}
     {dbl}
     {chr(10).join(asi)}
     {dbl}
-    {clave}
-    {dbl}
     {fuji}
     {dbl}
-    {ctl}
-    {dbl}
     {vis}
+    {dbl}
+    {ctl}
     {dbl}
     {chr(10).join(aut)}
     {dbl}

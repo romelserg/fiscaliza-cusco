@@ -388,6 +388,14 @@ body::after{display:none}
 .fila-q{display:flex;gap:8px}
 .fila-q input{flex:1;min-width:0;font:1.05rem var(--fell);color:var(--tinta);background:transparent;border:2px solid var(--tinta);padding:9px 10px;border-radius:0}
 .fila-q input:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.campos{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:18px 0 14px;text-align:left}
+.campos label{font:600 .8rem/1.2 var(--fell);letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
+.campos input,.campos textarea{width:100%;box-sizing:border-box;font:1.05rem/1.4 var(--fell);color:var(--tinta);background:transparent;border:2px solid var(--tinta);padding:9px 10px;border-radius:0}
+.campos textarea{resize:vertical;min-height:8em}
+.campos input:focus,.campos textarea:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.misiva .asu{display:block;font-size:.9rem;margin-bottom:12px}
+.misiva .hueco{color:var(--gris);font-style:italic}
+#correo.apagado{opacity:.45;cursor:not-allowed}
 .fila-q .boton{margin:0}
 .nota-q{font-style:italic;font-size:.88rem;color:var(--gris);margin:8px 0 4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
@@ -456,7 +464,7 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
   </header>
 
       <div class="menu"><nav aria-label="Secciones">
-        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#votos-clave">Votos clave</a><a href="#fujimorismo">Fujimorismo</a><a href="#control">Control</a><a href="#visitas">Visitas</a><a href="#proyectos">Proyectos</a><a href="#puentes">Une bancadas</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
+        <a href="#semana">Esta semana</a><a href="#los-seis">Los seis</a><a href="#asistencia">Asistencia</a><a href="#fujimorismo">Fujimorismo</a><a href="#visitas">Visitas</a><a href="#control">Control</a><a href="#proyectos">Proyectos</a><a href="#puentes">Atracción</a><a href="#escribele">Escríbele</a><a href="#mas">Más datos</a><a href="#buscar" class="lupa">Buscar</a>
       </nav></div>
       <section class="sec buscador" id="buscar" aria-label="Buscador" hidden>
         <form id="form-q" role="search">
@@ -508,55 +516,6 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
     
   <div class="doble"></div>
 
-      <section class="sec" id="votos-clave" aria-labelledby="t-vc">
-    <div class="cab"><p class="ant">Votos clave</p><h2 id="t-vc">¿Cómo votaron los del Cusco?</h2><p class="sub">Votaciones del Pleno que tocan al Cusco o que marcaron la relación con el Gobierno y la justicia.</p></div>
-    <div class="vc"><h3>Censura al canciller</h3>
-      <p>Moción 1259 para censurar al ministro de Relaciones Exteriores, Alfonso Espá. Una censura obliga al ministro a dejar el cargo.</p>
-      <div class="vv"><span class="si">Holguín<b>sí</b></span><span class="si">Márquez<b>sí</b></span><span class="fa">Pérez<b>suspendido</b></span><span class="si">Espinoza<b>sí</b></span><span class="si">López<b>sí</b></span></div>
-      <p class="res">No se aprobó y pasó al archivo. 50 a favor, 55 en contra, 1 abstención. Fuerza Popular: en contra. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf#page=7">Acta, 11 de diciembre</a></p></div>
-    <div class="vc"><h3>Gastar por encima del límite fiscal</h3>
-      <p>Proposición 791: permite aplicar la cláusula de excepción a las reglas que limitan el gasto y la deuda del Estado, con un retorno gradual.</p>
-      <div class="vv"><span class="ab">Holguín<b>abstención</b></span><span class="no">Márquez<b>no</b></span><span class="fa">Pérez<b>licencia</b></span><span class="si">Espinoza<b>sí</b></span><span class="ab">López<b>abstención</b></span></div>
-      <p class="res">Aprobada. 86 a favor, 13 en contra, 18 abstenciones. Fuerza Popular: a favor. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf#page=5">Acta, 9 de diciembre</a></p></div>
-    <div class="vc"><h3>Interpelar al ministro de Energía y Minas</h3>
-      <p>Moción 1246, sustentada en el Pleno por Analí Márquez. Cusco es la región del gas de Camisea.</p>
-      <div class="vv"><span class="si">Holguín<b>sí</b></span><span class="si">Márquez<b>sí</b></span><span class="fa">Pérez<b>ausente</b></span><span class="si">Espinoza<b>sí</b></span><span class="si">López<b>sí</b></span></div>
-      <p class="res">Admitida, porque basta el voto de un tercio de la cámara; el ministro respondió el 11 de diciembre. 47 a favor, 59 en contra, 0 abstenciones. Fuerza Popular: en contra. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf#page=13">Acta, 4 de diciembre</a></p></div>
-    <div class="vc"><h3>Ley de la pequeña minería</h3>
-      <p>Texto del dictamen en minoría de la ley de la pequeña minería y minería artesanal. El dictamen en mayoría se había rechazado minutos antes.</p>
-      <div class="vv"><span class="no">Holguín<b>no</b></span><span class="fa">Márquez<b>no marcó</b></span><span class="fa">Pérez<b>ausente</b></span><span class="si">Espinoza<b>sí</b></span><span class="ab">López<b>abstención</b></span></div>
-      <p class="res">Aprobado. 75 a favor, 16 en contra, 6 abstenciones. Fuerza Popular: a favor. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf#page=11">Acta, 4 de diciembre</a></p></div>
-    <details class="mas2"><summary>Ver los otros 6 votos</summary>
-    <div class="vc"><h3>Incendios forestales</h3>
-      <p>Proposición 683, sobre prevención y gestión de los incendios forestales. Antes se rechazó devolverla a comisión.</p>
-      <div class="vv"><span class="ab">Holguín<b>abstención</b></span><span class="no">Márquez<b>no</b></span><span class="fa">Pérez<b>licencia</b></span><span class="ab">Espinoza<b>abstención</b></span><span class="fa">López<b>ausente</b></span></div>
-      <p class="res">Aprobada. 74 a favor, 25 en contra, 7 abstenciones. Fuerza Popular: a favor. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261203-vbR.pdf#page=7">Acta, 3 de diciembre</a></p></div>
-    <div class="vc"><h3>Frenar la derogación de la Ley 32130</h3>
-      <p>La Ley 32130 amplió el papel de la Policía en la investigación del delito. Aquí se votó devolver a comisión la propuesta que la deroga: votar sí es frenar el cambio.</p>
-      <div class="vv"><span class="no">Holguín<b>no</b></span><span class="fa">Márquez<b>ausente</b></span><span class="no">Pérez<b>no</b></span><span class="si">Espinoza<b>sí</b></span><span class="no">López<b>no</b></span></div>
-      <p class="res">Aprobado: la propuesta volvió a comisión. 60 a favor, 44 en contra, 1 abstención. Fuerza Popular: a favor. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261201-vbRRRR.pdf#page=3">Acta, 1 de diciembre</a></p></div>
-    <div class="vc"><h3>Salud de las personas expuestas a metales pesados</h3>
-      <p>Proposición 230: cambia la Ley 31189 para unir la vigilancia en salud con la respuesta del Estado ante la contaminación.</p>
-      <div class="vv"><span class="si">Holguín<b>sí</b></span><span class="fa">Márquez<b>ausente</b></span><span class="fa">Pérez<b>licencia</b></span><span class="fa">Espinoza<b>licencia</b></span><span class="si">López<b>sí</b></span></div>
-      <p class="res">Aprobada sin votos en contra. 101 a favor, 0 en contra, 0 abstenciones. Fuerza Popular: a favor. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261126-vbR.pdf#page=9">Acta, 26 de noviembre</a></p></div>
-    <div class="vc"><h3>Extinción de dominio</h3>
-      <p>Cambia la ley que permite al Estado quedarse con bienes de origen ilícito, para devolverle autonomía al proceso. Incluye un proyecto de César Holguín.</p>
-      <div class="vv"><span class="si">Holguín<b>sí</b></span><span class="si">Márquez<b>sí</b></span><span class="si">Pérez<b>sí</b></span><span class="si">Espinoza<b>sí</b></span><span class="si">López<b>sí</b></span></div>
-      <p class="res">Aprobada. 65 a favor, 0 en contra, 35 abstenciones. Fuerza Popular: abstención. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/ASISTENCIA-PLENO-DIPUTADOS-20261110-vbR.pdf#page=19">Acta, 10 de noviembre</a></p></div>
-    <div class="vc"><h3>Facultades para legislar, en el Senado</h3>
-      <p>El mismo pedido del Gobierno, visto por el Senado.</p>
-      <div class="vv"><span class="no">Verano<b>no</b></span></div>
-      <p class="res">Aprobado. 34 a favor, 18 en contra, 6 abstenciones. Fuerza Popular: a favor. <a href="https://senado.congreso.gob.pe/wp-content/uploads/2026/10/Asistencias_y_votaciones_sesion_del_21_10_2026_vb.pdf#page=3">Acta, 21 de octubre</a></p></div>
-    <div class="vc"><h3>Facultades para legislar, en Diputados</h3>
-      <p>Proposición 98: deja que el Gobierno dicte normas con rango de ley sobre seguridad ciudadana y Fenómeno El Niño.</p>
-      <div class="vv"><span class="no">Holguín<b>no</b></span><span class="no">Márquez<b>no</b></span><span class="fa">Pérez<b>ausente</b></span><span class="ab">Espinoza<b>abstención</b></span><span class="si">López<b>sí</b></span></div>
-      <p class="res">Aprobado en la segunda votación; la primera lo rechazó. 66 a favor, 33 en contra, 24 abstenciones. Fuerza Popular: a favor. <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/10/ASISTENCIA-PLENO-DIPUTADOS-20261006-vbR.pdf#page=15">Acta, 6 de octubre</a></p></div>
-    </details>
-    <p class="nota">Ciudad Sur eligió estas votaciones. Los totales son los del tablero, sin los votos dichos de palabra.</p>
-  </section>
-    
-  <div class="doble"></div>
-
       <section class="sec" id="fujimorismo" aria-labelledby="t-fuji">
     <div class="cab"><p class="ant">Fujimorismo</p><h2 id="t-fuji">¿Votan como Fuerza Popular? <span class="aclara">(Posible apoyo al Oficialismo)</span></h2><p class="sub">Porcentaje de votaciones en que cada representante votó igual que la bancada fujimorista.</p></div>
     <div class="recuadro">
@@ -588,59 +547,6 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
       <div class="ln"><span class="n">López</span><span class="p"></span><span class="v">16 con JP, 5 con FP</span></div>
       <div class="ln"><span class="n">Espinoza</span><span class="p"></span><span class="v">10 con JP, 13 con FP</span></div>
     </div>
-  </section>
-    
-  <div class="doble"></div>
-
-      <section class="sec" id="control" aria-labelledby="t-ctl">
-    <div class="cab"><p class="ant">Control político</p><h2 id="t-ctl">¿Fiscalizan al Gobierno?</h2><p class="sub">Mociones que firmó cada uno, según para qué sirven. Fiscalizar es interpelar, censurar o invitar a ministros, o crear comisiones investigadoras.</p></div>
-    <div class="tw tc"><table>
-      <thead><tr><th></th><th>Para fiscalizar</th><th>Comisión especial</th><th>Interés nacional</th><th>Saludos</th></tr></thead>
-      <tbody>
-        <tr><th>Holguín</th><td><b>9</b></td><td>17</td><td>20</td><td>2</td></tr>
-        <tr><th>Márquez</th><td><b>9</b></td><td>1</td><td>5</td><td>37</td></tr>
-        <tr><th>Pérez</th><td><b>7</b></td><td>2</td><td>2</td><td>15</td></tr>
-        <tr><th>López</th><td><b>7</b></td><td>3</td><td>3</td><td>2</td></tr>
-        <tr><th>Espinoza</th><td><b>3</b></td><td class="cero">0</td><td>3</td><td>4</td></tr>
-        <tr><th>Verano</th><td><b>1</b></td><td>1</td><td>2</td><td>3</td></tr>
-      </tbody>
-    </table></div>
-    <p class="nota">37 de las 52 mociones de Márquez son saludos; 15 de las 26 mociones de Pérez son saludos. Firmar no es lo mismo que proponer: la mayoría se firma en grupo.</p>
-    <p class="titulillo">LAS QUE ENCABEZAN<small>Mociones para fiscalizar en que su firma va primero</small></p>
-    <div class="tipos">
-      <p><b>Espinoza.</b> Censurar al ministro de Relaciones Exteriores: archivada. <i>2 de diciembre</i></p>
-      <p><b>Márquez.</b> Interpelar al ministro de Energía y Minas: el ministro fue al Pleno. <i>1 de diciembre</i></p>
-      <p><b>López.</b> Investigar presuntos vínculos de Fernando Cerimedo con la campaña de Fuerza Popular: espera turno en el Pleno. <i>7 de octubre</i></p>
-      <p><b>Márquez.</b> Investigar una presunta injerencia extranjera en las elecciones de 2026: espera turno en el Pleno. <i>29 de septiembre</i></p>
-      <p><b>Márquez.</b> Interpelar al ministro del Interior por la inseguridad: el ministro fue al Pleno. <i>3 de septiembre</i></p>
-      <p><b>Holguín.</b> Investigar las muertes en las protestas de 2022 a 2026: espera turno en el Pleno. <i>10 de agosto</i></p>
-    </div>
-    <p class="titulillo">PEDIDOS DE INFORMACIÓN<small>Oficios con que exigen datos a ministerios y otras entidades, según el <a href="https://wb2server.congreso.gob.pe/visor-pedidos-informacion/#/publico/consulta/pedidos-diputado">portal de pedidos del Congreso</a></small></p>
-    <div class="tipos"><p><b>Holguín: 20 pedidos en el portal.</b> Todos tienen respuesta publicada; en 13 llegó después del plazo.</p></div>
-    <p class="nota">De Márquez, Pérez, Espinoza, López y Verano no figura ninguno. Estas cifras son las del portal del Congreso, que reúne los pedidos registrados, con respuesta o sin ella: 1 257 en las dos cámaras. El portal puede estar incompleto. Márquez, por ejemplo, <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Marquez_Huanca_11_09.pdf#page=134">en su informe de agosto adjunta dos pedidos, a Sunafil y a la Fiscalía, por la muerte de dos trabajadores de turismo</a>, que no aparecen.</p>
-    <details class="mas2"><summary>Ver qué pidió Holguín</summary>
-      <div class="vis"><p>Solicita información técnico-legal sobre los efectos negativos del Decreto Legislativo 1620 y la necesidad de su modificación.</p><p class="cu">SUNASS Superintendencia Nacional de Servicios de Saneamiento. Pedido el 5 de noviembre, respondido el 3 de diciembre, fuera de plazo</p></div>
-      <div class="vis"><p>Información sobre medidas de transparencia y protección laboral en el marco de la reorganización del MIDAGRI y el relanzamiento anunciado de PRONAMACHCS con especial atención de servicios de AGRO RURAL en Cusco.</p><p class="cu">Ministerio de Desarrollo Agrario y Riego. Pedido el 14 de octubre, respondido el 3 de noviembre</p></div>
-      <div class="vis"><p>Solicita informe sobre las acciones implementadas para el apoyo requerido por la Municipalidad Distrital de Ccapacmarca, provincia de Chumbivilcas, departamento de Cusco.</p><p class="cu">Ministerio de Defensa. Pedido el 13 de octubre, respondido el 6 de noviembre, fuera de plazo</p></div>
-      <div class="vis"><p>Informe sobre el pedido de la Municipalidad Distrital de Huayopata sobre la incorporación del proyecto con CUI 2740483 en la cartera de inversiones.</p><p class="cu">Ministerio de Economía y Finanzas. Pedido el 12 de octubre, respondido el 5 de noviembre, fuera de plazo</p></div>
-      <div class="vis"><p>Información sobre el operativo policial realizado durante protesta estudiantil en exteriores de la Pontificia Universidad Católica del Perú, ocurrido el 7 de octubre de 2026.</p><p class="cu">PNP Policía Nacional del Perú. Pedido el 8 de octubre, respondido el 18 de noviembre, fuera de plazo</p></div>
-      <div class="vis"><p>Solicita informe sobre las acciones que viene ejecutando INDECI para coordinar y fortalecer la respuesta frente a los incendios forestales que se vienen registrando de manera simultánea en la región del Cusco.</p><p class="cu">INDECI Instituto Nacional de Defensa Civil. Pedido el 6 de octubre, respondido el 10 de noviembre, fuera de plazo</p></div>
-      <div class="vis"><p>Solicita copia del convenio del proyecto Sistema Integrado de Transporte de Gas-Zona Sur del Perú (SIT GAS), de las solicitudes de modificación contractual presentadas por las empresas Transportadora de Gas del Perú S.A. y Gas Natural de Lima y Callao S.A., así como los informes técnicos, legales y demás documentos de evaluación emitidos por su sector respecto de dichas solicitudes.</p><p class="cu">PROINVERSIÓN Agencia de Promoción de la Inversión Privada. Pedido el 5 de octubre, respondido el 19 de octubre</p></div>
-      <div class="vis"><p>Solicita opinión sobre la Proposición Legislativa 0080-2026-2031-CD que deroga diversos artículos de la Ley 32434.</p><p class="cu">Ministerio de Economía y Finanzas. Pedido el 1 de octubre, respondido el 30 de octubre, fuera de plazo</p></div>
-      <div class="vis"><p>Requiere información y reunión para garantizar la culminación del Aeropuerto Internacional de Chinchero-Cusco.</p><p class="cu">Ministerio de Transportes y Comunicaciones. Pedido el 3 de septiembre, respondido el 2 de octubre, fuera de plazo</p></div>
-      <div class="vis"><p>Requiere información y reunión para garantizar la puesta en funcionamiento del Hospital Antonio Lorena del Cusco.</p><p class="cu">Ministerio de Salud. Pedido el 3 de septiembre, respondido el 23 de octubre, fuera de plazo</p></div>
-      <div class="vis"><p>Se traslada el pedido de atención al Oficio 040-2026-SUTRASALUD/FENUTSAA DIGNIDAD/CONFETEP del Sindicato Unificado de Trabajadores de la Salud de la Región Cusco, respecto al proceso de nombramiento del personal administrativo contratado bajo el régimen del Decreto Legislativo 1057.</p><p class="cu">Ministerio de Salud. Pedido el 28 de agosto, respondido el 10 de septiembre</p></div>
-      <div class="vis"><p>Requiere información sobre la gestión y administración de la obra Nuevo Hospital Antonio Lorena.</p><p class="cu">Gobierno Regional del Cusco. Pedido el 27 de agosto, respondido el 7 de septiembre</p></div>
-      <div class="vis"><p>Remite la Carta 021-2026/PAC del Centro Peruano Americano de San Diego, California, USA, quienes solicitan un informe técnico económico y fiscal sobre la contribución de los peruanos en el exterior.</p><p class="cu">Ministerio de Economía y Finanzas. Pedido el 26 de agosto, respondido el 26 de octubre, fuera de plazo</p></div>
-      <div class="vis"><p>Solicita información sobre el estado de ejecución de la obra &quot;Mejoramiento y ampliación de los servicios de salud del Hospital de Quillabamba, distrito de Santa Ana, provincia de La Convención, departamento de Cusco&quot;.</p><p class="cu">Ministerio de Salud. Pedido el 25 de agosto, respondido el 30 de noviembre, fuera de plazo</p></div>
-      <div class="vis"><p>Solicita acciones inmediatas para investigar el homicidio y capturar a los culpables del asesinato del defensor ambiental Américo Pacual Tumisha.</p><p class="cu">Presidencia del Consejo de Ministros. Pedido el 25 de agosto, respondido el 31 de agosto</p></div>
-      <div class="vis"><p>Requiere información sobre la lamentable muerte de dos trabajadores turísticos en la ruta de Camino Inca.</p><p class="cu">Gobierno Regional del Cusco. Pedido el 24 de agosto, respondido el 14 de septiembre</p></div>
-      <div class="vis"><p>Requiere información sobre la cartera de proyectos para la masificación del gas natural en la región Cusco.</p><p class="cu">PROINVERSIÓN Agencia de Promoción de la Inversión Privada. Pedido el 22 de agosto, respondido el 28 de septiembre, fuera de plazo</p></div>
-      <div class="vis"><p>Requiere información sobre la Adenda N.º3 del proyecto Aeropuerto Internacional de Chinchero, incluido sus anexos, así como los informes técnicos que sustentaron su suscripción.</p><p class="cu">Ministerio de Transportes y Comunicaciones. Pedido el 22 de agosto, respondido el 3 de septiembre</p></div>
-      <div class="vis"><p>Requiere información sobre el estado de equipamiento del proyecto Nuevo Hospital Antonio Lorena.</p><p class="cu">Ministerio de Salud. Pedido el 22 de agosto, respondido el 23 de octubre, fuera de plazo</p></div>
-      <div class="vis"><p>Solicita información sobre la política de masificación del gas natural en la región Cusco.</p><p class="cu">Ministerio de Energía y Minas. Pedido el 22 de agosto, respondido el 29 de septiembre, fuera de plazo</p></div>
-    </details>
-    <p class="nota">Portal del Congreso, al 16 de diciembre.</p>
   </section>
     
   <div class="doble"></div>
@@ -714,6 +620,59 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
       <div class="vis"><p class="cu">2 al 6 de noviembre: Cusco; también Puno</p><p>Arzobispo, Sedacusco por Vilcanota II; universidad y audiencia de su bancada en Puno. <a href="https://senado.congreso.gob.pe/wp-content/uploads/2026/11/VERANO-SARAVIA_17-11-2026-1.pdf">4 actividades, ver el informe</a></p></div>
     </details>
     <p class="nota">Una provincia cuenta solo si el informe dice que la actividad fue allí. Son sus palabras: no verificamos cada visita.</p>
+  </section>
+    
+  <div class="doble"></div>
+
+      <section class="sec" id="control" aria-labelledby="t-ctl">
+    <div class="cab"><p class="ant">Control político</p><h2 id="t-ctl">¿Fiscalizan al Gobierno?</h2><p class="sub">Mociones que firmó cada uno, según para qué sirven. Fiscalizar es interpelar, censurar o invitar a ministros, o crear comisiones investigadoras.</p></div>
+    <div class="tw tc"><table>
+      <thead><tr><th></th><th>Para fiscalizar</th><th>Comisión especial</th><th>Interés nacional</th><th>Saludos</th></tr></thead>
+      <tbody>
+        <tr><th>Holguín</th><td><b>9</b></td><td>17</td><td>20</td><td>2</td></tr>
+        <tr><th>Márquez</th><td><b>9</b></td><td>1</td><td>5</td><td>37</td></tr>
+        <tr><th>Pérez</th><td><b>7</b></td><td>2</td><td>2</td><td>15</td></tr>
+        <tr><th>López</th><td><b>7</b></td><td>3</td><td>3</td><td>2</td></tr>
+        <tr><th>Espinoza</th><td><b>3</b></td><td class="cero">0</td><td>3</td><td>4</td></tr>
+        <tr><th>Verano</th><td><b>1</b></td><td>1</td><td>2</td><td>3</td></tr>
+      </tbody>
+    </table></div>
+    <p class="nota">37 de las 52 mociones de Márquez son saludos; 15 de las 26 mociones de Pérez son saludos. Firmar no es lo mismo que proponer: la mayoría se firma en grupo.</p>
+    <p class="titulillo">LAS QUE ENCABEZAN<small>Mociones para fiscalizar en que su firma va primero</small></p>
+    <div class="tipos">
+      <p><b>Espinoza.</b> Censurar al ministro de Relaciones Exteriores: archivada. <i>2 de diciembre</i></p>
+      <p><b>Márquez.</b> Interpelar al ministro de Energía y Minas: el ministro fue al Pleno. <i>1 de diciembre</i></p>
+      <p><b>López.</b> Investigar presuntos vínculos de Fernando Cerimedo con la campaña de Fuerza Popular: espera turno en el Pleno. <i>7 de octubre</i></p>
+      <p><b>Márquez.</b> Investigar una presunta injerencia extranjera en las elecciones de 2026: espera turno en el Pleno. <i>29 de septiembre</i></p>
+      <p><b>Márquez.</b> Interpelar al ministro del Interior por la inseguridad: el ministro fue al Pleno. <i>3 de septiembre</i></p>
+      <p><b>Holguín.</b> Investigar las muertes en las protestas de 2022 a 2026: espera turno en el Pleno. <i>10 de agosto</i></p>
+    </div>
+    <p class="titulillo">PEDIDOS DE INFORMACIÓN<small>Oficios con que exigen datos a ministerios y otras entidades, según el <a href="https://wb2server.congreso.gob.pe/visor-pedidos-informacion/#/publico/consulta/pedidos-diputado">portal de pedidos del Congreso</a></small></p>
+    <div class="tipos"><p><b>Holguín: 20 pedidos en el portal.</b> Todos tienen respuesta publicada; en 13 llegó después del plazo.</p></div>
+    <p class="nota">De Márquez, Pérez, Espinoza, López y Verano no figura ninguno. Estas cifras son las del portal del Congreso, que reúne los pedidos registrados, con respuesta o sin ella: 1 257 en las dos cámaras. El portal puede estar incompleto. Márquez, por ejemplo, <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/09/IR_Marquez_Huanca_11_09.pdf#page=134">en su informe de agosto adjunta dos pedidos, a Sunafil y a la Fiscalía, por la muerte de dos trabajadores de turismo</a>, que no aparecen.</p>
+    <details class="mas2"><summary>Ver qué pidió Holguín</summary>
+      <div class="vis"><p>Solicita información técnico-legal sobre los efectos negativos del Decreto Legislativo 1620 y la necesidad de su modificación.</p><p class="cu">SUNASS Superintendencia Nacional de Servicios de Saneamiento. Pedido el 5 de noviembre, respondido el 3 de diciembre, fuera de plazo</p></div>
+      <div class="vis"><p>Información sobre medidas de transparencia y protección laboral en el marco de la reorganización del MIDAGRI y el relanzamiento anunciado de PRONAMACHCS con especial atención de servicios de AGRO RURAL en Cusco.</p><p class="cu">Ministerio de Desarrollo Agrario y Riego. Pedido el 14 de octubre, respondido el 3 de noviembre</p></div>
+      <div class="vis"><p>Solicita informe sobre las acciones implementadas para el apoyo requerido por la Municipalidad Distrital de Ccapacmarca, provincia de Chumbivilcas, departamento de Cusco.</p><p class="cu">Ministerio de Defensa. Pedido el 13 de octubre, respondido el 6 de noviembre, fuera de plazo</p></div>
+      <div class="vis"><p>Informe sobre el pedido de la Municipalidad Distrital de Huayopata sobre la incorporación del proyecto con CUI 2740483 en la cartera de inversiones.</p><p class="cu">Ministerio de Economía y Finanzas. Pedido el 12 de octubre, respondido el 5 de noviembre, fuera de plazo</p></div>
+      <div class="vis"><p>Información sobre el operativo policial realizado durante protesta estudiantil en exteriores de la Pontificia Universidad Católica del Perú, ocurrido el 7 de octubre de 2026.</p><p class="cu">PNP Policía Nacional del Perú. Pedido el 8 de octubre, respondido el 18 de noviembre, fuera de plazo</p></div>
+      <div class="vis"><p>Solicita informe sobre las acciones que viene ejecutando INDECI para coordinar y fortalecer la respuesta frente a los incendios forestales que se vienen registrando de manera simultánea en la región del Cusco.</p><p class="cu">INDECI Instituto Nacional de Defensa Civil. Pedido el 6 de octubre, respondido el 10 de noviembre, fuera de plazo</p></div>
+      <div class="vis"><p>Solicita copia del convenio del proyecto Sistema Integrado de Transporte de Gas-Zona Sur del Perú (SIT GAS), de las solicitudes de modificación contractual presentadas por las empresas Transportadora de Gas del Perú S.A. y Gas Natural de Lima y Callao S.A., así como los informes técnicos, legales y demás documentos de evaluación emitidos por su sector respecto de dichas solicitudes.</p><p class="cu">PROINVERSIÓN Agencia de Promoción de la Inversión Privada. Pedido el 5 de octubre, respondido el 19 de octubre</p></div>
+      <div class="vis"><p>Solicita opinión sobre la Proposición Legislativa 0080-2026-2031-CD que deroga diversos artículos de la Ley 32434.</p><p class="cu">Ministerio de Economía y Finanzas. Pedido el 1 de octubre, respondido el 30 de octubre, fuera de plazo</p></div>
+      <div class="vis"><p>Requiere información y reunión para garantizar la culminación del Aeropuerto Internacional de Chinchero-Cusco.</p><p class="cu">Ministerio de Transportes y Comunicaciones. Pedido el 3 de septiembre, respondido el 2 de octubre, fuera de plazo</p></div>
+      <div class="vis"><p>Requiere información y reunión para garantizar la puesta en funcionamiento del Hospital Antonio Lorena del Cusco.</p><p class="cu">Ministerio de Salud. Pedido el 3 de septiembre, respondido el 23 de octubre, fuera de plazo</p></div>
+      <div class="vis"><p>Se traslada el pedido de atención al Oficio 040-2026-SUTRASALUD/FENUTSAA DIGNIDAD/CONFETEP del Sindicato Unificado de Trabajadores de la Salud de la Región Cusco, respecto al proceso de nombramiento del personal administrativo contratado bajo el régimen del Decreto Legislativo 1057.</p><p class="cu">Ministerio de Salud. Pedido el 28 de agosto, respondido el 10 de septiembre</p></div>
+      <div class="vis"><p>Requiere información sobre la gestión y administración de la obra Nuevo Hospital Antonio Lorena.</p><p class="cu">Gobierno Regional del Cusco. Pedido el 27 de agosto, respondido el 7 de septiembre</p></div>
+      <div class="vis"><p>Remite la Carta 021-2026/PAC del Centro Peruano Americano de San Diego, California, USA, quienes solicitan un informe técnico económico y fiscal sobre la contribución de los peruanos en el exterior.</p><p class="cu">Ministerio de Economía y Finanzas. Pedido el 26 de agosto, respondido el 26 de octubre, fuera de plazo</p></div>
+      <div class="vis"><p>Solicita información sobre el estado de ejecución de la obra &quot;Mejoramiento y ampliación de los servicios de salud del Hospital de Quillabamba, distrito de Santa Ana, provincia de La Convención, departamento de Cusco&quot;.</p><p class="cu">Ministerio de Salud. Pedido el 25 de agosto, respondido el 30 de noviembre, fuera de plazo</p></div>
+      <div class="vis"><p>Solicita acciones inmediatas para investigar el homicidio y capturar a los culpables del asesinato del defensor ambiental Américo Pacual Tumisha.</p><p class="cu">Presidencia del Consejo de Ministros. Pedido el 25 de agosto, respondido el 31 de agosto</p></div>
+      <div class="vis"><p>Requiere información sobre la lamentable muerte de dos trabajadores turísticos en la ruta de Camino Inca.</p><p class="cu">Gobierno Regional del Cusco. Pedido el 24 de agosto, respondido el 14 de septiembre</p></div>
+      <div class="vis"><p>Requiere información sobre la cartera de proyectos para la masificación del gas natural en la región Cusco.</p><p class="cu">PROINVERSIÓN Agencia de Promoción de la Inversión Privada. Pedido el 22 de agosto, respondido el 28 de septiembre, fuera de plazo</p></div>
+      <div class="vis"><p>Requiere información sobre la Adenda N.º3 del proyecto Aeropuerto Internacional de Chinchero, incluido sus anexos, así como los informes técnicos que sustentaron su suscripción.</p><p class="cu">Ministerio de Transportes y Comunicaciones. Pedido el 22 de agosto, respondido el 3 de septiembre</p></div>
+      <div class="vis"><p>Requiere información sobre el estado de equipamiento del proyecto Nuevo Hospital Antonio Lorena.</p><p class="cu">Ministerio de Salud. Pedido el 22 de agosto, respondido el 23 de octubre, fuera de plazo</p></div>
+      <div class="vis"><p>Solicita información sobre la política de masificación del gas natural en la región Cusco.</p><p class="cu">Ministerio de Energía y Minas. Pedido el 22 de agosto, respondido el 29 de septiembre, fuera de plazo</p></div>
+    </details>
+    <p class="nota">Portal del Congreso, al 16 de diciembre.</p>
   </section>
     
   <div class="doble"></div>
@@ -792,18 +751,18 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
   <div class="doble"></div>
 
       <section class="sec" id="puentes" aria-labelledby="t-pue">
-        <div class="cab"><p class="ant">Intermediación</p><h2 id="t-pue">¿Unen bancadas?</h2></div>
+        <div class="cab"><p class="ant">Intermediación</p><h2 id="t-pue">Atracción parlamentaria</h2></div>
         <div class="recuadro explica">
           <p class="sc">Qué mide</p>
-          <p>Imagina a todos los diputados unidos por los proyectos que firman juntos. La intermediación cuenta cuántas veces alguien queda en el camino entre dos colegas que no firman entre sí. Quien tiene un valor alto <b>une bancadas</b>: varios de los caminos más cortos entre colegas pasan por su firma, aunque no sea la única conexión entre ellos. Quien tiene cero puede firmar con muchos, pero sus coautores ya firman entre sí sin pasar por él.</p>
+          <p>Imagina a todos los diputados unidos por los proyectos que firman juntos. La intermediación cuenta cuántas veces alguien queda en el camino entre dos colegas que no firman entre sí. Quien tiene un valor alto tiene <b>atracción parlamentaria</b>: varios de los caminos más cortos entre colegas pasan por su firma, aunque no sea la única conexión entre ellos. Quien tiene cero puede firmar con muchos, pero sus coautores ya firman entre sí sin pasar por él.</p>
         </div>
         <div class="guia">
       <div class="ln"><span class="n">Holguín<small>14,6% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v"><b>9.°</b> de 130</span></div>
       <div class="ln"><span class="n">López<small>30,4% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v"><b>17.°</b> de 130</span></div>
-      <div class="ln mal"><span class="n">Márquez<small>7,8% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">no une bancadas</span></div>
-      <div class="ln mal"><span class="n">Pérez<small>2,5% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">no une bancadas</span></div>
-      <div class="ln mal"><span class="n">Espinoza<small>2,6% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">no une bancadas</span></div>
-      <div class="ln mal"><span class="n">Verano (Senado)<small>0,0% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">no une bancadas</span></div>
+      <div class="ln mal"><span class="n">Márquez<small>7,8% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">sin atracción</span></div>
+      <div class="ln mal"><span class="n">Pérez<small>2,5% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">sin atracción</span></div>
+      <div class="ln mal"><span class="n">Espinoza<small>2,6% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">sin atracción</span></div>
+      <div class="ln mal"><span class="n">Verano (Senado)<small>0,0% de sus firmas con otras bancadas</small></span><span class="p"></span><span class="v">sin atracción</span></div>
     </div>
         <p class="nota">El puesto compara con los 130 diputados (o los 36 senadores). Para comparar, la mitad de los diputados firma con otras bancadas menos del 5,0% de las veces.</p>
         <figure class="red">
@@ -822,10 +781,16 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
   <div class="doble"></div>
 
       <section class="sec" id="escribele" aria-labelledby="t-esc">
-    <div class="cab"><p class="ant">Correspondencia</p><h2 id="t-esc">Escríbele</h2><p class="sub">Elige a quién. La carta sale armada con los datos; tú la firmas y la envías.</p></div>
+    <div class="cab"><p class="ant">Correspondencia</p><h2 id="t-esc">Escríbele</h2><p class="sub">Elige a quién, escribe tu nombre, el asunto y tu mensaje. La carta se arma abajo mientras escribes.</p></div>
     <div class="botones" role="group" aria-label="Destinatario"><button class="boton lleno" type="button" data-i="0" aria-pressed="true">Holguín</button><button class="boton" type="button" data-i="1" aria-pressed="false">Márquez</button><button class="boton" type="button" data-i="2" aria-pressed="false">Pérez</button><button class="boton" type="button" data-i="3" aria-pressed="false">Espinoza</button><button class="boton" type="button" data-i="4" aria-pressed="false">López</button><button class="boton" type="button" data-i="5" aria-pressed="false">Verano</button></div>
+    <div class="campos">
+      <label for="c-nom">Tu nombre</label><input id="c-nom" type="text" autocomplete="name" maxlength="80">
+      <label for="c-asu">Asunto</label><input id="c-asu" type="text" maxlength="120">
+      <label for="c-txt">Tu mensaje</label><textarea id="c-txt" rows="6" maxlength="4000"></textarea>
+    </div>
     <div class="misiva" id="carta" aria-live="polite"></div>
     <div class="botones"><button class="boton lleno" type="button" id="copiar">Copiar la carta</button><a class="boton" id="correo" href="#">Enviar por correo</a></div>
+    <p class="nota" id="c-aviso">Se abre en tu propio correo para que lo revises y lo envíes tú. Ciudad Sur (contacto@ciudadsur.pe) va en copia para hacer seguimiento de las respuestas. Esta página no guarda nada.</p>
   </section>
 
       <details class="mas" id="mas"><summary>Más datos<small>Cómo votan con su bancada, territorio, temas, quién habla y el recorrido de los proyectos.</small></summary>
@@ -929,12 +894,23 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
       var pv=document.getElementById("prov");
       if(pv){var PR=[["Chumbivilcas", 8], ["La Convención", 6], ["Urubamba", 5], ["Calca", 3], ["Canchis", 3], ["Cusco", 3], ["Canas", 2], ["Espinar", 2], ["Anta", 1], ["Paucartambo", 1], ["Quispicanchi", 1], ["Acomayo", 0], ["Paruro", 0]];
         pv.innerHTML=PR.map(function(r){var v=r[1]?'<span class="palotes" aria-label="'+r[1]+'">'+(r[1]>=5?'<s>IIII</s>':'I'.repeat(r[1]))+'</span> '+r[1]:'<span class="nadie">NADIE</span>';return '<div class="ln'+(r[1]?'':' mal')+'"><span class="n">'+r[0]+'</span><span class="p"></span><span class="v">'+v+'</span></div>';}).join("");}
-      var CA=[{"n": "Holguín", "s": "Señor diputado Holguín:", "t": "En 20 sesiones del Pleno usted asistió a 90 de 96 pases de lista y tomó la palabra 8 veces. Le escribo como ciudadano del Cusco para pedirle que lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo y Paruro.", "m": "cholguin@congreso.gob.pe"}, {"n": "Márquez", "s": "Señora diputada Márquez:", "t": "En 20 sesiones del Pleno usted asistió a 85 de 96 pases de lista y tomó la palabra 16 veces. Le escribo como ciudadano del Cusco para pedirle que lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo y Paruro.", "m": "amarquez@congreso.gob.pe"}, {"n": "Pérez", "s": "Señor diputado Pérez:", "t": "En 19 sesiones del Pleno usted asistió a 45 de 88 pases de lista (26 de sus 43 faltas fueron con licencia) y tomó la palabra una vez. Le escribo como ciudadano del Cusco para pedirle que cuando termine su suspensión, lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo y Paruro.", "m": "jperezm@congreso.gob.pe"}, {"n": "Espinoza", "s": "Señor diputado Espinoza:", "t": "En 20 sesiones del Pleno usted asistió a 84 de 96 pases de lista (8 de sus 12 faltas fueron con licencia) y tomó la palabra 9 veces. Le escribo como ciudadano del Cusco para pedirle que lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo y Paruro.", "m": "eespinozah@congreso.gob.pe"}, {"n": "López", "s": "Señor diputado López:", "t": "En 20 sesiones del Pleno usted asistió a 91 de 96 pases de lista y tomó la palabra 5 veces. Le escribo como ciudadano del Cusco para pedirle que lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo y Paruro.", "m": "hlopez@congreso.gob.pe"}, {"n": "Verano", "s": "Señor senador Verano:", "t": "En 16 sesiones del Pleno usted asistió a 58 de 65 pases de lista y tomó la palabra 7 veces. Le escribo como ciudadano del Cusco para pedirle que lleve al Pleno los problemas de las provincias que nadie ha nombrado: Acomayo y Paruro.", "m": "wverano@congreso.gob.pe"}],ca=document.getElementById("carta"),co=document.getElementById("correo"),cual=0;
-      function carta(i){cual=i;var x=CA[i];ca.innerHTML='<span class="sc">'+x.s+'</span>'+x.t+'<br><br><span class="it">Atentamente,</span><br>________________';
-        co.hidden=!x.m;if(x.m)co.href="mailto:"+x.m+"?subject="+encodeURIComponent("Carta de un ciudadano del Cusco")+"&body="+encodeURIComponent(x.s+"\n\n"+x.t+"\n\nAtentamente,\n");
+      var CA=[{"n": "Holguín", "s": "Señor diputado Holguín:", "m": "cholguin@congreso.gob.pe"}, {"n": "Márquez", "s": "Señora diputada Márquez:", "m": "amarquez@congreso.gob.pe"}, {"n": "Pérez", "s": "Señor diputado Pérez:", "m": "jperezm@congreso.gob.pe"}, {"n": "Espinoza", "s": "Señor diputado Espinoza:", "m": "eespinozah@congreso.gob.pe"}, {"n": "López", "s": "Señor diputado López:", "m": "hlopez@congreso.gob.pe"}, {"n": "Verano", "s": "Señor senador Verano:", "m": "wverano@congreso.gob.pe"}],CC="contacto@ciudadsur.pe",ca=document.getElementById("carta"),co=document.getElementById("correo"),cual=0;
+      var fn=document.getElementById("c-nom"),fa=document.getElementById("c-asu"),ft=document.getElementById("c-txt");
+      var es=function(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");};
+      var hueco=function(t){return '<span class="hueco">'+t+'</span>';};
+      function texto(){var x=CA[cual];return x.s+"\n\n"+ft.value.trim()+"\n\nAtentamente,\n"+fn.value.trim();}
+      function arma(){var x=CA[cual],n=fn.value.trim(),a=fa.value.trim(),t=ft.value.trim(),listo=n&&a&&t;
+        ca.innerHTML='<span class="asu">Asunto: '+(a?es(a):hueco("el asunto"))+'</span>'+
+          '<span class="sc">'+x.s+'</span>'+(t?es(t).replace(/\n/g,"<br>"):hueco("Aquí aparecerá tu mensaje."))+
+          '<br><br><span class="it">Atentamente,</span><br>'+(n?es(n):hueco("tu nombre"));
+        co.hidden=!x.m;co.classList.toggle("apagado",!listo);co.setAttribute("aria-disabled",!listo);
+        co.href=listo&&x.m?"mailto:"+x.m+"?cc="+CC+"&subject="+encodeURIComponent(a)+"&body="+encodeURIComponent(texto().replace(/\n/g,"\r\n")):"#escribele";}
+      function carta(i){cual=i;arma();
         document.querySelectorAll("#escribele [data-i]").forEach(function(b){var on=+b.dataset.i===i;b.classList.toggle("lleno",on);b.setAttribute("aria-pressed",on);});}
       document.querySelectorAll("#escribele [data-i]").forEach(function(b){b.addEventListener("click",function(){carta(+b.dataset.i);});});
-      document.getElementById("copiar").addEventListener("click",function(){var x=CA[cual],t=x.s+"\n\n"+x.t+"\n\nAtentamente,\n",b=this;
+      [fn,fa,ft].forEach(function(c){c.addEventListener("input",arma);});
+      co.addEventListener("click",function(ev){if(co.classList.contains("apagado")){ev.preventDefault();(fn.value.trim()?(fa.value.trim()?ft:fa):fn).focus();}});
+      document.getElementById("copiar").addEventListener("click",function(){var b=this,t="Asunto: "+fa.value.trim()+"\n\n"+texto();
         function ok(){b.textContent="Copiada";setTimeout(function(){b.textContent="Copiar la carta";},1800);}
         if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){});});
       carta(0);
@@ -963,7 +939,7 @@ details.mas2>summary:focus-visible{outline:2px solid var(--rojo)}
           (p.susp?'<p class="susp"><b>'+p.susp.corto+'</b>'+p.susp.texto+' <a href="'+p.susp.fuente+'">Fuente: RPP</a></p>':'')+
           '<div class="guia"><div class="ln"><span class="n">Asistencia</span><span class="p"></span><span class="v"><b>'+p.a[0]+'</b> de '+p.a[1]+(p.lic?'*':'')+'</span></div>'+
           '<div class="ln"><span class="n">Proyectos como autor</span><span class="p"></span><span class="v">'+pr+'</span></div>'+
-          '<div class="ln'+(p.pto?'':' mal')+'"><span class="n">Une bancadas</span><span class="p"></span><span class="v">'+(p.pto?'<b>'+p.pto+'.°</b> de '+p.nn:'no')+'</span></div>'+
+          '<div class="ln'+(p.pto?'':' mal')+'"><span class="n">Atracción parlamentaria</span><span class="p"></span><span class="v">'+(p.pto?'<b>'+p.pto+'.°</b> de '+p.nn:'no')+'</span></div>'+
           '<div class="ln"><span class="n">Vota como Fuerza Popular<small>(posible apoyo al oficialismo)</small></span><span class="p"></span><span class="v"><b>'+p.fp+'%</b></span></div>'+
           (p.fis!=null?'<div class="ln'+(p.fis?'':' mal')+'"><span class="n">Mociones para fiscalizar</span><span class="p"></span><span class="v"><b>'+p.fis+'</b></span></div>':'')+
           (p.vis!=null?'<div class="ln"><span class="n">Provincias que visitó</span><span class="p"></span><span class="v"><b>'+p.vis+'</b> de 13</span></div>':'')+'</div>'+
