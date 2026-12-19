@@ -4481,9 +4481,28 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 4
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "02:08 PM",
+  "asunto": "CUESTIÓN PREVIA PARA QUE EL DICTAMEN RECAÍDO EN LOS PROYECTOS DE LEY DE PEQUEÑA MINERÍA, MINERÍA ARTESANAL, MINERÍA ANCESTRAL, TANTO EL DICTAMEN EN MAYORÍA Y EL DICTAMEN EN MINORÍA, RETORNEN A LA COMISIÓN DE ENERGÍA Y MINAS Y QUE PASE A LA COMISIÓN DE MEDIO AMBIENTE Y SOSTENIBILIDAD Y A LA COMISIÓN DE ECONOMÍA, BANCA, FINANZAS E INTELIGENCIA FINANCIERA.",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "ABST",
+   "205": "SI",
+   "175": "NO"
+  },
+  "constancias": {},
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pagina": 5
  },
  {
   "tipo": "VOTACIÓN",
@@ -4519,8 +4538,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 7
  },
  {
@@ -4538,8 +4557,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 8
  },
  {
@@ -4557,8 +4576,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 9
  },
  {
@@ -4576,8 +4595,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 10
  },
  {
@@ -4595,8 +4614,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 11
  },
  {
@@ -4614,8 +4633,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 12
  },
  {
@@ -4633,9 +4652,30 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 13
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-04",
+  "hora": "03:13 PM",
+  "asunto": "PROPUESTA DE LA PRESIDENCIA PARA QUE EL MINISTRO DE ENERGÍA Y MINAS, SEÑOR GUILLERMO SHINNO HUAMANI, CONCURRA AL PLENO DE LA CÁMARA DE DIPUTADOS A FIN DE CONTESTAR LOS PLIEGOS INTERPELATORIOS CONTENIDOS EN LAS MOCIONES DE ORDEN DEL DÍA 1070 Y 1246, EL DÍA VIERNES 11 DE DICIEMBRE DE 2026, A LAS 10:00 AM.",
+  "votos": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  },
+  "constancias": {
+   "192": "Constancia de su voto a favor, del voto a favor de los diputados Holguín Aguirre y Colchado Huamani"
+  },
+  "registro_sistema": {},
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pagina": 15
  },
  {
   "tipo": "VOTACIÓN",
@@ -4671,8 +4711,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 1
  },
  {
@@ -4690,15 +4730,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 2
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-04",
   "hora": "11:20 AM",
-  "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN 1247, QUE PROPONE INVITAR AL SEÑOR MAURICIO ARNILLAS GONZÁLEZ, MINISTRO DE VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO, A FIN DE QUE INFORME ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS, CON SUSTENTO",
+  "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN 1247, QUE PROPONE INVITAR AL SEÑOR MAURICIO ARNILLAS GONZÁLEZ, MINISTRO DE VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO, A FIN DE QUE INFORME ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS, CON SUSTENTO DOCUMENTADO, SOBRE LAS ACCIONES DEL SECTOR FRENTE AL FENÓMENO EL NIÑO 2026-2027 Y OTRAS EMERGENCIAS.",
   "votos": {
    "226": "AUS",
    "192": "SI",
@@ -4709,8 +4749,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 3
  },
  {
@@ -4728,8 +4768,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 6
  },
  {
@@ -4747,8 +4787,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 7
  },
  {
@@ -4766,8 +4806,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 8
  },
  {
@@ -4785,8 +4825,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 9
  },
  {
@@ -4804,8 +4844,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 10
  },
  {
@@ -4815,16 +4855,20 @@
   "asunto": "ADMISIÓN A DEBATE DE LA MOCIÓN 1337, MEDIANTE LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS INVITE AL SEÑOR LUIS ERNESTO NEYRA LEÓN, GOBERNADOR REGIONAL DE PIURA",
   "votos": {
    "226": "LE",
-   "192": "AUS",
+   "192": "SI",
    "201": "SI",
    "205": "SI",
    "175": "SI"
   },
-  "constancias": {},
-  "registro_sistema": {},
+  "constancias": {
+   "192": "Constancia del voto a favor de los diputados Pinasco Montenegro, Chang Apuy, Holguín Aguirre, Abensur Pinasco, Duarte Patiño y Yonz Nuñez."
+  },
+  "registro_sistema": {
+   "192": "AUS"
+  },
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 11
  },
  {
@@ -4842,15 +4886,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 12
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-09",
   "hora": "04:27 PM",
-  "asunto": "MOCIÓN 1337, MEDIANTE LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS INVITE AL SEÑOR LUIS ERNESTO NEYRA LEÓN, GOBERNADOR REGIONAL DE PIURA",
+  "asunto": "MOCIÓN 1337, MEDIANTE LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS INVITE AL SEÑOR LUIS ERNESTO NEYRA LEÓN, GOBERNADOR REGIONAL DE PIURA, A CONCURRIR ANTE EL PLENO DE LA CÁMARA DE DIPUTADOS EN LA FECHA Y HORA QUE FIJE LA MESA DIRECTIVA",
   "votos": {
    "226": "LE",
    "192": "SI",
@@ -4861,8 +4905,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 13
  },
  {
@@ -4880,8 +4924,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 14
  },
  {
@@ -4899,8 +4943,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 15
  },
  {
@@ -4912,15 +4956,38 @@
    "226": "LE",
    "192": "PRE",
    "201": "PRE",
-   "205": "AUS",
+   "205": "PRE",
    "175": "PRE"
+  },
+  "constancias": {
+   "205": "Constancia de la asistencia de los diputados Vidaurre Floridas y Marquez Huanca."
+  },
+  "registro_sistema": {
+   "205": "AUS"
+  },
+  "camara": "D",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pagina": 16
+ },
+ {
+  "tipo": "VOTACIÓN",
+  "fecha": "2026-12-09",
+  "hora": "06:11 PM",
+  "asunto": "PROPOSICIONES LEGISLATIVAS 171 Y 420, QUE PROPONEN MODIFICAR EL DECRETO LEGISLATIVO 1318, DECRETO LEGISLATIVO QUE REGULA LA FORMACIÓN PROFESIONAL DE LA POLICÍA NACIONAL DEL PERÚ, PARA FORTALECER LA INTEGRIDAD Y LA MERITOCRACIA EN LOS PROCESOS DE ADMISIÓN A LAS ESCUELAS DE PREGRADO.",
+  "votos": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "SI"
   },
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pagina": 16
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pagina": 17
  },
  {
   "tipo": "VOTACIÓN",
@@ -4956,8 +5023,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 1
  },
  {
@@ -4975,15 +5042,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 2
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-09",
   "hora": "11:30 AM",
-  "asunto": "PROPOSICIÓN LEGISLATIVA 30, QUE PROPONE MODIFICAR LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, A FIN DE AUTORIZAR EXCEPCIONALMENTE LA POSTULACIÓN DE LOS SERVIDORES, EMPLEADOS Y OBREROS MUNICIPALES A LOS PROGRAMAS MUNICIPALES DE",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 30, QUE PROPONE MODIFICAR LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, A FIN DE AUTORIZAR EXCEPCIONALMENTE LA POSTULACIÓN DE LOS SERVIDORES, EMPLEADOS Y OBREROS MUNICIPALES A LOS PROGRAMAS MUNICIPALES DE VIVIENDA – PROMUVI.",
   "votos": {
    "226": "LE",
    "192": "SI",
@@ -4994,8 +5061,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 3
  },
  {
@@ -5013,8 +5080,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 4
  },
  {
@@ -5032,8 +5099,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 5
  },
  {
@@ -5051,8 +5118,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 2
  },
  {
@@ -5070,15 +5137,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 3
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-10",
   "hora": "04:50 PM",
-  "asunto": "PROYECTO DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE",
+  "asunto": "PROYECTO DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
   "votos": {
    "226": "SINRES",
    "192": "SI",
@@ -5089,8 +5156,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 4
  },
  {
@@ -5108,15 +5175,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 5
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-10",
   "hora": "07:15 PM",
-  "asunto": "PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECRETO LEGISLATIVO 1348, A FIN DE FORTALECER LA RESPUESTA ANTE LA CAPTACIÓN",
+  "asunto": "PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECRETO LEGISLATIVO 1348, A FIN DE FORTALECER LA RESPUESTA ANTE LA CAPTACIÓN DE MENORES DE EDAD PARA LA COMISIÓN DE DELITOS",
   "votos": {
    "226": "AUS",
    "192": "SI",
@@ -5127,8 +5194,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 6
  },
  {
@@ -5146,8 +5213,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 1
  },
  {
@@ -5165,8 +5232,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 8
  },
  {
@@ -5184,15 +5251,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 9
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-11",
   "hora": "06:19 PM",
-  "asunto": "RECONSIDERACIÓN DE LA VOTACIÓN DEL PROYECTO DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS",
+  "asunto": "RECONSIDERACIÓN DE LA VOTACIÓN DEL PROYECTO DE RESOLUCIÓN LEGISLATIVA DE LA CÁMARA DE DIPUTADOS CON LA QUE SE IMPONE AL DIPUTADO JULIAN LUIS PÉREZ MALLQUI LA SANCIÓN DE SUSPENSIÓN EN EL EJERCICIO DEL CARGO Y DESCUENTO DE SUS HABERES POR CIENTO VEINTE DÍAS DE LEGISLATURA",
   "votos": {
    "226": "AUS",
    "192": "AUS",
@@ -5203,8 +5270,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 10
  },
  {
@@ -5222,15 +5289,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 11
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-11",
   "hora": "07:36 PM",
-  "asunto": "PROPOSICIÓN LEGISLATIVA 824, QUE PROPONE MODIFICAR LA LEY 31952, LEY QUE ESTABLECE MEDIDAS EXTRAORDINARIAS PARA LA ADQUISICIÓN DE MAQUINARIA Y EQUIPO POR PARTE DE LOS GOBIERNOS LOCALES Y GOBIERNOS REGIONALES PARA LA GESTIÓN DEL",
+  "asunto": "PROPOSICIÓN LEGISLATIVA 824, QUE PROPONE MODIFICAR LA LEY 31952, LEY QUE ESTABLECE MEDIDAS EXTRAORDINARIAS PARA LA ADQUISICIÓN DE MAQUINARIA Y EQUIPO POR PARTE DE LOS GOBIERNOS LOCALES Y GOBIERNOS REGIONALES PARA LA GESTIÓN DEL RIESGO DE DESASTRES, PARA FORTALECER LA CAPACIDAD DE RESPUESTA Y DE REHABILITACIÓN DE LOS REFERIDOS GOBIERNOS ANTE EL FENÓMENO EL NIÑO",
   "votos": {
    "226": "AUS",
    "192": "AUS",
@@ -5241,8 +5308,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 12
  },
  {
@@ -5260,8 +5327,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 1
  },
  {
@@ -5279,15 +5346,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 2
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-11",
   "hora": "10:46 AM",
-  "asunto": "PROPOSICIONES LEGISLATIVAS 92 Y 413, QUE PROPONEN MODIFICAR LA LEY 28044, LEY GENERAL DE EDUCACIÓN, A FIN DE GARANTIZAR LA CONTINUIDAD EDUCATIVA Y NIVELACIÓN DE LOS NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD O ATRASO",
+  "asunto": "PROPOSICIONES LEGISLATIVAS 92 Y 413, QUE PROPONEN MODIFICAR LA LEY 28044, LEY GENERAL DE EDUCACIÓN, A FIN DE GARANTIZAR LA CONTINUIDAD EDUCATIVA Y NIVELACIÓN DE LOS NIÑOS Y ADOLESCENTES EN SITUACIÓN DE EXTRAEDAD O ATRASO ESCOLAR.",
   "votos": {
    "226": "AUS",
    "192": "SI",
@@ -5298,8 +5365,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 3
  },
  {
@@ -5317,8 +5384,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 4
  },
  {
@@ -5336,8 +5403,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 5
  },
  {
@@ -5355,15 +5422,15 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 6
  },
  {
   "tipo": "VOTACIÓN",
   "fecha": "2026-12-11",
   "hora": "12:33 PM",
-  "asunto": "MOCIÓN DE ORDEN DEL DÍA 1259, LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS CENSURE AL MINISTRO DE RELACIONES EXTERIORES, ALFONSO CARLOS ESPÁ Y GARCÉS-ALVEAR, CONFORME AL ARTÍCULO 132 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ Y EL",
+  "asunto": "MOCIÓN DE ORDEN DEL DÍA 1259, LA CUAL PROPONE QUE LA CÁMARA DE DIPUTADOS CENSURE AL MINISTRO DE RELACIONES EXTERIORES,",
   "votos": {
    "226": "AUS",
    "192": "SI",
@@ -5374,8 +5441,8 @@
   "constancias": {},
   "registro_sistema": {},
   "camara": "D",
-  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "fuente": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 7
  }
 ]

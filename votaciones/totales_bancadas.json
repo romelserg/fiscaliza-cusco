@@ -5861,6 +5861,112 @@
  },
  {
   "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 5,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "02:08 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 39,
+    "abst": 0,
+    "sinres": 1
+   },
+   "JP": {
+    "si": 20,
+    "no": 1,
+    "abst": 3,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 0,
+    "no": 14,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 15,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 5,
+    "no": 4,
+    "abst": 3,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 2,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "ABST",
+   "205": "SI",
+   "175": "NO"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pagina": 15,
+  "camara": "D",
+  "fecha": "2026-12-04",
+  "hora": "03:13 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 0,
+    "no": 36,
+    "abst": 0,
+    "sinres": 0
+   },
+   "JP": {
+    "si": 21,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 0,
+    "no": 15,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 11,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 7,
+    "no": 1,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "AUS",
+   "192": "SI",
+   "201": "SI",
+   "205": "SI",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 1,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -5919,7 +6025,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 2,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -5978,7 +6084,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 3,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6031,7 +6137,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 4,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6090,7 +6196,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 5,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6143,7 +6249,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 7,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6196,7 +6302,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 8,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6255,7 +6361,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 9,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6308,7 +6414,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 10,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6367,7 +6473,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 11,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6420,7 +6526,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 12,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6479,7 +6585,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 13,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6532,7 +6638,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261204-vbR.pdf",
   "pagina": 15,
   "camara": "D",
   "fecha": "2026-12-04",
@@ -6586,6 +6692,59 @@
  },
  {
   "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pagina": 17,
+  "camara": "D",
+  "fecha": "2026-12-09",
+  "hora": "06:11 PM",
+  "tipo": "VOTACIÓN",
+  "bancadas": {
+   "FP": {
+    "si": 34,
+    "no": 0,
+    "abst": 0,
+    "sinres": 3
+   },
+   "JP": {
+    "si": 26,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PBG": {
+    "si": 16,
+    "no": 0,
+    "abst": 0,
+    "sinres": 1
+   },
+   "RP": {
+    "si": 14,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "PCO": {
+    "si": 10,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   },
+   "AN": {
+    "si": 9,
+    "no": 0,
+    "abst": 0,
+    "sinres": 0
+   }
+  },
+  "votos_cusco": {
+   "226": "LE",
+   "192": "SI",
+   "201": "SI",
+   "205": "AUS",
+   "175": "SI"
+  }
+ },
+ {
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 1,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6644,7 +6803,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 2,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6703,7 +6862,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 3,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6756,7 +6915,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 4,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6815,7 +6974,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 5,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6868,7 +7027,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 6,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6927,7 +7086,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 7,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -6980,7 +7139,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 8,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7039,7 +7198,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 9,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7092,7 +7251,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 10,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7151,7 +7310,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 11,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7197,14 +7356,14 @@
   },
   "votos_cusco": {
    "226": "LE",
-   "192": "AUS",
+   "192": "SI",
    "201": "SI",
    "205": "SI",
    "175": "SI"
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 12,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7263,7 +7422,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 13,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7316,7 +7475,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 14,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7375,7 +7534,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 15,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7428,7 +7587,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 16,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7482,12 +7641,12 @@
    "226": "LE",
    "192": "PRE",
    "201": "PRE",
-   "205": "AUS",
+   "205": "PRE",
    "175": "PRE"
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261209-vbR.pdf",
   "pagina": 17,
   "camara": "D",
   "fecha": "2026-12-09",
@@ -7540,7 +7699,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 1,
   "camara": "D",
   "fecha": "2026-12-10",
@@ -7599,7 +7758,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 2,
   "camara": "D",
   "fecha": "2026-12-10",
@@ -7658,7 +7817,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 3,
   "camara": "D",
   "fecha": "2026-12-10",
@@ -7717,7 +7876,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 4,
   "camara": "D",
   "fecha": "2026-12-10",
@@ -7770,7 +7929,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 5,
   "camara": "D",
   "fecha": "2026-12-10",
@@ -7829,7 +7988,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf",
   "pagina": 6,
   "camara": "D",
   "fecha": "2026-12-10",
@@ -7882,7 +8041,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 1,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -7941,7 +8100,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 2,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8000,7 +8159,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 3,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8053,7 +8212,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 4,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8112,7 +8271,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 5,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8165,7 +8324,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 6,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8224,7 +8383,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 7,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8277,7 +8436,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 8,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8336,7 +8495,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 9,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8395,7 +8554,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 10,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8448,7 +8607,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 11,
   "camara": "D",
   "fecha": "2026-12-11",
@@ -8507,7 +8666,7 @@
   }
  },
  {
-  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf",
+  "pdf": "D_ASISTENCIA-PLENO-DIPUTADOS-20261211-vbR.pdf",
   "pagina": 12,
   "camara": "D",
   "fecha": "2026-12-11",

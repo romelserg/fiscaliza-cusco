@@ -12,7 +12,7 @@ Lista generada por la actualización automática. Lo que está aquí ya se publi
 
 Se corrigen en `votaciones/correcciones.json` (clave `archivo.pdf#página|id`).
 
-## Proyectos sin resumen (17)
+## Proyectos sin resumen (19)
 
 - [ ] 2026-10-29 - 00705-2026-2031-CD - Proposición legislativa de reforma constitucional de los artículos 113 y 134 de la constitución política del perú para g
 - [ ] 2026-11-04 - 00744-2026-2031-CD - Proposición legislativa que amplía el proceso de formalización minera hasta la culminación del censo y la reversión de c
@@ -31,10 +31,12 @@ Se corrigen en `votaciones/correcciones.json` (clave `archivo.pdf#página|id`).
 - [ ] 2026-11-27 - 00971-2026-2031-CD - Proposición legislativa que dispone la institucionalización de la academia mayor de la lengua quechua.
 - [ ] 2026-11-30 - 00993-2026-2031-CD - Proposición legislativa que dispone la institucionalización de la academia mayor de la lengua quechua.
 - [ ] 2026-11-30 - 00998-2026-2031-CD - Proposición legislativa que incorpora a las personas adultas mayores como beneficiarias de una tarifa diferenciada en lo
+- [ ] 2026-12-14 - 01143-2026-2031-CD - Proposición legislativa de reforma constitucional que fortalece la independencia y la transparencia en la elección de lo
+- [ ] 2026-12-17 - 01181-2026-2031-CD - Proposición legislativa que reconoce a las rondas urbanas como entidades independientes de participación ciudadana que a
 
 Los resúmenes van en `datos/resumenes.json`.
 
-## Intervenciones sin resumen (21)
+## Intervenciones sin resumen (37)
 
 - [ ] 2026-10-22 - César Holguín - 419 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-9A-DIPUTADOS.pdf#page=25)
 - [ ] 2026-10-22 - Analí Márquez - 336 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/PLO-2026-9A-DIPUTADOS.pdf#page=15)
@@ -57,6 +59,22 @@ Los resúmenes van en `datos/resumenes.json`.
 - [ ] 2026-12-04 - Analí Márquez - 11 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-15-DIPUTADOS.pdf#page=67)
 - [ ] 2026-12-04 - César Holguín - 143 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-15-DIPUTADOS.pdf#page=8)
 - [ ] 2026-12-04 - Analí Márquez - 137 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-15-DIPUTADOS.pdf#page=74)
+- [ ] 2026-12-10 - Heber López - 166 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16A-DIPUTADOS-1.pdf#page=47)
+- [ ] 2026-12-10 - Heber López - 452 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16A-DIPUTADOS-1.pdf#page=46)
+- [ ] 2026-12-10 - Julián Pérez - 1174 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16A-DIPUTADOS-1.pdf#page=40)
+- [ ] 2026-12-11 - Analí Márquez - 238 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=156)
+- [ ] 2026-12-11 - Analí Márquez - 100 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=63)
+- [ ] 2026-12-11 - Edwin Espinoza - 305 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=47)
+- [ ] 2026-12-11 - Analí Márquez - 19 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=153)
+- [ ] 2026-12-11 - Analí Márquez - 141 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=157)
+- [ ] 2026-12-11 - Analí Márquez - 126 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=155)
+- [ ] 2026-12-11 - Analí Márquez - 348 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=154)
+- [ ] 2026-12-11 - Edwin Espinoza - 590 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=152)
+- [ ] 2026-12-11 - Analí Márquez - 470 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=62)
+- [ ] 2026-12-11 - César Holguín - 148 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=58)
+- [ ] 2026-12-11 - Edwin Espinoza - 275 palabras - [transcripción](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16B-DIPUTADOS-2.pdf#page=14)
+- [ ] 2026-12-12 - Wilfredo Verano - 147 palabras - [transcripción](https://senado.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16-SENADO.pdf#page=24)
+- [ ] 2026-12-12 - Wilfredo Verano - 36 palabras - [transcripción](https://senado.congreso.gob.pe/wp-content/uploads/2026/12/PLO-2026-16-SENADO.pdf#page=25)
 
 Los resúmenes van en `intervenciones/resumenes.json`.
 

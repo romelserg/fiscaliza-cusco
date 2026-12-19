@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-19",
  "mociones": {
   "192": [
    {
@@ -956,7 +956,7 @@
     "fecha": "2026-09-29",
     "tipo": "saludo",
     "oficial": "Mociones de Saludo",
-    "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+    "estado": "TRAMITADA POR ACUERDO DE LA JUNTA DE PORTAVOCES",
     "sumilla": "EXPRESAR EL MÁS FERVIENTE SALUDO, FELICITACIÓN Y RECONOCIMIENTO A LA MARINA DE GUERRA DEL PERÚ, CON MOTIVO DE CONMEMORARSE SU 205° ANIVERSARIO DE CREACIÓN INSTITUCIONAL Y EL 147° ANIVERSARIO DEL GLORIOSO COMBATE NAVAL DE ANGAMOS.",
     "encabeza": true,
     "firmas": 1
@@ -1277,7 +1277,7 @@
     "fecha": "2026-09-29",
     "tipo": "saludo",
     "oficial": "Mociones de Saludo",
-    "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+    "estado": "TRAMITADA POR ACUERDO DE LA JUNTA DE PORTAVOCES",
     "sumilla": "EXPRESAR EL MÁS FERVIENTE SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL DISTRITO DE SAN JERÓNIMO, PROVINCIA Y DEPARTAMENTO DEL CUSCO, AL CONMEMORAR CON ORGULLO SUS TRADICIONALES FIESTAS PATRONALES EN HONOR AL DOCTOR PATRÓN SAN JERÓNIMO 2026, FESTIVIDAD QUE PONE EN VALOR LA RIQUEZA CULTURAL, ESPIRITUAL Y COSTUMBRES DE SU PUEBLO.",
     "encabeza": true,
     "firmas": 1
@@ -1288,7 +1288,7 @@
     "fecha": "2026-09-29",
     "tipo": "saludo",
     "oficial": "Mociones de Saludo",
-    "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+    "estado": "TRAMITADA POR ACUERDO DE LA JUNTA DE PORTAVOCES",
     "sumilla": "EXPRESAR EL MÁS FERVIENTE SALUDO Y RECONOCIMIENTO AL DISTRITO DE SAN SALVADOR, PROVINCIA DE CALCA, DEPARTAMENTO DEL CUSCO, CON MOTIVO DE CELEBRARSE LA “FESTIVIDAD EN HONOR A LA SANTÍSIMA VIRGEN DEL ROSARIO DE HUALLHUA”.",
     "encabeza": true,
     "firmas": 1
@@ -1764,6 +1764,24 @@
     "estado": "ATENDIDO"
    },
    {
+    "num": "00886",
+    "fecha": "2026-10-21",
+    "vence": "2026-11-12",
+    "respuesta": "2026-12-02",
+    "entidad": "Caja Municipal de Ahorro y Crédito Cusco S.A.",
+    "sumilla": "Solicita información sobre el ingreso de accionistas privados a la Caja Municipal de Ahorro y Crédito Cusco S.A.",
+    "estado": "ATENDIDO"
+   },
+   {
+    "num": "00887",
+    "fecha": "2026-10-15",
+    "vence": "2026-11-05",
+    "respuesta": "2026-11-10",
+    "entidad": "Municipalidad Distrital de Colcha-Paruro-Cusco",
+    "sumilla": "Solicita información sobre el avance financiero y físico de la obra \"Mejoramiento y ampliación del sistema de riego tecnificado en la Comunidad de San Francisco de Colcha, Arallpallpa y Anexo Cusibamba.",
+    "estado": "ATENDIDO"
+   },
+   {
     "num": "00840",
     "fecha": "2026-10-14",
     "vence": "2026-11-04",
@@ -1942,8 +1960,8 @@
   "305": []
  },
  "pedidos_total": {
-  "D": 881,
-  "S": 376
+  "D": 894,
+  "S": 407
  },
- "pedidos_al": "2026-12-16"
+ "pedidos_al": "2026-12-19"
 }

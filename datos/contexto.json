@@ -2,10 +2,10 @@
  "camaras": {
   "D": {
    "pases": 94,
-   "votaciones": 69,
+   "votaciones": 72,
    "asistencia": 84.1,
-   "participacion": 83.4,
-   "con_su_bancada": 97.1
+   "participacion": 83.5,
+   "con_su_bancada": 97.0
   },
   "S": {
    "pases": 37,
@@ -22,11 +22,11 @@
   },
   "D-JP": {
    "asistencia": 83.0,
-   "con_su_bancada": 95.9
+   "con_su_bancada": 95.8
   },
   "D-PBG": {
    "asistencia": 86.3,
-   "con_su_bancada": 98.1
+   "con_su_bancada": 98.2
   },
   "D-RP": {
    "asistencia": 83.2,
@@ -34,11 +34,11 @@
   },
   "D-PCO": {
    "asistencia": 81.5,
-   "con_su_bancada": 91.1
+   "con_su_bancada": 90.6
   },
   "D-AN": {
    "asistencia": 83.0,
-   "con_su_bancada": 92.1
+   "con_su_bancada": 91.9
   },
   "S-FP": {
    "asistencia": 83.2,
@@ -71,11 +71,11 @@
    "pases": 94,
    "presente": 88,
    "asistencia": 93.6,
-   "votaciones": 69,
-   "participo": 64,
-   "participacion": 92.8,
-   "comparables": 64,
-   "con_su_bancada": 87.5,
+   "votaciones": 72,
+   "participo": 68,
+   "participacion": 94.4,
+   "comparables": 68,
+   "con_su_bancada": 88.2,
    "distinto": [
     {
      "fecha": "2026-10-06",
@@ -126,21 +126,21 @@
      "bancada": "SI"
     }
    ],
-   "palabras": 2538,
-   "puesto_palabras": 40,
-   "promedio_palabras": 2232,
+   "palabras": 2686,
+   "puesto_palabras": 47,
+   "promedio_palabras": 2645,
    "oradores": 118,
    "miembros": 130
   },
   "205": {
    "bancada": "JP",
    "pases": 94,
-   "presente": 83,
-   "asistencia": 88.3,
-   "votaciones": 65,
-   "participo": 55,
-   "participacion": 84.6,
-   "comparables": 55,
+   "presente": 84,
+   "asistencia": 89.4,
+   "votaciones": 68,
+   "participo": 57,
+   "participacion": 83.8,
+   "comparables": 57,
    "con_su_bancada": 98.2,
    "distinto": [
     {
@@ -150,9 +150,9 @@
      "bancada": "NO"
     }
    ],
-   "palabras": 6863,
+   "palabras": 8305,
    "puesto_palabras": 7,
-   "promedio_palabras": 2232,
+   "promedio_palabras": 2645,
    "oradores": 118,
    "miembros": 130
   },
@@ -161,15 +161,15 @@
    "pases": 94,
    "presente": 43,
    "asistencia": 45.7,
-   "votaciones": 69,
+   "votaciones": 72,
    "participo": 23,
-   "participacion": 33.3,
+   "participacion": 31.9,
    "comparables": 23,
    "con_su_bancada": 100.0,
    "distinto": [],
-   "palabras": 374,
-   "puesto_palabras": 106,
-   "promedio_palabras": 2232,
+   "palabras": 1548,
+   "puesto_palabras": 68,
+   "promedio_palabras": 2645,
    "oradores": 118,
    "miembros": 130
   },
@@ -178,11 +178,11 @@
    "pases": 94,
    "presente": 82,
    "asistencia": 87.2,
-   "votaciones": 69,
-   "participo": 62,
-   "participacion": 89.9,
-   "comparables": 62,
-   "con_su_bancada": 93.5,
+   "votaciones": 72,
+   "participo": 65,
+   "participacion": 90.3,
+   "comparables": 65,
+   "con_su_bancada": 93.8,
    "distinto": [
     {
      "fecha": "2026-09-10",
@@ -209,9 +209,9 @@
      "bancada": "SI"
     }
    ],
-   "palabras": 2346,
-   "puesto_palabras": 44,
-   "promedio_palabras": 2232,
+   "palabras": 3516,
+   "puesto_palabras": 39,
+   "promedio_palabras": 2645,
    "oradores": 118,
    "miembros": 130
   },
@@ -220,15 +220,21 @@
    "pases": 94,
    "presente": 89,
    "asistencia": 94.7,
-   "votaciones": 69,
-   "participo": 66,
-   "participacion": 95.7,
-   "comparables": 65,
-   "con_su_bancada": 89.2,
+   "votaciones": 72,
+   "participo": 69,
+   "participacion": 95.8,
+   "comparables": 68,
+   "con_su_bancada": 88.2,
    "distinto": [
     {
      "fecha": "2026-11-10",
      "hora": "09:43 PM",
+     "voto": "ABST",
+     "bancada": "SI"
+    },
+    {
+     "fecha": "2026-12-04",
+     "hora": "02:08 PM",
      "voto": "ABST",
      "bancada": "SI"
     },
@@ -269,9 +275,9 @@
      "bancada": "SI"
     }
    ],
-   "palabras": 991,
-   "puesto_palabras": 79,
-   "promedio_palabras": 2232,
+   "palabras": 1609,
+   "puesto_palabras": 67,
+   "promedio_palabras": 2645,
    "oradores": 118,
    "miembros": 130
   },
@@ -311,15 +317,15 @@
      "bancada": "SI"
     }
    ],
-   "palabras": 1950,
-   "puesto_palabras": 25,
-   "promedio_palabras": 1982,
+   "palabras": 2133,
+   "puesto_palabras": 27,
+   "promedio_palabras": 2387,
    "oradores": 56,
    "miembros": 60
   }
  },
  "cobertura": {
-  "validas": 244,
-  "total": 309
+  "validas": 247,
+  "total": 312
  }
 }
